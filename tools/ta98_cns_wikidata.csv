@@ -1,0 +1,648 @@
+item,ta,label
+http://www.wikidata.org/entity/Q119744,A14.1.04.230,solitary nucleus
+http://www.wikidata.org/entity/Q1156516,A14.1.08.911,suprachiasmatic nucleus
+http://www.wikidata.org/entity/Q1185859,A14.1.05.702,Rhomboid fossa
+http://www.wikidata.org/entity/Q11664994,A14.1.02.014,cervical cord
+http://www.wikidata.org/entity/Q11682103,A14.1.09.151,long gyrus of insula
+http://www.wikidata.org/entity/Q11731926,A14.1.05.429,superior vestibular nucleus
+http://www.wikidata.org/entity/Q11731939,A14.1.02.133,intermediolateral nucleus
+http://www.wikidata.org/entity/Q11731940,A14.1.04.243,inferior vestibular nucleus
+http://www.wikidata.org/entity/Q11832469,A14.1.08.665,ansa peduncularis
+http://www.wikidata.org/entity/Q17043384,A14.1.08.665,ansa lenticularis
+http://www.wikidata.org/entity/Q47273,A14.1.00.001,central nervous system
+http://www.wikidata.org/entity/Q130983,A14.1.07.001,cerebellum
+http://www.wikidata.org/entity/Q1230047,A14.1.08.949,fornix of the brain
+http://www.wikidata.org/entity/Q1230047,A14.1.09.255,fornix of the brain
+http://www.wikidata.org/entity/Q1233644,A14.1.08.618,centromedian nucleus
+http://www.wikidata.org/entity/Q1243765,A14.1.06.321,periaqueductal gray
+http://www.wikidata.org/entity/Q1256980,A14.1.06.006,lateral sulcus
+http://www.wikidata.org/entity/Q1256980,A14.1.09.104,lateral sulcus
+http://www.wikidata.org/entity/Q1269743,A14.1.08.662,acoustic radiation
+http://www.wikidata.org/entity/Q1269743,A14.1.09.545,acoustic radiation
+http://www.wikidata.org/entity/Q1285103,A14.1.07.410,globose nucleus
+http://www.wikidata.org/entity/Q1319792,A14.1.09.515,striatum
+http://www.wikidata.org/entity/Q1319792,A14.1.09.516,striatum
+http://www.wikidata.org/entity/Q4752310,A14.1.07.001,Anatomy of the cerebellum
+http://www.wikidata.org/entity/Q1332793,A14.1.09.130,superior parietal lobule
+http://www.wikidata.org/entity/Q1337712,A14.1.08.409,median eminence
+http://www.wikidata.org/entity/Q1354438,A14.1.05.310,trigeminal lemniscus
+http://www.wikidata.org/entity/Q1354438,A14.1.06.208,trigeminal lemniscus
+http://www.wikidata.org/entity/Q1354438,A14.1.08.680,trigeminal lemniscus
+http://www.wikidata.org/entity/Q1362202,A14.1.01.401,filum terminale
+http://www.wikidata.org/entity/Q1394389,A14.1.01.002,dura mater
+http://www.wikidata.org/entity/Q1394389,A14.1.01.101,dura mater
+http://www.wikidata.org/entity/Q1476178,A14.1.09.440,nucleus accumbens
+http://www.wikidata.org/entity/Q1499420,A14.1.09.326,subiculum
+http://www.wikidata.org/entity/Q1500793,A14.1.03.004,metencephalon
+http://www.wikidata.org/entity/Q1514754,A14.1.09.262,septum pellucidum
+http://www.wikidata.org/entity/Q1517475,A14.1.04.017,cuneate nucleus
+http://www.wikidata.org/entity/Q1517475,A14.1.04.206,cuneate nucleus
+http://www.wikidata.org/entity/Q1429000,A14.1.08.610,pulvinar nuclei
+http://www.wikidata.org/entity/Q1432371,A14.1.08.638,thalamic reticular nucleus
+http://www.wikidata.org/entity/Q1464932,A14.1.09.227,fusiform gyrus
+http://www.wikidata.org/entity/Q1470452,A14.1.05.436,locus coeruleus
+http://www.wikidata.org/entity/Q1470452,A14.1.05.706,locus coeruleus
+http://www.wikidata.org/entity/Q75865,A14.1.03.001,encephalon
+http://www.wikidata.org/entity/Q492038,A14.1.03.001,human brain
+http://www.wikidata.org/entity/Q5422024,A14.1.09.551,external capsule
+http://www.wikidata.org/entity/Q5422031,A14.1.09.310,external granular layer
+http://www.wikidata.org/entity/Q5428555,A14.1.05.705,facial colliculus
+http://www.wikidata.org/entity/Q5459948,A14.1.07.301,flocculonodular lobe
+http://www.wikidata.org/entity/Q5464398,A14.1.07.206,folium vermis
+http://www.wikidata.org/entity/Q5467182,A14.1.04.002,foramen cecum of medulla oblongata
+http://www.wikidata.org/entity/Q5494792,A14.1.09.216,Orbital gyri
+http://www.wikidata.org/entity/Q5502820,A14.1.05.005,frenulum of superior medullary velum
+http://www.wikidata.org/entity/Q5509192,A14.1.00.010,funiculus
+http://www.wikidata.org/entity/Q5533799,A14.1.09.243,genu of the corpus callosum
+http://www.wikidata.org/entity/Q5560217,A14.1.04.302,gigantocellular reticular nucleus
+http://www.wikidata.org/entity/Q3540833,A14.1.08.411,interventricular foramina
+http://www.wikidata.org/entity/Q3559311,A14.1.01.205,Arachnoid granulation
+http://www.wikidata.org/entity/Q3605293,A14.1.08.103,interthalamic adhesion
+http://www.wikidata.org/entity/Q3610390,A14.1.09.238,Fimbria of hippocampus
+http://www.wikidata.org/entity/Q3610390,A14.1.09.239,Fimbria of hippocampus
+http://www.wikidata.org/entity/Q3610390,A14.1.09.332,Fimbria of hippocampus
+http://www.wikidata.org/entity/Q3617410,A14.1.05.004,cerebellopontine angle
+http://www.wikidata.org/entity/Q3694103,A14.1.08.303,medial geniculate nucleus
+http://www.wikidata.org/entity/Q3694103,A14.1.08.808,medial geniculate nucleus
+http://www.wikidata.org/entity/Q3752103,A14.1.08.707,zona incerta
+http://www.wikidata.org/entity/Q1038781,A14.1.09.124,angular gyrus
+http://www.wikidata.org/entity/Q1051911,A14.1.09.263,cavum septum pellucidum
+http://www.wikidata.org/entity/Q1066549,A14.1.08.201,subthalamus
+http://www.wikidata.org/entity/Q1066549,A14.1.08.701,subthalamus
+http://www.wikidata.org/entity/Q1069121,A14.1.05.701,fourth ventricle
+http://www.wikidata.org/entity/Q6674015,A14.1.09.247,longitudinal striae of Lancisi
+http://www.wikidata.org/entity/Q66558128,A14.1.09.539,retrolenticular part of internal capsule
+http://www.wikidata.org/entity/Q66558129,A14.1.09.544,sublenticular part of internal capsule
+http://www.wikidata.org/entity/Q66558151,A14.1.09.116,opercular part of inferior frontal gyrus
+http://www.wikidata.org/entity/Q66558736,A14.1.09.247,lateral longitudinal stria
+http://www.wikidata.org/entity/Q66558795,A14.1.09.325,presubiculum
+http://www.wikidata.org/entity/Q66569062,A14.1.01.102,cranial dura mater
+http://www.wikidata.org/entity/Q66569063,A14.1.01.111,spinal dura mater
+http://www.wikidata.org/entity/Q66569987,A14.1.09.546,corticotectal tract
+http://www.wikidata.org/entity/Q66570041,A14.1.05.316,olivocochlear bundle
+http://www.wikidata.org/entity/Q66570045,A14.1.07.420,uncinate fasciculus of pons
+http://www.wikidata.org/entity/Q66570056,A14.1.05.108,tectopontine tract
+http://www.wikidata.org/entity/Q66570056,A14.1.06.205,tectopontine tract
+http://www.wikidata.org/entity/Q66570063,A14.1.05.103,longitudinal pontine tract
+http://www.wikidata.org/entity/Q66570064,A14.1.05.109,transverse pontine tract
+http://www.wikidata.org/entity/Q66570070,A14.1.07.213,gracile lobule
+http://www.wikidata.org/entity/Q66570118,A14.1.04.265,nucleus prepositus
+http://www.wikidata.org/entity/Q66570142,A14.1.04.121,dorsal external arcuate tract
+http://www.wikidata.org/entity/Q66570143,A14.1.04.009,ventral external arcuate tract
+http://www.wikidata.org/entity/Q66570148,A14.1.04.133,cuneocerebellar tract
+http://www.wikidata.org/entity/Q160695,A14.1.09.244,torso
+http://www.wikidata.org/entity/Q1620205,A14.1.00.004,cranial nerve nucleus
+http://www.wikidata.org/entity/Q1632835,A14.1.09.223,precuneus
+http://www.wikidata.org/entity/Q1647112,A14.1.01.201,arachnoid mater
+http://www.wikidata.org/entity/Q1647118,A14.1.01.301,pia mater
+http://www.wikidata.org/entity/Q1073,A14.1.03.001,brain
+http://www.wikidata.org/entity/Q550934,A14.1.09.507,putamen
+http://www.wikidata.org/entity/Q551808,A14.1.09.002,cerebral hemisphere
+http://www.wikidata.org/entity/Q5407200,A14.1.09.146,middle temporal gyrus
+http://www.wikidata.org/entity/Q1071710,A14.1.08.403,optic chiasm
+http://www.wikidata.org/entity/Q1079316,A14.1.08.404,optic (nerve) tract
+http://www.wikidata.org/entity/Q1137072,A14.1.03.002,rhombencephalon
+http://www.wikidata.org/entity/Q429036,A14.1.09.421,Claustrum
+http://www.wikidata.org/entity/Q4287680,A14.1.08.955,medial forebrain bundle
+http://www.wikidata.org/entity/Q41759310,A14.1.09.571,hippocampal commissure
+http://www.wikidata.org/entity/Q41771684,A14.1.06.614,commissure of superior colliculus
+http://www.wikidata.org/entity/Q41774549,A14.1.06.613,commissure of inferior colliculus
+http://www.wikidata.org/entity/Q41975527,A14.1.09.306,mesocortex
+http://www.wikidata.org/entity/Q358512,A14.1.06.014,inferior colliculi
+http://www.wikidata.org/entity/Q375666,A14.1.09.552,extreme capsule
+http://www.wikidata.org/entity/Q3407681,A14.1.09.401,basal forebrain
+http://www.wikidata.org/entity/Q3475926,A14.1.09.229,sulcus occipitotemporalis
+http://www.wikidata.org/entity/Q3483908,A14.1.09.122,superior frontal sulcus
+http://www.wikidata.org/entity/Q3483915,A14.1.09.219,olfactory sulcus
+http://www.wikidata.org/entity/Q3483916,A14.1.09.217,orbital sulci
+http://www.wikidata.org/entity/Q3483918,A14.1.09.129,postcentral sulcus
+http://www.wikidata.org/entity/Q3500408,A14.1.05.318,medullary striae of fourth ventricle
+http://www.wikidata.org/entity/Q3500408,A14.1.05.707,medullary striae of fourth ventricle
+http://www.wikidata.org/entity/Q3500601,A14.1.07.304,flocculus
+http://www.wikidata.org/entity/Q2943378,A14.1.01.108,Trigeminal cave
+http://www.wikidata.org/entity/Q2997445,A14.1.02.021,anterior horn of spinal cord
+http://www.wikidata.org/entity/Q2997445,A14.1.02.103,anterior horn of spinal cord
+http://www.wikidata.org/entity/Q3028394,A14.1.04.021,Obex
+http://www.wikidata.org/entity/Q3028394,A14.1.05.723,Obex
+http://www.wikidata.org/entity/Q3042992,A14.1.00.019,decussation
+http://www.wikidata.org/entity/Q3042992,A14.1.04.004,decussation
+http://www.wikidata.org/entity/Q3042992,A14.1.04.106,decussation
+http://www.wikidata.org/entity/Q3063456,A14.1.09.203,cingulate sulcus
+http://www.wikidata.org/entity/Q1528202,A14.1.09.131,supramarginal gyrus
+http://www.wikidata.org/entity/Q15130814,A14.1.09.555,cingulum
+http://www.wikidata.org/entity/Q338924,A14.1.09.402,amygdala
+http://www.wikidata.org/entity/Q3216738,A14.1.09.276,Lamina affixa
+http://www.wikidata.org/entity/Q3345673,A14.1.06.336,pedunculopontine nucleus
+http://www.wikidata.org/entity/Q3366041,A14.1.06.112,pars compacta
+http://www.wikidata.org/entity/Q489628,A14.1.00.013,commissure
+http://www.wikidata.org/entity/Q489628,A14.1.09.260,commissure
+http://www.wikidata.org/entity/Q492272,A14.1.08.912,supraoptic nucleus
+http://www.wikidata.org/entity/Q499802,A14.1.08.402,mammillary body
+http://www.wikidata.org/entity/Q4867297,A14.1.05.101,basilar part of pons
+http://www.wikidata.org/entity/Q4867298,A14.1.05.002,Basilar sulcus
+http://www.wikidata.org/entity/Q4919235,A14.1.07.216,biventer lobule
+http://www.wikidata.org/entity/Q4936941,A14.1.09.274,body of lateral ventricle
+http://www.wikidata.org/entity/Q5022907,A14.1.09.202,callosal sulcus
+http://www.wikidata.org/entity/Q1001337,A14.1.05.409,mesencephalic nucleus of trigeminal nerve
+http://www.wikidata.org/entity/Q1003805,A14.1.04.253,nucleus ambiguus
+http://www.wikidata.org/entity/Q1414075,A14.1.09.252,tapetum
+http://www.wikidata.org/entity/Q1420988,A14.1.09.007,longitudinal cerebral fissure
+http://www.wikidata.org/entity/Q1422654,A14.1.09.149,Insula
+http://www.wikidata.org/entity/Q1423193,A14.1.08.511,subcommissural organ
+http://www.wikidata.org/entity/Q1429000,A14.1.08.104,pulvinar nuclei
+http://www.wikidata.org/entity/Q13580318,A14.1.08.953,mammillotegmental fasciculus
+http://www.wikidata.org/entity/Q507027,A14.1.03.006,prosencephalon
+http://www.wikidata.org/entity/Q5054368,A14.1.05.502,caudal pontine reticular nucleus
+http://www.wikidata.org/entity/Q5062101,A14.1.02.025,Central gelatinous substance of spinal cord
+http://www.wikidata.org/entity/Q5062110,A14.1.07.105,central lobule
+http://www.wikidata.org/entity/Q5064075,A14.1.07.004,cerebellar hemisphere
+http://www.wikidata.org/entity/Q5064076,A14.1.07.412,cerebellar peduncle
+http://www.wikidata.org/entity/Q666219,A14.1.04.227,hypoglossal nucleus
+http://www.wikidata.org/entity/Q6674015,A14.1.09.248,longitudinal striae of Lancisi
+http://www.wikidata.org/entity/Q6703870,A14.1.09.134,lunate sulcus
+http://www.wikidata.org/entity/Q6745831,A14.1.08.671,mammillothalamic fasciculus
+http://www.wikidata.org/entity/Q6745831,A14.1.08.954,mammillothalamic fasciculus
+http://www.wikidata.org/entity/Q6760424,A14.1.02.117,marginal nucleus of spinal cord
+http://www.wikidata.org/entity/Q66572421,A14.1.09.538,set of thalamoparietal fibers
+http://www.wikidata.org/entity/Q66572438,A14.1.04.019,gracile tubercle
+http://www.wikidata.org/entity/Q66572808,A14.1.02.209,medial reticulospinal tract
+http://www.wikidata.org/entity/Q66572812,A14.1.02.221,bulboreticulospinal tract
+http://www.wikidata.org/entity/Q66574487,A14.1.08.666,anterior radiation of thalamus
+http://www.wikidata.org/entity/Q66574493,A14.1.08.675,posterior radiation of thalamus
+http://www.wikidata.org/entity/Q66575111,A14.1.05.322,ventral pontoreticulospinal tract
+http://www.wikidata.org/entity/Q66575114,A14.1.05.331,rubropontine tract
+http://www.wikidata.org/entity/Q66575123,A14.1.06.206,lateral tectobulbar tract
+http://www.wikidata.org/entity/Q66575124,A14.1.06.212,rubronuclear tract
+http://www.wikidata.org/entity/Q66590373,A14.1.05.001,inferior pontine sulcus
+http://www.wikidata.org/entity/Q66590392,A14.1.04.115,spinal tract of trigeminal nerve
+http://www.wikidata.org/entity/Q66590492,A14.1.01.204,cranial arachnoid mater
+http://www.wikidata.org/entity/Q66590493,A14.1.01.218,spinal arachnoid mater
+http://www.wikidata.org/entity/Q66599268,A14.1.05.716,Tela choroidea
+http://www.wikidata.org/entity/Q1545429,A14.1.09.234,parahippocampal gyrus
+http://www.wikidata.org/entity/Q1558507,A14.1.09.140,Transverse temporal gyrus
+http://www.wikidata.org/entity/Q1558534,A14.1.09.113,inferior frontal gyrus
+http://www.wikidata.org/entity/Q1568920,A14.1.09.143,planum temporale
+http://www.wikidata.org/entity/Q1569338,A14.1.02.004,conus medullaris
+http://www.wikidata.org/entity/Q1570272,A14.1.07.404,Purkinje cell
+http://www.wikidata.org/entity/Q164386,A14.1.08.401,hypothalamus
+http://www.wikidata.org/entity/Q164386,A14.1.08.901,hypothalamus
+http://www.wikidata.org/entity/Q1395039,A14.1.01.106,falx cerebelli
+http://www.wikidata.org/entity/Q1395055,A14.1.01.103,falx cerebri
+http://www.wikidata.org/entity/Q1397363,A14.1.05.305,dorsal longitudinal fasciculus
+http://www.wikidata.org/entity/Q1397367,A14.1.04.113,medial longitudinal fasciculus
+http://www.wikidata.org/entity/Q1397367,A14.1.05.304,medial longitudinal fasciculus
+http://www.wikidata.org/entity/Q1397367,A14.1.06.209,medial longitudinal fasciculus
+http://www.wikidata.org/entity/Q3063753,A14.1.09.118,middle frontal gyrus
+http://www.wikidata.org/entity/Q3063908,A14.1.09.109,preoccipital notch
+http://www.wikidata.org/entity/Q3063959,A14.1.09.148,inferior temporal gyrus
+http://www.wikidata.org/entity/Q3064113,A14.1.09.121,superior frontal gyrus
+http://www.wikidata.org/entity/Q3064601,A14.1.09.138,Superior temporal gyrus
+http://www.wikidata.org/entity/Q3064609,A14.1.02.227,dorsal spinocerebellar tract
+http://www.wikidata.org/entity/Q3064609,A14.1.04.132,dorsal spinocerebellar tract
+http://www.wikidata.org/entity/Q191561,A14.1.09.137,poles of cerebral hemispheres
+http://www.wikidata.org/entity/Q132858786,A14.1.04.103,fibrae corticospinales
+http://www.wikidata.org/entity/Q132858786,A14.1.04.105,fibrae corticospinales
+http://www.wikidata.org/entity/Q54196,A14.1.01.203,cerebrospinal fluid
+http://www.wikidata.org/entity/Q545787,A14.1.09.237,dentate gyrus
+http://www.wikidata.org/entity/Q545787,A14.1.09.339,dentate gyrus
+http://www.wikidata.org/entity/Q640536,A14.1.08.505,pretectal area
+http://www.wikidata.org/entity/Q640536,A14.1.08.506,pretectal area
+http://www.wikidata.org/entity/Q644945,A14.1.09.429,olfactory bulb
+http://www.wikidata.org/entity/Q719179,A14.1.08.302,lateral geniculate nucleus
+http://www.wikidata.org/entity/Q7136048,A14.1.09.322,parasubiculum
+http://www.wikidata.org/entity/Q7136120,A14.1.09.212,paraterminal gyrus
+http://www.wikidata.org/entity/Q7139918,A14.1.06.114,pars reticulata
+http://www.wikidata.org/entity/Q7141376,A14.1.04.312,parvocellular reticular nucleus
+http://www.wikidata.org/entity/Q7168356,A14.1.09.415,periamygdaloid cortex
+http://www.wikidata.org/entity/Q7168930,A14.1.08.924,periventricular nucleus
+http://www.wikidata.org/entity/Q7171314,A14.1.09.323,pes hippocampi
+http://www.wikidata.org/entity/Q7195420,A14.1.08.415,pineal recess
+http://www.wikidata.org/entity/Q7075709,A14.1.09.561,occipitofrontal fasciculus
+http://www.wikidata.org/entity/Q7075709,A14.1.09.562,occipitofrontal fasciculus
+http://www.wikidata.org/entity/Q7086513,A14.1.09.431,Olfactory peduncle
+http://www.wikidata.org/entity/Q7086516,A14.1.09.433,olfactory tubercle
+http://www.wikidata.org/entity/Q7086519,A14.1.09.432,olfactory trigone
+http://www.wikidata.org/entity/Q7088218,A14.1.04.118,olivocerebellar tract
+http://www.wikidata.org/entity/Q7088225,A14.1.02.213,olivospinal tract
+http://www.wikidata.org/entity/Q7088225,A14.1.02.223,olivospinal tract
+http://www.wikidata.org/entity/Q7095085,A14.1.02.139,Onuf's nucleus
+http://www.wikidata.org/entity/Q7098801,A14.1.08.418,optic recess
+http://www.wikidata.org/entity/Q7099398,A14.1.05.503,oral pontine reticular nucleus
+http://www.wikidata.org/entity/Q7100081,A14.1.09.114,orbital part of inferior frontal gyrus
+http://www.wikidata.org/entity/Q3064632,A14.1.09.226,lingual gyrus
+http://www.wikidata.org/entity/Q3078809,A14.1.07.006,cerebellar vermis
+http://www.wikidata.org/entity/Q3122152,A14.1.09.275,stria terminalis
+http://www.wikidata.org/entity/Q3130956,A14.1.09.209,paracentral lobule
+http://www.wikidata.org/entity/Q16909723,A14.1.02.234,lateral raphespinal tract
+http://www.wikidata.org/entity/Q16909723,A14.1.04.128,lateral raphespinal tract
+http://www.wikidata.org/entity/Q16920555,A14.1.08.609,lateral posterior nucleus of thalamus
+http://www.wikidata.org/entity/Q16925402,A14.1.09.604,noradrenergic cell group A7
+http://www.wikidata.org/entity/Q16937134,A14.1.02.210,interstitiospinal tract
+http://www.wikidata.org/entity/Q16937134,A14.1.04.127,interstitiospinal tract
+http://www.wikidata.org/entity/Q16937134,A14.1.05.330,interstitiospinal tract
+http://www.wikidata.org/entity/Q16937257,A14.1.05.329,hypothalamospinal tract
+http://www.wikidata.org/entity/Q16977623,A14.1.09.606,noradrenergic cell group A5
+http://www.wikidata.org/entity/Q16979549,A14.1.02.003,Lumbar enlargement
+http://www.wikidata.org/entity/Q16991495,A14.1.01.303,tela chorioidea of fourth ventricle
+http://www.wikidata.org/entity/Q17000266,A14.1.07.209,horizontal fissure of cerebellum
+http://www.wikidata.org/entity/Q17027490,A14.1.09.269,medial septal nucleus
+http://www.wikidata.org/entity/Q17027490,A14.1.09.446,medial septal nucleus
+http://www.wikidata.org/entity/Q17043384,A14.1.08.663,ansa lenticularis
+http://www.wikidata.org/entity/Q17043384,A14.1.09.520,ansa lenticularis
+http://www.wikidata.org/entity/Q17086003,A14.1.08.504,habenular nucleus
+http://www.wikidata.org/entity/Q17095874,A14.1.06.318,laterodorsal tegmental nucleus
+http://www.wikidata.org/entity/Q17096920,A14.1.07.302,nodule of vermis
+http://www.wikidata.org/entity/Q28718845,A14.1.08.504,medial habenular nucleus
+http://www.wikidata.org/entity/Q387776,A14.1.04.247,cochlear nuclei
+http://www.wikidata.org/entity/Q387776,A14.1.05.430,cochlear nuclei
+http://www.wikidata.org/entity/Q3830132,A14.1.00.014,lemniscus
+http://www.wikidata.org/entity/Q3881782,A14.1.05.415,superior olivary complex
+http://www.wikidata.org/entity/Q3918596,A14.1.08.960,retinohypothalamic tract
+http://www.wikidata.org/entity/Q3966104,A14.1.01.110,epidural space
+http://www.wikidata.org/entity/Q3966104,A14.1.01.112,epidural space
+http://www.wikidata.org/entity/Q1134467,A14.1.00.022,ependyma
+http://www.wikidata.org/entity/Q1134528,A14.1.09.550,corona radiata
+http://www.wikidata.org/entity/Q1138642,A14.1.02.243,gracile fasciculus
+http://www.wikidata.org/entity/Q1138642,A14.1.04.018,gracile fasciculus
+http://www.wikidata.org/entity/Q1138642,A14.1.04.107,gracile fasciculus
+http://www.wikidata.org/entity/Q1138975,A14.1.02.244,cuneate fasciculus
+http://www.wikidata.org/entity/Q1138975,A14.1.04.016,cuneate fasciculus
+http://www.wikidata.org/entity/Q1138975,A14.1.04.108,cuneate fasciculus
+http://www.wikidata.org/entity/Q1139567,A14.1.09.108,parieto-occipital sulcus
+http://www.wikidata.org/entity/Q5064080,A14.1.07.222,cerebellar tonsil
+http://www.wikidata.org/entity/Q5065333,A14.1.02.002,Cervical enlargement
+http://www.wikidata.org/entity/Q5095268,A14.1.01.211,chiasmatic cistern
+http://www.wikidata.org/entity/Q5105204,A14.1.01.308,choroid glomus
+http://www.wikidata.org/entity/Q5105204,A14.1.09.283,choroid glomus
+http://www.wikidata.org/entity/Q5122300,A14.1.01.217,superior cistern
+http://www.wikidata.org/entity/Q5122303,A14.1.01.216,cistern of lamina terminalis
+http://www.wikidata.org/entity/Q5122305,A14.1.01.210,cistern of lateral cerebral fossa
+http://www.wikidata.org/entity/Q5122306,A14.1.01.208,cisterna magna
+http://www.wikidata.org/entity/Q5145984,A14.1.09.282,Collateral eminence
+http://www.wikidata.org/entity/Q5145989,A14.1.09.206,collateral fissure
+http://www.wikidata.org/entity/Q6806039,A14.1.08.622,medial dorsal nucleus
+http://www.wikidata.org/entity/Q6806040,A14.1.05.704,Medial eminence of floor of fourth ventricle
+http://www.wikidata.org/entity/Q6806048,A14.1.09.207,medial frontal gyrus
+http://www.wikidata.org/entity/Q6806070,A14.1.05.446,medial parabrachial nucleus
+http://www.wikidata.org/entity/Q6806092,A14.1.04.245,medial vestibular nucleus
+http://www.wikidata.org/entity/Q6806092,A14.1.05.426,medial vestibular nucleus
+http://www.wikidata.org/entity/Q6806094,A14.1.02.207,medial vestibulospinal tract
+http://www.wikidata.org/entity/Q6806123,A14.1.08.908,median preoptic nucleus
+http://www.wikidata.org/entity/Q6806127,A14.1.05.603,median raphe nucleus
+http://www.wikidata.org/entity/Q6807324,A14.1.08.660,medullary laminae of thalamus
+http://www.wikidata.org/entity/Q6807324,A14.1.08.661,medullary laminae of thalamus
+http://www.wikidata.org/entity/Q6807324,A14.1.09.508,medullary laminae of thalamus
+http://www.wikidata.org/entity/Q6807324,A14.1.09.510,medullary laminae of thalamus
+http://www.wikidata.org/entity/Q6841657,A14.1.05.003,middle cerebellar peduncle
+http://www.wikidata.org/entity/Q6841657,A14.1.07.416,middle cerebellar peduncle
+http://www.wikidata.org/entity/Q6996829,A14.1.00.012,nerve fascicle
+http://www.wikidata.org/entity/Q7050186,A14.1.09.603,Noradrenergic cell group A2
+http://www.wikidata.org/entity/Q7050187,A14.1.09.603,Noradrenergic cell group A1
+http://www.wikidata.org/entity/Q7050190,A14.1.09.605,Noradrenergic cell group A6
+http://www.wikidata.org/entity/Q7068288,A14.1.02.121,nucleus proprius of spinal cord
+http://www.wikidata.org/entity/Q7068289,A14.1.04.320,nucleus raphe pallidus
+http://www.wikidata.org/entity/Q7068290,A14.1.08.632,nucleus reuniens
+http://www.wikidata.org/entity/Q12738044,A14.1.06.005,cerebral crus
+http://www.wikidata.org/entity/Q12738044,A14.1.09.259,cerebral crus
+http://www.wikidata.org/entity/Q5193078,A14.1.07.112,culmen
+http://www.wikidata.org/entity/Q5250377,A14.1.07.406,deep cerebellar nuclei
+http://www.wikidata.org/entity/Q5259480,A14.1.01.310,Denticulate ligaments
+http://www.wikidata.org/entity/Q5270363,A14.1.09.422,diagonal band of Broca
+http://www.wikidata.org/entity/Q5271782,A14.1.01.107,diaphragma sellae
+http://www.wikidata.org/entity/Q5272263,A14.1.09.119,precentral gyrus
+http://www.wikidata.org/entity/Q5297290,A14.1.09.611,Dopaminergic cell groups
+http://www.wikidata.org/entity/Q5298771,A14.1.04.248,dorsal cochlear nucleus
+http://www.wikidata.org/entity/Q5298797,A14.1.04.229,dorsal nucleus of vagus nerve
+http://www.wikidata.org/entity/Q5298804,A14.1.05.604,dorsal raphe nucleus
+http://www.wikidata.org/entity/Q5298811,A14.1.05.312,dorsal trigeminal tract
+http://www.wikidata.org/entity/Q5298925,A14.1.08.917,dorsomedial hypothalamic nucleus
+http://www.wikidata.org/entity/Q5298925,A14.1.08.922,dorsomedial hypothalamic nucleus
+http://www.wikidata.org/entity/Q182228,A14.1.03.009,brain stem
+http://www.wikidata.org/entity/Q184215,A14.1.08.101,thalamus
+http://www.wikidata.org/entity/Q184215,A14.1.08.601,thalamus
+http://www.wikidata.org/entity/Q604747,A14.1.09.524,internal capsule
+http://www.wikidata.org/entity/Q6029363,A14.1.09.556,inferior longitudinal fasciculus
+http://www.wikidata.org/entity/Q6029425,A14.1.04.255,inferior salivatory nucleus
+http://www.wikidata.org/entity/Q6045604,A14.1.04.264,intercalated nucleus
+http://www.wikidata.org/entity/Q6047770,A14.1.04.109,internal arcuate fibers
+http://www.wikidata.org/entity/Q6056264,A14.1.01.212,interpeduncular cistern
+http://www.wikidata.org/entity/Q6088883,A14.1.09.232,isthmus of cingulate gyrus
+http://www.wikidata.org/entity/Q191561,A14.1.09.111,poles of cerebral hemispheres
+http://www.wikidata.org/entity/Q191561,A14.1.09.133,poles of cerebral hemispheres
+http://www.wikidata.org/entity/Q1089501,A14.1.01.104,tentorium cerebelli
+http://www.wikidata.org/entity/Q1109417,A14.1.06.015,superior colliculus
+http://www.wikidata.org/entity/Q1115649,A14.1.08.414,habenular commissure
+http://www.wikidata.org/entity/Q1132309,A14.1.09.502,caudate nucleus
+http://www.wikidata.org/entity/Q726562,A14.1.09.304,neocortex
+http://www.wikidata.org/entity/Q726562,A14.1.09.307,neocortex
+http://www.wikidata.org/entity/Q7228296,A14.1.05.202,pontine nuclei
+http://www.wikidata.org/entity/Q7228297,A14.1.05.602,pontine raphe nucleus
+http://www.wikidata.org/entity/Q7228298,A14.1.05.301,pontine tegmentum
+http://www.wikidata.org/entity/Q7228319,A14.1.05.110,Pontocerebellar fibers
+http://www.wikidata.org/entity/Q7234197,A14.1.09.286,posterior horn of lateral ventricle
+http://www.wikidata.org/entity/Q7234198,A14.1.02.023,posterior horn of spinal cord
+http://www.wikidata.org/entity/Q646944,A14.1.06.004,cerebral peduncle
+http://www.wikidata.org/entity/Q189033,A14.1.03.003,medulla oblongata
+http://www.wikidata.org/entity/Q190634,A14.1.02.019,central canal of spinal cord
+http://www.wikidata.org/entity/Q571057,A14.1.02.215,lateral column
+http://www.wikidata.org/entity/Q571057,A14.1.04.007,lateral column
+http://www.wikidata.org/entity/Q5596718,A14.1.09.312,internal granular layer
+http://www.wikidata.org/entity/Q5608274,A14.1.02.101,grey column
+http://www.wikidata.org/entity/Q5620438,A14.1.04.008,inferior olivary nucleus
+http://www.wikidata.org/entity/Q5620438,A14.1.04.219,inferior olivary nucleus
+http://www.wikidata.org/entity/Q5636702,A14.1.08.005,habenular trigone
+http://www.wikidata.org/entity/Q5852875,A14.1.09.152,short gyri of insula
+http://www.wikidata.org/entity/Q5959627,A14.1.05.708,hypoglossal trigone
+http://www.wikidata.org/entity/Q5961223,A14.1.08.422,Hypothalamic sulcus
+http://www.wikidata.org/entity/Q5976158,A14.1.09.208,paracentral sulcus
+http://www.wikidata.org/entity/Q4771374,A14.1.02.007,anterior median fissure of spinal cord
+http://www.wikidata.org/entity/Q4771375,A14.1.04.001,anterior median fissure of the medulla oblongata
+http://www.wikidata.org/entity/Q4771380,A14.1.09.416,Anterior olfactory nucleus
+http://www.wikidata.org/entity/Q4771382,A14.1.08.603,anterior nuclei of thalamus
+http://www.wikidata.org/entity/Q4771386,A14.1.09.437,anterior perforated substance
+http://www.wikidata.org/entity/Q4771387,A14.1.02.212,anterior raphespinal tract
+http://www.wikidata.org/entity/Q4771387,A14.1.04.123,anterior raphespinal tract
+http://www.wikidata.org/entity/Q4771397,A14.1.02.214,Anterior spinothalamic tract
+http://www.wikidata.org/entity/Q4771411,A14.1.05.311,anterior trigeminothalamic tract
+http://www.wikidata.org/entity/Q4771417,A14.1.02.305,anterior white commissure
+http://www.wikidata.org/entity/Q4771430,A14.1.04.005,anterolateral sulcus of medulla
+http://www.wikidata.org/entity/Q4771431,A14.1.02.010,anterolateral sulcus of spinal cord
+http://www.wikidata.org/entity/Q4783571,A14.1.01.206,arachnoid trabeculae
+http://www.wikidata.org/entity/Q4784776,A14.1.07.401,Arbor vitae
+http://www.wikidata.org/entity/Q4787733,A14.1.04.256,arcuate nucleus
+http://www.wikidata.org/entity/Q4809336,A14.1.00.016,Association fiber
+http://www.wikidata.org/entity/Q4809336,A14.1.09.553,Association fiber
+http://www.wikidata.org/entity/Q5152886,A14.1.00.017,commissural fiber
+http://www.wikidata.org/entity/Q5152886,A14.1.09.569,commissural fiber
+http://www.wikidata.org/entity/Q5154883,A14.1.07.201,posterior lobe of cerebellum
+http://www.wikidata.org/entity/Q5173288,A14.1.05.107,corticopontine fibers
+http://www.wikidata.org/entity/Q15943720,A14.1.09.153,central insular sulcus
+http://www.wikidata.org/entity/Q16508661,A14.1.09.137,temporal pole
+http://www.wikidata.org/entity/Q16544814,A14.1.05.714,fastigium
+http://www.wikidata.org/entity/Q185080,A14.1.03.005,mesencephalon
+http://www.wikidata.org/entity/Q2070480,A14.1.04.111,medial lemniscus
+http://www.wikidata.org/entity/Q2070480,A14.1.06.207,medial lemniscus
+http://www.wikidata.org/entity/Q2070480,A14.1.08.672,medial lemniscus
+http://www.wikidata.org/entity/Q750588,A14.1.00.021,reticular formation
+http://www.wikidata.org/entity/Q750588,A14.1.05.403,reticular formation
+http://www.wikidata.org/entity/Q750588,A14.1.06.327,reticular formation
+http://www.wikidata.org/entity/Q444192,A14.1.08.909,paraventricular nucleus of hypothalamus
+http://www.wikidata.org/entity/Q464210,A14.1.09.501,basal ganglia
+http://www.wikidata.org/entity/Q4391978,A14.1.09.205,subparietal sulcus
+http://www.wikidata.org/entity/Q4439841,A14.1.09.303,paleocortex
+http://www.wikidata.org/entity/Q4465020,A14.1.06.011,midbrain tectum
+http://www.wikidata.org/entity/Q4465020,A14.1.06.601,midbrain tectum
+http://www.wikidata.org/entity/Q4684739,A14.1.09.628,adrenergic cell group C1
+http://www.wikidata.org/entity/Q4738008,A14.1.09.333,alveus of hippocampus
+http://www.wikidata.org/entity/Q4749521,A14.1.09.404,amygdalohippocampal area
+http://www.wikidata.org/entity/Q46943564,A14.1.02.015,thoracic cord
+http://www.wikidata.org/entity/Q46943989,A14.1.02.016,lumbar cord
+http://www.wikidata.org/entity/Q46944398,A14.1.02.017,sacral cord
+http://www.wikidata.org/entity/Q46944906,A14.1.02.018,coccygeal cord
+http://www.wikidata.org/entity/Q7234198,A14.1.02.114,posterior horn of spinal cord
+http://www.wikidata.org/entity/Q7234198,A14.1.02.115,posterior horn of spinal cord
+http://www.wikidata.org/entity/Q7234220,A14.1.04.020,posterior median sulcus of medulla oblongata
+http://www.wikidata.org/entity/Q7234220,A14.1.05.703,posterior median sulcus of medulla oblongata
+http://www.wikidata.org/entity/Q7234221,A14.1.02.008,posterior median sulcus of spinal cord
+http://www.wikidata.org/entity/Q7234223,A14.1.08.939,posterior nucleus of hypothalamus
+http://www.wikidata.org/entity/Q7234250,A14.1.02.135,posterior thoracic nucleus
+http://www.wikidata.org/entity/Q7234267,A14.1.04.012,posterolateral sulcus of medulla oblongata
+http://www.wikidata.org/entity/Q7234268,A14.1.02.011,posterolateral sulcus of spinal cord
+http://www.wikidata.org/entity/Q7234269,A14.1.02.228,posterolateral fasiculus
+http://www.wikidata.org/entity/Q7240592,A14.1.08.407,preoptic area
+http://www.wikidata.org/entity/Q7243129,A14.1.07.119,primary fissure of cerebellum
+http://www.wikidata.org/entity/Q7245091,A14.1.05.406,principal sensory nucleus of trigeminal nerve
+http://www.wikidata.org/entity/Q7249448,A14.1.00.018,projection fiber
+http://www.wikidata.org/entity/Q17111409,A14.1.04.013,inferior cerebellar peduncle
+http://www.wikidata.org/entity/Q17111409,A14.1.07.413,inferior cerebellar peduncle
+http://www.wikidata.org/entity/Q17111418,A14.1.09.287,inferior horn of lateral ventricle
+http://www.wikidata.org/entity/Q17112348,A14.1.02.022,lateral horn of spinal cord
+http://www.wikidata.org/entity/Q17112348,A14.1.02.132,lateral horn of spinal cord
+http://www.wikidata.org/entity/Q17118406,A14.1.08.642,ventral posteromedial nucleus
+http://www.wikidata.org/entity/Q17118801,A14.1.04.209,accessory cuneate nucleus
+http://www.wikidata.org/entity/Q17125528,A14.1.05.007,superior medullary velum
+http://www.wikidata.org/entity/Q17125528,A14.1.05.719,superior medullary velum
+http://www.wikidata.org/entity/Q17125841,A14.1.08.929,lateral hypothalamus
+http://www.wikidata.org/entity/Q17126287,A14.1.09.236,hippocampal sulcus
+http://www.wikidata.org/entity/Q17127342,A14.1.04.319,nucleus raphe obscurus
+http://www.wikidata.org/entity/Q17130717,A14.1.01.105,tentorial incisure
+http://www.wikidata.org/entity/Q17130778,A14.1.05.505,paramedian reticular nucleus
+http://www.wikidata.org/entity/Q17132761,A14.1.09.511,internal globus pallidus
+http://www.wikidata.org/entity/Q17137094,A14.1.02.119,substantia gelatinosa of Rolando
+http://www.wikidata.org/entity/Q9606,A14.1.02.001,spinal cord
+http://www.wikidata.org/entity/Q192419,A14.1.03.007,diencephalon
+http://www.wikidata.org/entity/Q192419,A14.1.08.001,diencephalon
+http://www.wikidata.org/entity/Q7308967,A14.1.09.327,hippocampus proper
+http://www.wikidata.org/entity/Q7308968,A14.1.09.329,Region II of hippocampus proper
+http://www.wikidata.org/entity/Q7308969,A14.1.09.331,Region IV of hippocampus proper
+http://www.wikidata.org/entity/Q7308972,A14.1.09.328,Region I of hippocampus proper
+http://www.wikidata.org/entity/Q7316741,A14.1.04.124,reticulospinal tract
+http://www.wikidata.org/entity/Q7320540,A14.1.09.240,rhinal sulcus
+http://www.wikidata.org/entity/Q7370077,A14.1.09.242,rostrum of corpus callosum
+http://www.wikidata.org/entity/Q7376189,A14.1.04.135,rubro-olivary tract
+http://www.wikidata.org/entity/Q7376189,A14.1.06.214,rubro-olivary tract
+http://www.wikidata.org/entity/Q7452044,A14.1.09.266,septal nuclei
+http://www.wikidata.org/entity/Q848340,A14.1.09.132,occipital lobe
+http://www.wikidata.org/entity/Q849277,A14.1.08.002,epithalamus
+http://www.wikidata.org/entity/Q849277,A14.1.08.501,epithalamus
+http://www.wikidata.org/entity/Q866106,A14.1.08.408,tuber cinereum
+http://www.wikidata.org/entity/Q956517,A14.1.09.128,postcentral gyrus
+http://www.wikidata.org/entity/Q961620,A14.1.09.224,cuneus
+http://www.wikidata.org/entity/Q968731,A14.1.04.102,pyramidal tracts
+http://www.wikidata.org/entity/Q968731,A14.1.06.102,pyramidal tracts
+http://www.wikidata.org/entity/Q662322,A14.1.08.410,third ventricle
+http://www.wikidata.org/entity/Q6495580,A14.1.02.219,lateral corticospinal tract
+http://www.wikidata.org/entity/Q6495596,A14.1.08.608,lateral dorsal nucleus of thalamus
+http://www.wikidata.org/entity/Q6495612,A14.1.09.509,external globus pallidus
+http://www.wikidata.org/entity/Q6495659,A14.1.05.441,lateral parabrachial nucleus
+http://www.wikidata.org/entity/Q6495670,A14.1.02.216,Lateral proper fasciculus
+http://www.wikidata.org/entity/Q6495681,A14.1.05.717,lateral recess
+http://www.wikidata.org/entity/Q6495688,A14.1.04.308,lateral reticular nucleus
+http://www.wikidata.org/entity/Q6495704,A14.1.02.225,lateral spinothalamic tract
+http://www.wikidata.org/entity/Q6495728,A14.1.05.427,lateral vestibular nucleus
+http://www.wikidata.org/entity/Q6495729,A14.1.02.206,lateral vestibulospinal tract
+http://www.wikidata.org/entity/Q6495729,A14.1.04.131,lateral vestibulospinal tract
+http://www.wikidata.org/entity/Q6514826,A14.1.08.413,suprapineal recess
+http://www.wikidata.org/entity/Q6523334,A14.1.08.664,lenticular fasciculus
+http://www.wikidata.org/entity/Q6523334,A14.1.09.521,lenticular fasciculus
+http://www.wikidata.org/entity/Q6549215,A14.1.09.155,limen insulae
+http://www.wikidata.org/entity/Q6554087,A14.1.07.103,lingula of cerebellum
+http://www.wikidata.org/entity/Q6642944,A14.1.08.602,list of thalamic nuclei
+http://www.wikidata.org/entity/Q653741,A14.1.09.557,superior longitudinal fasciculus
+http://www.wikidata.org/entity/Q6143995,A14.1.09.204,marginal sulcus
+http://www.wikidata.org/entity/Q6319155,A14.1.04.119,juxtarestiform body
+http://www.wikidata.org/entity/Q6319155,A14.1.07.415,juxtarestiform body
+http://www.wikidata.org/entity/Q6412501,A14.1.09.125,inferior parietal lobule
+http://www.wikidata.org/entity/Q972250,A14.1.09.103,central sulcus
+http://www.wikidata.org/entity/Q2490706,A14.1.09.127,intraparietal sulcus
+http://www.wikidata.org/entity/Q2511666,A14.1.08.673,optic radiation
+http://www.wikidata.org/entity/Q2511666,A14.1.09.542,optic radiation
+http://www.wikidata.org/entity/Q2511666,A14.1.09.547,optic radiation
+http://www.wikidata.org/entity/Q2602063,A14.1.09.003,pallium
+http://www.wikidata.org/entity/Q203800,A14.1.08.421,anterior commissure
+http://www.wikidata.org/entity/Q1970226,A14.1.09.225,calcarine fissure
+http://www.wikidata.org/entity/Q2003177,A14.1.09.285,calcar avis
+http://www.wikidata.org/entity/Q2004154,A14.1.08.615,intralaminar nuclei of thalamus
+http://www.wikidata.org/entity/Q2004163,A14.1.08.627,midline nuclear group
+http://www.wikidata.org/entity/Q2004165,A14.1.04.242,vestibular nuclei
+http://www.wikidata.org/entity/Q2004165,A14.1.05.425,vestibular nuclei
+http://www.wikidata.org/entity/Q2004178,A14.1.07.409,emboliform nucleus
+http://www.wikidata.org/entity/Q2004182,A14.1.07.411,fastigial nucleus
+http://www.wikidata.org/entity/Q732362,A14.1.09.145,superior temporal sulcus
+http://www.wikidata.org/entity/Q744385,A14.1.09.136,temporal lobe
+http://www.wikidata.org/entity/Q749520,A14.1.09.110,frontal lobe
+http://www.wikidata.org/entity/Q2004185,A14.1.07.407,dentate nucleus
+http://www.wikidata.org/entity/Q2004195,A14.1.04.202,gracile nucleus
+http://www.wikidata.org/entity/Q2004197,A14.1.05.412,facial motor nucleus
+http://www.wikidata.org/entity/Q2004202,A14.1.05.411,abducens nucleus
+http://www.wikidata.org/entity/Q2004211,A14.1.06.319,Trochlear nucleus
+http://www.wikidata.org/entity/Q2004222,A14.1.05.413,superior salivary nucleus
+http://www.wikidata.org/entity/Q2030057,A14.1.08.940,organum vasculosum of lamina terminalis
+http://www.wikidata.org/entity/Q2030058,A14.1.08.412,subfornical organ
+http://www.wikidata.org/entity/Q2030058,A14.1.09.449,subfornical organ
+http://www.wikidata.org/entity/Q2061493,A14.1.04.257,raphe nuclei
+http://www.wikidata.org/entity/Q2061493,A14.1.04.318,raphe nuclei
+http://www.wikidata.org/entity/Q2061493,A14.1.05.402,raphe nuclei
+http://www.wikidata.org/entity/Q2061493,A14.1.05.601,raphe nuclei
+http://www.wikidata.org/entity/Q2061493,A14.1.06.401,raphe nuclei
+http://www.wikidata.org/entity/Q192570,A14.1.03.010,pons
+http://www.wikidata.org/entity/Q7835445,A14.1.09.135,transverse occipital sulcus
+http://www.wikidata.org/entity/Q7835580,A14.1.05.315,trapezoid body
+http://www.wikidata.org/entity/Q7840143,A14.1.09.115,triangular part of inferior frontal gyrus
+http://www.wikidata.org/entity/Q7841673,A14.1.05.410,trigeminal motor nucleus
+http://www.wikidata.org/entity/Q7850864,A14.1.08.932,tuberomammillary nucleus
+http://www.wikidata.org/entity/Q7903729,A14.1.07.221,uvula of cerebellum
+http://www.wikidata.org/entity/Q7911911,A14.1.07.005,vallecula of cerebellum
+http://www.wikidata.org/entity/Q7920280,A14.1.08.652,ventral anterior nucleus
+http://www.wikidata.org/entity/Q7920292,A14.1.09.438,ventral pallidum
+http://www.wikidata.org/entity/Q7920295,A14.1.08.641,ventral posterolateral nucleus
+http://www.wikidata.org/entity/Q7920295,A14.1.08.656,ventral posterolateral nucleus
+http://www.wikidata.org/entity/Q7920296,A14.1.09.439,ventral striatum
+http://www.wikidata.org/entity/Q7920297,A14.1.08.959,ventral supraoptic decussation
+http://www.wikidata.org/entity/Q7920336,A14.1.08.640,ventrobasal complex
+http://www.wikidata.org/entity/Q7920337,A14.1.08.928,ventromedial nucleus
+http://www.wikidata.org/entity/Q615697,A14.1.09.557,arcuate fasciculus
+http://www.wikidata.org/entity/Q619284,A14.1.02.220,rubrospinal tract
+http://www.wikidata.org/entity/Q619284,A14.1.04.136,rubrospinal tract
+http://www.wikidata.org/entity/Q619284,A14.1.05.332,rubrospinal tract
+http://www.wikidata.org/entity/Q619284,A14.1.06.213,rubrospinal tract
+http://www.wikidata.org/entity/Q623016,A14.1.06.501,cerebral aqueduct
+http://www.wikidata.org/entity/Q626274,A14.1.09.426,substantia innominata
+http://www.wikidata.org/entity/Q640532,A14.1.04.258,area postrema
+http://www.wikidata.org/entity/Q646150,A14.1.00.002,grey matter
+http://www.wikidata.org/entity/Q646150,A14.1.02.020,grey matter
+http://www.wikidata.org/entity/Q646150,A14.1.04.201,grey matter
+http://www.wikidata.org/entity/Q646150,A14.1.05.201,grey matter
+http://www.wikidata.org/entity/Q646150,A14.1.05.401,grey matter
+http://www.wikidata.org/entity/Q646150,A14.1.06.301,grey matter
+http://www.wikidata.org/entity/Q75839,A14.1.09.003,cerebral cortex
+http://www.wikidata.org/entity/Q253246,A14.1.08.923,arcuate nucleus
+http://www.wikidata.org/entity/Q258903,A14.1.09.305,allocortex
+http://www.wikidata.org/entity/Q267641,A14.1.08.003,habenula
+http://www.wikidata.org/entity/Q75839,A14.1.09.301,cerebral cortex
+http://www.wikidata.org/entity/Q75855,A14.1.03.008,cerebrum
+http://www.wikidata.org/entity/Q75855,A14.1.09.001,cerebrum
+http://www.wikidata.org/entity/Q7643594,A14.1.05.006,superior cerebellar peduncle
+http://www.wikidata.org/entity/Q7643594,A14.1.06.009,superior cerebellar peduncle
+http://www.wikidata.org/entity/Q7643594,A14.1.06.216,superior cerebellar peduncle
+http://www.wikidata.org/entity/Q7643594,A14.1.07.417,superior cerebellar peduncle
+http://www.wikidata.org/entity/Q7643594,A14.1.08.678,superior cerebellar peduncle
+http://www.wikidata.org/entity/Q7674872,A14.1.08.105,Taenia thalami
+http://www.wikidata.org/entity/Q7692864,A14.1.02.211,tectospinal tract
+http://www.wikidata.org/entity/Q7692864,A14.1.04.112,tectospinal tract
+http://www.wikidata.org/entity/Q7694748,A14.1.05.211,tegmental pontine reticular nucleus
+http://www.wikidata.org/entity/Q7694748,A14.1.05.506,tegmental pontine reticular nucleus
+http://www.wikidata.org/entity/Q7695593,A14.1.01.305,tela chorioidea of third ventricle
+http://www.wikidata.org/entity/Q7702751,A14.1.02.006,Terminal ventricle
+http://www.wikidata.org/entity/Q7709507,A14.1.08.679,thalamic fasciculus
+http://www.wikidata.org/entity/Q7709507,A14.1.09.523,thalamic fasciculus
+http://www.wikidata.org/entity/Q753278,A14.1.06.111,substantia nigra
+http://www.wikidata.org/entity/Q7577461,A14.1.02.122,spinal lamina V
+http://www.wikidata.org/entity/Q7577462,A14.1.02.124,spinal lamina VI
+http://www.wikidata.org/entity/Q7577476,A14.1.04.211,spinal trigeminal nucleus
+http://www.wikidata.org/entity/Q7577476,A14.1.05.404,spinal trigeminal nucleus
+http://www.wikidata.org/entity/Q7577630,A14.1.02.230,spino-olivary tract
+http://www.wikidata.org/entity/Q7577630,A14.1.04.117,spino-olivary tract
+http://www.wikidata.org/entity/Q7577630,A14.1.04.145,spino-olivary tract
+http://www.wikidata.org/entity/Q2758245,A14.1.05.323,anterior spinocerebellar tract
+http://www.wikidata.org/entity/Q2811592,A14.1.05.440,Kölliker-Fuse nucleus
+http://www.wikidata.org/entity/Q2860196,A14.1.09.302,archicortex
+http://www.wikidata.org/entity/Q28710459,A14.1.08.417,infundibular recess
+http://www.wikidata.org/entity/Q28718851,A14.1.08.503,lateral habenular nucleus
+http://www.wikidata.org/entity/Q28846049,A14.1.01.003,leptomeninx
+http://www.wikidata.org/entity/Q1813830,A14.1.09.418,nucleus basalis of Meynert
+http://www.wikidata.org/entity/Q1817033,A14.1.05.317,lateral lemniscus
+http://www.wikidata.org/entity/Q1817033,A14.1.06.204,lateral lemniscus
+http://www.wikidata.org/entity/Q1817033,A14.1.08.670,lateral lemniscus
+http://www.wikidata.org/entity/Q1824021,A14.1.05.718,lateral aperture
+http://www.wikidata.org/entity/Q1826571,A14.1.09.120,precentral sulcus
+http://www.wikidata.org/entity/Q1892702,A14.1.09.231,cingulate gyrus
+http://www.wikidata.org/entity/Q9090438,A14.1.05.709,Vagal trigone
+http://www.wikidata.org/entity/Q48360,A14.1.09.321,hippocampus
+http://www.wikidata.org/entity/Q4771335,A14.1.04.249,ventral cochlear nucleus
+http://www.wikidata.org/entity/Q4771341,A14.1.02.205,anterior corticospinal tract
+http://www.wikidata.org/entity/Q4771348,A14.1.02.202,anterior column
+http://www.wikidata.org/entity/Q4771351,A14.1.09.273,anterior horn of lateral ventricle
+http://www.wikidata.org/entity/Q4771352,A14.1.08.903,anterior hypothalamic nucleus
+http://www.wikidata.org/entity/Q4771370,A14.1.07.102,anterior lobe of cerebellum
+http://www.wikidata.org/entity/Q17143534,A14.1.04.321,nucleus raphe magnus
+http://www.wikidata.org/entity/Q17148165,A14.1.06.313,interpeduncular nucleus
+http://www.wikidata.org/entity/Q1929623,A14.1.09.272,lateral ventricle
+http://www.wikidata.org/entity/Q2456825,A14.1.03.003,myelencephalon
+http://www.wikidata.org/entity/Q18357381,A14.1.07.403,granular layer
+http://www.wikidata.org/entity/Q915729,A14.1.08.416,posterior commissure
+http://www.wikidata.org/entity/Q919109,A14.1.09.235,uncus
+http://www.wikidata.org/entity/Q926250,A14.1.01.304,choroid plexus
+http://www.wikidata.org/entity/Q926250,A14.1.01.306,choroid plexus
+http://www.wikidata.org/entity/Q926250,A14.1.01.307,choroid plexus
+http://www.wikidata.org/entity/Q926250,A14.1.05.715,choroid plexus
+http://www.wikidata.org/entity/Q926250,A14.1.09.279,choroid plexus
+http://www.wikidata.org/entity/Q1142223,A14.1.09.246,indusium griseum
+http://www.wikidata.org/entity/Q1148419,A14.1.08.419,lamina terminalis
+http://www.wikidata.org/entity/Q11345481,A14.1.09.230,limbic lobe
+http://www.wikidata.org/entity/Q11397859,A14.1.09.111,frontal pole
+http://www.wikidata.org/entity/Q11488663,A14.1.09.133,occipital pole
+http://www.wikidata.org/entity/Q223851,A14.1.09.241,corpus callosum
+http://www.wikidata.org/entity/Q2270424,A14.1.08.702,subthalamic nucleus
+http://www.wikidata.org/entity/Q2331256,A14.1.05.722,median aperture
+http://www.wikidata.org/entity/Q2359165,A14.1.02.239,posterior funiculus
+http://www.wikidata.org/entity/Q815334,A14.1.09.123,parietal lobe
+http://www.wikidata.org/entity/Q935726,A14.1.09.218,straight gyrus
+http://www.wikidata.org/entity/Q936818,A14.1.05.439,parabrachial nuclei
+http://www.wikidata.org/entity/Q949769,A14.1.04.003,pyramid of medulla
+http://www.wikidata.org/entity/Q950852,A14.1.06.302,oculomotor nucleus
+http://www.wikidata.org/entity/Q2361541,A14.1.01.202,subarachnoid space
+http://www.wikidata.org/entity/Q2414279,A14.1.09.506,lentiform nucleus
+http://www.wikidata.org/entity/Q2414901,A14.1.09.117,inferior frontal sulcus
+http://www.wikidata.org/entity/Q2447639,A14.1.04.120,solitary tract
+http://www.wikidata.org/entity/Q2447644,A14.1.05.325,central tegmental tract
+http://www.wikidata.org/entity/Q176007,A14.1.09.560,uncinate fasciculus
+http://www.wikidata.org/entity/Q1751717,A14.1.06.323,red nucleus
+http://www.wikidata.org/entity/Q1753418,A14.1.08.301,metathalamus
+http://www.wikidata.org/entity/Q1753418,A14.1.08.801,metathalamus
+http://www.wikidata.org/entity/Q1758383,A14.1.09.004,gyrus
+http://www.wikidata.org/entity/Q1759633,A14.1.09.518,globus pallidus
+http://www.wikidata.org/entity/Q822050,A14.1.00.009,white matter
+http://www.wikidata.org/entity/Q822050,A14.1.02.024,white matter
+http://www.wikidata.org/entity/Q822050,A14.1.02.201,white matter
+http://www.wikidata.org/entity/Q822050,A14.1.04.101,white matter
+http://www.wikidata.org/entity/Q822050,A14.1.05.102,white matter
+http://www.wikidata.org/entity/Q822050,A14.1.05.302,white matter
+http://www.wikidata.org/entity/Q822050,A14.1.06.201,white matter
+http://www.wikidata.org/entity/Q268930,A14.1.01.001,meninges
+http://www.wikidata.org/entity/Q271987,A14.1.02.112,accessory nerve
+http://www.wikidata.org/entity/Q7577644,A14.1.02.231,Spinoreticular tract
+http://www.wikidata.org/entity/Q7577652,A14.1.02.224,Spinotectal tract
+http://www.wikidata.org/entity/Q7577652,A14.1.04.141,Spinotectal tract
+http://www.wikidata.org/entity/Q7578549,A14.1.09.245,splenium
+http://www.wikidata.org/entity/Q7623541,A14.1.08.106,stria medullaris of thalamus
+http://www.wikidata.org/entity/Q7630884,A14.1.09.211,subcallosal area
+http://www.wikidata.org/entity/Q7631109,A14.1.01.109,subdural space
+http://www.wikidata.org/entity/Q7632220,A14.1.08.677,subthalamic fasciculus
+http://www.wikidata.org/entity/Q7632220,A14.1.09.522,subthalamic fasciculus
+http://www.wikidata.org/entity/Q2560248,A14.1.09.005,cerebral sulcus
+http://www.wikidata.org/entity/Q2700458,A14.1.04.138,spinothalamic tract
+http://www.wikidata.org/entity/Q2715105,A14.1.09.147,inferior temporal sulcus
+http://www.wikidata.org/entity/Q2724242,A14.1.09.005,cerebral lobe
+http://www.wikidata.org/entity/Q2758245,A14.1.02.226,anterior spinocerebellar tract
+http://www.wikidata.org/entity/Q2758245,A14.1.04.125,anterior spinocerebellar tract

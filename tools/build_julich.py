@@ -6,6 +6,7 @@ Input:  the JULICH folder from AFNI's Julich_v3.1.tgz
         Licence of the atlas: CC BY-NC-SA 4.0. Files made from it are under the same licence.
 Output (in data/):
   julich_labels.nii.gz   most likely cortical area per voxel (p >= 0.2), as area number (29..255, see PAD)
+  julich_subcortex_labels.nii.gz  same for the Julich subcortical nuclei
   julich_prob.bin.gz     per-voxel top-2 areas and probabilities (cropped box)
   julich_meta.json       label list, crop box, centroids
 Usage: python build_julich.py <JULICH folder> <data folder with template.nii.gz>
@@ -74,6 +75,10 @@ for a in areas:
 to_num = np.array([0] + [a["area_number"] for a in areas], np.uint8)
 disp = np.where((p1 >= 0.2) & cort[top1], to_num[top1], 0).astype(np.uint8)
 nib.save(nib.Nifti1Image(disp, aff), os.path.join(out, "julich_labels.nii.gz"))
+# Second display volume with the Julich subcortical nuclei (thalamic nuclei etc.), used by the
+# "how well studied" colour mode.
+disp_sub = np.where((p1 >= 0.2) & ~cort[top1] & (top1 > 0), to_num[top1], 0).astype(np.uint8)
+nib.save(nib.Nifti1Image(disp_sub, aff), os.path.join(out, "julich_subcortex_labels.nii.gz"))
 
 nz = np.argwhere(p1 >= 0.01); lo, hi = nz.min(0), nz.max(0) + 1
 sl = tuple(slice(a_, b_) for a_, b_ in zip(lo, hi))

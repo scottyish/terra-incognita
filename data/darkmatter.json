@@ -1,0 +1,1772 @@
+{
+"note": "Provisional catalogue. Names from Terminologia Anatomica via Wikidata (partial coverage) plus the subcortical structures of the viewer's atlases. Paper counts are PubMed records with the name (or listed synonyms) in the title or abstract, any species, so ambiguous names are over- or under-counted.",
+"built": "2026-12-20",
+"reference_total": 455,
+"reference": "Alkemade, Keuken & Forstmann 2013, Front Neuroanat, doi:10.3389/fnana.2013.00040",
+"structures": [
+{
+"name": "Abducens nucleus",
+"ta98": "A14.1.05.411",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"abducens nucleus"
+],
+"papers": 465,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22abducens%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Accessory cuneate nucleus",
+"ta98": "A14.1.04.209",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"accessory cuneate nucleus"
+],
+"papers": 12,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22accessory%20cuneate%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Amygdala",
+"ta98": "A14.1.09.402",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:amg"
+],
+"terms": [
+"amygdala"
+],
+"papers": 47541,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22amygdala%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Amygdalohippocampal area",
+"ta98": "A14.1.09.404",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"terms": [
+"amygdalohippocampal area"
+],
+"papers": 81,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22amygdalohippocampal%20area%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Anterior hypothalamic nucleus",
+"ta98": "A14.1.08.903",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"anterior hypothalamic nucleus"
+],
+"papers": 142,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Anterior nuclei of thalamus",
+"ta98": "A14.1.08.603",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"anterior nuclei of thalamus",
+"anterior thalamic nucleus",
+"anterior thalamic nuclei",
+"anterior nucleus of the thalamus"
+],
+"papers": 951,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22anterior%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22anterior%20thalamic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22anterior%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Anterior olfactory nucleus",
+"ta98": "A14.1.09.416",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"terms": [
+"anterior olfactory nucleus"
+],
+"papers": 594,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20olfactory%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Anterior pulvinar",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-PUa"
+],
+"terms": [
+"anterior pulvinar"
+],
+"papers": 44,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20pulvinar%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Anteromedial thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-AM"
+],
+"terms": [
+"anteromedial thalamic nucleus",
+"anteromedial nucleus of the thalamus",
+"anteromedial nucleus of thalamus"
+],
+"papers": 33,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anteromedial%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22anteromedial%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22anteromedial%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Anteroventral thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-AV"
+],
+"terms": [
+"anteroventral thalamic nucleus",
+"anteroventral nucleus of the thalamus",
+"anteroventral nucleus of thalamus"
+],
+"papers": 72,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anteroventral%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22anteroventral%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22anteroventral%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Arcuate nucleus",
+"ta98": "A14.1.04.256",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"arcuate nucleus"
+],
+"papers": 6717,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22arcuate%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Area postrema",
+"ta98": "A14.1.04.258",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"area postrema"
+],
+"papers": 2686,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22area%20postrema%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Basal nucleus of Meynert",
+"ta98": "A14.1.09.418",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:BasalForebrain-Ch-4",
+"massp:chn"
+],
+"terms": [
+"nucleus basalis of meynert",
+"basal nucleus of meynert",
+"nucleus basalis"
+],
+"papers": 2763,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20basalis%20of%20meynert%22%5BTitle/Abstract%5D%20OR%20%22basal%20nucleus%20of%20meynert%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20basalis%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Bed nucleus of the stria terminalis",
+"ta98": "",
+"region": "Basal forebrain / basal ganglia",
+"source": "atlas",
+"atlas_keys": [
+"julich:BasalForebrain-BST"
+],
+"terms": [
+"bed nucleus of the stria terminalis",
+"bed nucleus of stria terminalis"
+],
+"papers": 4100,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22bed%20nucleus%20of%20the%20stria%20terminalis%22%5BTitle/Abstract%5D%20OR%20%22bed%20nucleus%20of%20stria%20terminalis%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Caudal pontine reticular nucleus",
+"ta98": "A14.1.05.502",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"caudal pontine reticular nucleus"
+],
+"papers": 89,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22caudal%20pontine%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Caudate nucleus",
+"ta98": "A14.1.09.502",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:cau"
+],
+"terms": [
+"caudate nucleus"
+],
+"papers": 10947,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22caudate%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Central lateral (intralaminar) thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-CL"
+],
+"terms": [
+"central lateral thalamic nucleus",
+"central lateral nucleus of the thalamus",
+"central lateral nucleus of thalamus",
+"intralaminar thalamic nuclei"
+],
+"papers": 263,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22central%20lateral%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22central%20lateral%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22central%20lateral%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22intralaminar%20thalamic%20nuclei%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Centromedian nucleus",
+"ta98": "A14.1.08.618",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-CM"
+],
+"terms": [
+"centromedian nucleus",
+"centre median nucleus",
+"centromedian thalamic"
+],
+"papers": 381,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22centromedian%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22centre%20median%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22centromedian%20thalamic%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Claustrum",
+"ta98": "A14.1.09.421",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:cl"
+],
+"terms": [
+"claustrum"
+],
+"papers": 1545,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22claustrum%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Cuneate nucleus",
+"ta98": "A14.1.04.017",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"cuneate nucleus"
+],
+"papers": 743,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22cuneate%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Dentate nucleus (cerebellum)",
+"ta98": "",
+"region": "Cerebellum",
+"source": "atlas",
+"atlas_keys": [
+"julich:Cerebellum-Ndentd",
+"julich:Cerebellum-Ndentv"
+],
+"terms": [
+"cerebellar dentate nucleus",
+"dentate nucleus of the cerebellum",
+"dentate nucleus"
+],
+"papers": 1891,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22cerebellar%20dentate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dentate%20nucleus%20of%20the%20cerebellum%22%5BTitle/Abstract%5D%20OR%20%22dentate%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Dorsal cochlear nucleus",
+"ta98": "A14.1.04.248",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"dorsal cochlear nucleus"
+],
+"papers": 886,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20cochlear%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Dorsal nucleus of vagus nerve",
+"ta98": "A14.1.04.229",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"dorsal nucleus of vagus nerve",
+"dorsal motor nucleus of the vagus",
+"dorsal motor nucleus of vagus",
+"dorsal vagal nucleus"
+],
+"papers": 1740,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20vagus%20nerve%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20motor%20nucleus%20of%20the%20vagus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20motor%20nucleus%20of%20vagus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20vagal%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Dorsal raphe nucleus",
+"ta98": "A14.1.05.604",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:drn"
+],
+"terms": [
+"dorsal raphe nucleus",
+"dorsal raphe"
+],
+"papers": 5244,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20raphe%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20raphe%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Dorsomedial hypothalamic nucleus",
+"ta98": "A14.1.08.917",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"dorsomedial hypothalamic nucleus"
+],
+"papers": 382,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Facial colliculus",
+"ta98": "A14.1.05.705",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"facial colliculus"
+],
+"papers": 62,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22facial%20colliculus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Facial motor nucleus",
+"ta98": "A14.1.05.412",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"facial motor nucleus"
+],
+"papers": 276,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22facial%20motor%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Fastigial nucleus",
+"ta98": "",
+"region": "Cerebellum",
+"source": "atlas",
+"atlas_keys": [
+"julich:Cerebellum-Nfast"
+],
+"terms": [
+"fastigial nucleus"
+],
+"papers": 591,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22fastigial%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Fundus of caudate nucleus",
+"ta98": "",
+"region": "Basal forebrain / basal ganglia",
+"source": "atlas",
+"atlas_keys": [
+"julich:VentralStriatum-FuCd"
+],
+"terms": [
+"fundus of the caudate",
+"fundus striati"
+],
+"papers": 48,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22fundus%20of%20the%20caudate%22%5BTitle/Abstract%5D%20OR%20%22fundus%20striati%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Fundus of putamen",
+"ta98": "",
+"region": "Basal forebrain / basal ganglia",
+"source": "atlas",
+"atlas_keys": [
+"julich:VentralStriatum-FuP"
+],
+"terms": [
+"fundus of the putamen"
+],
+"papers": 0,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22fundus%20of%20the%20putamen%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Gigantocellular reticular nucleus",
+"ta98": "A14.1.04.302",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"gigantocellular reticular nucleus"
+],
+"papers": 179,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22gigantocellular%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Globus pallidus",
+"ta98": "A14.1.09.518",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"terms": [
+"globus pallidus"
+],
+"papers": 10600,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22globus%20pallidus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Globus pallidus, external segment",
+"ta98": "A14.1.09.509",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:gpe"
+],
+"terms": [
+"globus pallidus externus",
+"external globus pallidus",
+"globus pallidus externa",
+"external pallidum"
+],
+"papers": 583,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22globus%20pallidus%20externus%22%5BTitle/Abstract%5D%20OR%20%22external%20globus%20pallidus%22%5BTitle/Abstract%5D%20OR%20%22globus%20pallidus%20externa%22%5BTitle/Abstract%5D%20OR%20%22external%20pallidum%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Globus pallidus, internal segment",
+"ta98": "A14.1.09.511",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:gpi"
+],
+"terms": [
+"globus pallidus internus",
+"internal globus pallidus",
+"globus pallidus interna",
+"internal pallidum"
+],
+"papers": 2211,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22globus%20pallidus%20internus%22%5BTitle/Abstract%5D%20OR%20%22internal%20globus%20pallidus%22%5BTitle/Abstract%5D%20OR%20%22globus%20pallidus%20interna%22%5BTitle/Abstract%5D%20OR%20%22internal%20pallidum%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Gracile nucleus",
+"ta98": "A14.1.04.202",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"gracile nucleus"
+],
+"papers": 275,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22gracile%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Gracile tubercle",
+"ta98": "A14.1.04.019",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"gracile tubercle",
+"gracile tubercle",
+"gracile nucleus"
+],
+"papers": 276,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22gracile%20tubercle%22%5BTitle/Abstract%5D%20OR%20%22gracile%20tubercle%22%5BTitle/Abstract%5D%20OR%20%22gracile%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Habenula",
+"ta98": "A14.1.08.003",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"habenula"
+],
+"papers": 2994,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22habenula%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Habenular nucleus",
+"ta98": "A14.1.08.504",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"habenular nucleus"
+],
+"papers": 519,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22habenular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Hypoglossal nucleus",
+"ta98": "A14.1.04.227",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"hypoglossal nucleus"
+],
+"papers": 947,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22hypoglossal%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Inferior colliculus",
+"ta98": "",
+"region": "Midbrain",
+"source": "atlas",
+"atlas_keys": [
+"massp:ico"
+],
+"terms": [
+"inferior colliculus"
+],
+"papers": 4639,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22inferior%20colliculus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Inferior olivary nucleus",
+"ta98": "A14.1.04.008",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"inferior olivary nucleus"
+],
+"papers": 620,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Inferior pulvinar",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-PUi"
+],
+"terms": [
+"inferior pulvinar"
+],
+"papers": 125,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22inferior%20pulvinar%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Inferior salivatory nucleus",
+"ta98": "A14.1.04.255",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"inferior salivatory nucleus"
+],
+"papers": 30,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22inferior%20salivatory%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Inferior vestibular nucleus",
+"ta98": "A14.1.04.243",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"inferior vestibular nucleus"
+],
+"papers": 49,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22inferior%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Intercalated nucleus",
+"ta98": "A14.1.04.264",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"intercalated nucleus"
+],
+"papers": 51,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22intercalated%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Interpeduncular nucleus",
+"ta98": "A14.1.06.313",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"terms": [
+"interpeduncular nucleus"
+],
+"papers": 934,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interpeduncular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Interposed nucleus",
+"ta98": "",
+"region": "Cerebellum",
+"source": "atlas",
+"atlas_keys": [
+"julich:Cerebellum-Ninterp"
+],
+"terms": [
+"interposed nucleus",
+"interpositus nucleus",
+"nucleus interpositus"
+],
+"papers": 577,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interposed%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22interpositus%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20interpositus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "K\u00f6lliker-Fuse nucleus",
+"ta98": "A14.1.05.440",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"k\u00f6lliker-fuse nucleus"
+],
+"papers": 245,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22k%C3%B6lliker-fuse%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral dorsal thalamic nucleus",
+"ta98": "A14.1.08.608",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-LD"
+],
+"terms": [
+"lateral dorsal thalamic nucleus",
+"lateral dorsal nucleus of the thalamus",
+"lateral dorsal nucleus of thalamus",
+"laterodorsal thalamic nucleus",
+"laterodorsal nucleus of the thalamus",
+"laterodorsal nucleus of thalamus"
+],
+"papers": 49,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20dorsal%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20dorsal%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20dorsal%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22laterodorsal%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22laterodorsal%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22laterodorsal%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral geniculate nucleus",
+"ta98": "A14.1.08.302",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Metathalamus-CGL",
+"massp:lgn"
+],
+"terms": [
+"lateral geniculate nucleus"
+],
+"papers": 4995,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20geniculate%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral habenular nucleus",
+"ta98": "A14.1.08.503",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:lh"
+],
+"terms": [
+"lateral habenula",
+"lateral habenular nucleus"
+],
+"papers": 1473,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20habenula%22%5BTitle/Abstract%5D%20OR%20%22lateral%20habenular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral parabrachial nucleus",
+"ta98": "A14.1.05.441",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"lateral parabrachial nucleus"
+],
+"papers": 676,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral posterior thalamic nucleus",
+"ta98": "A14.1.08.609",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-LP"
+],
+"terms": [
+"lateral posterior thalamic nucleus",
+"lateral posterior nucleus of the thalamus",
+"lateral posterior nucleus of thalamus"
+],
+"papers": 93,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20posterior%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20posterior%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20posterior%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral pulvinar",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-PUl"
+],
+"terms": [
+"lateral pulvinar"
+],
+"papers": 108,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20pulvinar%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral reticular nucleus",
+"ta98": "A14.1.04.308",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"lateral reticular nucleus"
+],
+"papers": 549,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lateral vestibular nucleus",
+"ta98": "A14.1.05.427",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"lateral vestibular nucleus"
+],
+"papers": 475,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Laterodorsal tegmental nucleus",
+"ta98": "A14.1.06.318",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"terms": [
+"laterodorsal tegmental nucleus"
+],
+"papers": 433,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22laterodorsal%20tegmental%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Lentiform nucleus",
+"ta98": "A14.1.09.506",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"terms": [
+"lentiform nucleus"
+],
+"papers": 674,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lentiform%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Limitans nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-Li"
+],
+"terms": [
+"nucleus limitans",
+"limitans nucleus"
+],
+"papers": 37,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20limitans%22%5BTitle/Abstract%5D%20OR%20%22limitans%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Locus coeruleus",
+"ta98": "A14.1.05.436",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"locus coeruleus"
+],
+"papers": 9816,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22locus%20coeruleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Medial geniculate nucleus",
+"ta98": "A14.1.08.303",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Metathalamus-CGM",
+"massp:mgn"
+],
+"terms": [
+"medial geniculate nucleus",
+"medial geniculate body"
+],
+"papers": 1442,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20geniculate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medial%20geniculate%20body%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Medial habenular nucleus",
+"ta98": "A14.1.08.504",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"medial habenular nucleus"
+],
+"papers": 196,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20habenular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Medial parabrachial nucleus",
+"ta98": "A14.1.05.446",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"medial parabrachial nucleus"
+],
+"papers": 84,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Medial pulvinar",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-PUm"
+],
+"terms": [
+"medial pulvinar"
+],
+"papers": 199,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20pulvinar%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Medial septal nucleus (Ch1-2)",
+"ta98": "A14.1.09.269",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:BasalForebrain-Ch-123"
+],
+"terms": [
+"medial septal nucleus",
+"medial septum",
+"diagonal band of broca"
+],
+"papers": 3107,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20septal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medial%20septum%22%5BTitle/Abstract%5D%20OR%20%22diagonal%20band%20of%20broca%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Medial vestibular nucleus",
+"ta98": "A14.1.04.245",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"medial vestibular nucleus"
+],
+"papers": 682,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Median preoptic nucleus",
+"ta98": "A14.1.08.908",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"median preoptic nucleus"
+],
+"papers": 552,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22median%20preoptic%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Median raphe nucleus",
+"ta98": "A14.1.05.603",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:mrn"
+],
+"terms": [
+"median raphe nucleus",
+"median raphe"
+],
+"papers": 1519,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22median%20raphe%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22median%20raphe%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Mediodorsal thalamic nucleus",
+"ta98": "A14.1.08.622",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-MD"
+],
+"terms": [
+"mediodorsal thalamic nucleus",
+"mediodorsal nucleus of the thalamus",
+"mediodorsal nucleus of thalamus",
+"mediodorsal thalamus"
+],
+"papers": 1025,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22mediodorsal%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22mediodorsal%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22mediodorsal%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22mediodorsal%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Medioventral (reuniens) thalamic nucleus",
+"ta98": "A14.1.08.632",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-MV"
+],
+"terms": [
+"nucleus reuniens",
+"reuniens nucleus",
+"medioventral nucleus"
+],
+"papers": 371,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20reuniens%22%5BTitle/Abstract%5D%20OR%20%22reuniens%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medioventral%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Mesencephalic nucleus of trigeminal nerve",
+"ta98": "A14.1.05.409",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"mesencephalic nucleus of trigeminal nerve",
+"mesencephalic trigeminal nucleus",
+"mesencephalic nucleus of the trigeminal"
+],
+"papers": 458,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22mesencephalic%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20nucleus%20of%20the%20trigeminal%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Midline nuclear group",
+"ta98": "A14.1.08.627",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"midline nuclear group",
+"midline thalamic nuclei",
+"midline thalamus"
+],
+"papers": 411,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22midline%20nuclear%20group%22%5BTitle/Abstract%5D%20OR%20%22midline%20thalamic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22midline%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Nucleus accumbens",
+"ta98": "A14.1.09.440",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:VentralStriatum-AcbL",
+"julich:VentralStriatum-AcbM",
+"massp:acc"
+],
+"terms": [
+"nucleus accumbens"
+],
+"papers": 24222,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20accumbens%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Nucleus ambiguus",
+"ta98": "A14.1.04.253",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"nucleus ambiguus"
+],
+"papers": 1188,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20ambiguus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Nucleus prepositus",
+"ta98": "A14.1.04.265",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"nucleus prepositus"
+],
+"papers": 238,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20prepositus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Nucleus raphe magnus",
+"ta98": "A14.1.04.321",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"nucleus raphe magnus"
+],
+"papers": 756,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20raphe%20magnus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Nucleus raphe obscurus",
+"ta98": "A14.1.04.319",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"nucleus raphe obscurus"
+],
+"papers": 150,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20raphe%20obscurus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Nucleus raphe pallidus",
+"ta98": "A14.1.04.320",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"nucleus raphe pallidus"
+],
+"papers": 150,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20raphe%20pallidus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Oculomotor nucleus",
+"ta98": "A14.1.06.302",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"terms": [
+"oculomotor nucleus"
+],
+"papers": 600,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22oculomotor%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Olfactory tubercle",
+"ta98": "A14.1.09.433",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"terms": [
+"olfactory tubercle"
+],
+"papers": 1790,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22olfactory%20tubercle%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Oral pontine reticular nucleus",
+"ta98": "A14.1.05.503",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"oral pontine reticular nucleus"
+],
+"papers": 44,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22oral%20pontine%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Parafascicular nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-Pf"
+],
+"terms": [
+"parafascicular nucleus",
+"parafascicular thalamic"
+],
+"papers": 436,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parafascicular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parafascicular%20thalamic%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Paramedian reticular nucleus",
+"ta98": "A14.1.05.505",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"paramedian reticular nucleus"
+],
+"papers": 76,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22paramedian%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Paraventricular nucleus of hypothalamus",
+"ta98": "A14.1.08.909",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"paraventricular nucleus of hypothalamus"
+],
+"papers": 187,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22paraventricular%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Paraventricular thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-Pv"
+],
+"terms": [
+"paraventricular thalamic nucleus",
+"paraventricular nucleus of the thalamus",
+"paraventricular nucleus of thalamus"
+],
+"papers": 686,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22paraventricular%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22paraventricular%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22paraventricular%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Parvocellular reticular nucleus",
+"ta98": "A14.1.04.312",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"parvocellular reticular nucleus"
+],
+"papers": 51,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Pedunculopontine nucleus",
+"ta98": "A14.1.06.336",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:ppn"
+],
+"terms": [
+"pedunculopontine nucleus",
+"pedunculopontine tegmental nucleus"
+],
+"papers": 1541,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pedunculopontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22pedunculopontine%20tegmental%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Periaqueductal gray",
+"ta98": "A14.1.06.321",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:pag"
+],
+"terms": [
+"periaqueductal gray",
+"periaqueductal grey"
+],
+"papers": 6725,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22periaqueductal%20gray%22%5BTitle/Abstract%5D%20OR%20%22periaqueductal%20grey%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Periventricular nucleus",
+"ta98": "A14.1.08.924",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"periventricular nucleus"
+],
+"papers": 1016,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22periventricular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Pontine raphe nucleus",
+"ta98": "A14.1.05.602",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"pontine raphe nucleus"
+],
+"papers": 12,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pontine%20raphe%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Posterior nucleus of hypothalamus",
+"ta98": "A14.1.08.939",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"posterior nucleus of hypothalamus",
+"posterior hypothalamic nucleus",
+"posterior hypothalamus"
+],
+"papers": 1673,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20hypothalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Posterior thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-Po"
+],
+"terms": [
+"posterior thalamic nucleus",
+"posterior nucleus of the thalamus",
+"posterior nucleus of thalamus",
+"posterior thalamic nuclear group"
+],
+"papers": 316,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20thalamic%20nuclear%20group%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Preoptic area",
+"ta98": "A14.1.08.407",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"preoptic area"
+],
+"papers": 7890,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22preoptic%20area%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Pretectal area",
+"ta98": "A14.1.08.505",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"pretectal area"
+],
+"papers": 196,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pretectal%20area%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Principal sensory nucleus of trigeminal nerve",
+"ta98": "A14.1.05.406",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"principal sensory nucleus of trigeminal nerve",
+"principal sensory trigeminal nucleus",
+"main sensory trigeminal nucleus",
+"principal trigeminal nucleus"
+],
+"papers": 195,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22principal%20sensory%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22principal%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22main%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22principal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Putamen",
+"ta98": "A14.1.09.507",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:put"
+],
+"terms": [
+"putamen"
+],
+"papers": 19723,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22putamen%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Red nucleus",
+"ta98": "A14.1.06.323",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:rn"
+],
+"terms": [
+"red nucleus"
+],
+"papers": 2470,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22red%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Red nucleus, magnocellular part",
+"ta98": "",
+"region": "Midbrain",
+"source": "atlas",
+"atlas_keys": [
+"julich:Midbrain-NRm"
+],
+"terms": [
+"magnocellular red nucleus",
+"red nucleus magnocellular"
+],
+"papers": 78,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20red%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22red%20nucleus%20magnocellular%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Red nucleus, parvocellular part",
+"ta98": "",
+"region": "Midbrain",
+"source": "atlas",
+"atlas_keys": [
+"julich:Midbrain-NRp"
+],
+"terms": [
+"parvocellular red nucleus",
+"red nucleus parvocellular"
+],
+"papers": 34,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20red%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22red%20nucleus%20parvocellular%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Reticular thalamic nucleus",
+"ta98": "A14.1.08.638",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-Rt"
+],
+"terms": [
+"reticular thalamic nucleus",
+"reticular nucleus of the thalamus",
+"reticular nucleus of thalamus",
+"thalamic reticular nucleus"
+],
+"papers": 1475,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22reticular%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22reticular%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22reticular%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22thalamic%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Solitary nucleus",
+"ta98": "A14.1.04.230",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"solitary nucleus"
+],
+"papers": 316,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22solitary%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Spinal trigeminal nucleus",
+"ta98": "A14.1.04.211",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"spinal trigeminal nucleus"
+],
+"papers": 1251,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Subcallosal area",
+"ta98": "A14.1.09.211",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"terms": [
+"subcallosal area"
+],
+"papers": 58,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22subcallosal%20area%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Subparafascicular nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-sPf"
+],
+"terms": [
+"subparafascicular nucleus"
+],
+"papers": 43,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22subparafascicular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Substantia innominata",
+"ta98": "A14.1.09.426",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"terms": [
+"substantia innominata"
+],
+"papers": 835,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22substantia%20innominata%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Substantia nigra",
+"ta98": "A14.1.06.111",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:sn"
+],
+"terms": [
+"substantia nigra"
+],
+"papers": 28499,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22substantia%20nigra%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Substantia nigra pars compacta",
+"ta98": "",
+"region": "Midbrain",
+"source": "atlas",
+"atlas_keys": [
+"julich:Midbrain-SNC"
+],
+"terms": [
+"substantia nigra pars compacta"
+],
+"papers": 5367,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22substantia%20nigra%20pars%20compacta%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Substantia nigra pars reticulata",
+"ta98": "",
+"region": "Midbrain",
+"source": "atlas",
+"atlas_keys": [
+"julich:Midbrain-SNR"
+],
+"terms": [
+"substantia nigra pars reticulata"
+],
+"papers": 1864,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22substantia%20nigra%20pars%20reticulata%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Subthalamic nucleus",
+"ta98": "A14.1.08.702",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Subthalamus-STN",
+"massp:stn"
+],
+"terms": [
+"subthalamic nucleus"
+],
+"papers": 8312,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22subthalamic%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Superior colliculus",
+"ta98": "A14.1.06.015",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"massp:sco"
+],
+"terms": [
+"superior colliculus"
+],
+"papers": 7200,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superior%20colliculus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Superior salivary nucleus",
+"ta98": "A14.1.05.413",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"superior salivary nucleus",
+"superior salivatory nucleus",
+"superior salivary nucleus"
+],
+"papers": 130,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superior%20salivary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22superior%20salivatory%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22superior%20salivary%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Superior vestibular nucleus",
+"ta98": "A14.1.05.429",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"superior vestibular nucleus"
+],
+"papers": 178,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superior%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Suprachiasmatic nucleus",
+"ta98": "A14.1.08.911",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"suprachiasmatic nucleus"
+],
+"papers": 6562,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22suprachiasmatic%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Suprageniculate nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-Sg"
+],
+"terms": [
+"suprageniculate nucleus"
+],
+"papers": 121,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22suprageniculate%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Supraoptic nucleus",
+"ta98": "A14.1.08.912",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"supraoptic nucleus"
+],
+"papers": 3034,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22supraoptic%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Tegmental pontine reticular nucleus",
+"ta98": "A14.1.05.211",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"tegmental pontine reticular nucleus",
+"nucleus reticularis tegmenti pontis",
+"reticulotegmental nucleus"
+],
+"papers": 253,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tegmental%20pontine%20reticular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20reticularis%20tegmenti%20pontis%22%5BTitle/Abstract%5D%20OR%20%22reticulotegmental%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Thalamus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"massp:tha"
+],
+"terms": [
+"thalamus"
+],
+"papers": 47110,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Trigeminal motor nucleus",
+"ta98": "A14.1.05.410",
+"region": "Pons",
+"source": "TA98 (Wikidata)",
+"terms": [
+"trigeminal motor nucleus"
+],
+"papers": 413,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22trigeminal%20motor%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Trochlear nucleus",
+"ta98": "A14.1.06.319",
+"region": "Midbrain",
+"source": "TA98 (Wikidata)",
+"terms": [
+"trochlear nucleus"
+],
+"papers": 161,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22trochlear%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Tuber cinereum",
+"ta98": "A14.1.08.408",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"tuber cinereum"
+],
+"papers": 255,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tuber%20cinereum%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Tuberomammillary nucleus",
+"ta98": "A14.1.08.932",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"tuberomammillary nucleus"
+],
+"papers": 390,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tuberomammillary%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral anterior nucleus",
+"ta98": "A14.1.08.652",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"ventral anterior nucleus"
+],
+"papers": 103,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20anterior%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral anterior thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-VA",
+"julich:Thalamus-VAmc"
+],
+"terms": [
+"ventral anterior thalamic nucleus",
+"ventral anterior nucleus of the thalamus",
+"ventral anterior nucleus of thalamus",
+"ventroanterior thalamic nucleus",
+"ventroanterior nucleus of the thalamus",
+"ventroanterior nucleus of thalamus"
+],
+"papers": 30,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20anterior%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20anterior%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20anterior%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventroanterior%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventroanterior%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventroanterior%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral cochlear nucleus",
+"ta98": "A14.1.04.249",
+"region": "Medulla",
+"source": "TA98 (Wikidata)",
+"terms": [
+"ventral cochlear nucleus"
+],
+"papers": 680,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20cochlear%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral intermediate nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-VIM"
+],
+"terms": [
+"ventral intermediate nucleus",
+"ventralis intermedius"
+],
+"papers": 956,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20intermediate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventralis%20intermedius%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral lateral thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-VLA",
+"julich:Thalamus-VLP"
+],
+"terms": [
+"ventral lateral thalamic nucleus",
+"ventral lateral nucleus of the thalamus",
+"ventral lateral nucleus of thalamus",
+"ventrolateral thalamic nucleus",
+"ventrolateral nucleus of the thalamus",
+"ventrolateral nucleus of thalamus"
+],
+"papers": 244,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20lateral%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20lateral%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20lateral%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral medial thalamic nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-VM"
+],
+"terms": [
+"ventral medial thalamic nucleus",
+"ventral medial nucleus of the thalamus",
+"ventral medial nucleus of thalamus",
+"ventromedial thalamic nucleus",
+"ventromedial nucleus of the thalamus",
+"ventromedial nucleus of thalamus"
+],
+"papers": 144,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20medial%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20medial%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20medial%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventromedial%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventromedial%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventromedial%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral pallidum",
+"ta98": "A14.1.09.438",
+"region": "Basal forebrain / basal ganglia",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:VentralPallidum-VP"
+],
+"terms": [
+"ventral pallidum"
+],
+"papers": 1278,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20pallidum%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral posterior inferior nucleus",
+"ta98": "",
+"region": "Diencephalon",
+"source": "atlas",
+"atlas_keys": [
+"julich:Thalamus-VPi"
+],
+"terms": [
+"ventral posterior inferior nucleus",
+"ventroposterior inferior"
+],
+"papers": 36,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20posterior%20inferior%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventroposterior%20inferior%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral posterolateral nucleus",
+"ta98": "A14.1.08.641",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-VPL"
+],
+"terms": [
+"ventral posterolateral nucleus",
+"ventral posterior lateral nucleus",
+"ventroposterolateral"
+],
+"papers": 475,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20posterolateral%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20posterior%20lateral%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventroposterolateral%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral posteromedial nucleus",
+"ta98": "A14.1.08.642",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-VPM",
+"julich:Thalamus-VPMpc"
+],
+"terms": [
+"ventral posteromedial nucleus",
+"ventral posterior medial nucleus",
+"ventroposteromedial"
+],
+"papers": 343,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20posteromedial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20posterior%20medial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventroposteromedial%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventral tegmental area",
+"ta98": "",
+"region": "Midbrain",
+"source": "atlas",
+"atlas_keys": [
+"massp:vta"
+],
+"terms": [
+"ventral tegmental area"
+],
+"papers": 10567,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20tegmental%20area%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Ventromedial nucleus",
+"ta98": "A14.1.08.928",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"terms": [
+"ventromedial nucleus"
+],
+"papers": 1755,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventromedial%20nucleus%22%5BTitle/Abstract%5D"
+},
+{
+"name": "Zona incerta",
+"ta98": "A14.1.08.707",
+"region": "Diencephalon",
+"source": "TA98 (Wikidata)",
+"atlas_keys": [
+"julich:Thalamus-ZI"
+],
+"terms": [
+"zona incerta"
+],
+"papers": 1522,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22zona%20incerta%22%5BTitle/Abstract%5D"
+}
+]
+}

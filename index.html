@@ -31,6 +31,15 @@
         <label class="row"><input type="checkbox" id="toggle-subcortex" checked> MASSP 2.0 (subcortex)</label>
         <label class="row"><input type="checkbox" id="toggle-clip" checked> Cut away the brain in 3D</label>
         <p class="muted small">Tip: untick Julich-Brain (cortex) to see the subcortex inside the 3D brain.</p>
+        <div class="section-title">Colour by</div>
+        <div class="button-row" id="colour-buttons">
+          <button data-mode="atlas" class="active">Atlas</button>
+          <button data-mode="dark">How well studied</button>
+        </div>
+        <div id="dark-legend" class="legend" hidden>
+          <div class="legend-bar"></div>
+          <div class="legend-labels"><span>Few papers</span><span>Many papers</span></div>
+        </div>
         <label class="row">Atlas opacity <input type="range" id="opacity" min="0" max="100" value="70"></label>
         <button id="clear-selection" class="link">Show all structures</button>
       </section>
@@ -38,9 +47,23 @@
     <div id="viewer-wrap">
       <canvas id="gl"></canvas>
     </div>
-    <div id="info" aria-live="polite">
-      <div id="info-coords"></div>
-      <div id="info-body"><p class="muted">Move the pointer over a slice, or click in any view.</p></div>
+    <div id="info">
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="here" class="active">This spot</button>
+        <button role="tab" data-tab="dark">Dark matter</button>
+      </div>
+      <div id="tab-here" aria-live="polite">
+        <div id="info-coords"></div>
+        <div id="info-body"><p class="muted">Move the pointer over a slice, or click in any view.</p></div>
+      </div>
+      <div id="tab-dark" hidden>
+        <div id="dark-summary"></div>
+        <div class="row small">
+          <label><input type="checkbox" id="dark-unmapped"> Only structures with no 3D map</label>
+        </div>
+        <ul id="dark-list"></ul>
+        <p class="muted small" id="dark-note"></p>
+      </div>
     </div>
   </main>
   <footer>
