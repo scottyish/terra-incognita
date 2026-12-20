@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brain Viewer: an interactive 3D atlas of the human subcortex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Brain Viewer</h1>
+    <p class="tagline">Explore the human subcortex in 3D. Hover or click anywhere to see which structure you're probably in.</p>
+  </header>
+  <main>
+    <aside id="sidebar">
+      <section>
+        <label for="search" class="section-title">Find a structure</label>
+        <input id="search" type="search" placeholder="e.g. subthalamic, habenula" autocomplete="off">
+        <ul id="structure-list"></ul>
+      </section>
+      <section>
+        <div class="section-title">View</div>
+        <div class="button-row" id="view-buttons">
+          <button data-view="multi" class="active">All views</button>
+          <button data-view="render">3D</button>
+          <button data-view="axial">Axial</button>
+          <button data-view="coronal">Coronal</button>
+          <button data-view="sagittal">Sagittal</button>
+        </div>
+        <label class="row"><input type="checkbox" id="toggle-clip" checked> Cut away the brain in 3D</label>
+        <label class="row">Atlas opacity <input type="range" id="opacity" min="0" max="100" value="70"></label>
+        <button id="clear-selection" class="link">Show all structures</button>
+      </section>
+    </aside>
+    <div id="viewer-wrap">
+      <canvas id="gl"></canvas>
+    </div>
+    <div id="info" aria-live="polite">
+      <div id="info-coords"></div>
+      <div id="info-body"><p class="muted">Move the pointer over a slice, or click in any view.</p></div>
+    </div>
+  </main>
+  <footer>
+    Subcortical atlas: MASSP 2.0 lifespan probabilistic atlas,
+    <a href="https://doi.org/10.1162/imag_a_00560">Bazin et al. 2025, Imaging Neuroscience</a>
+    (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), built from the AHEAD 7T database.
+    Background: MNI152 2009 template. Viewer: <a href="https://github.com/niivue/niivue">NiiVue</a>.
+    Descriptions are short summaries for orientation, not medical advice.
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

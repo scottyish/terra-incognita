@@ -1,0 +1,804 @@
+{
+ "source": "MASSP 2.0 lifespan probabilistic atlas (Bazin et al. 2025, Imaging Neuroscience, doi:10.1162/imag_a_00560), CC BY 4.0",
+ "template": "MNI152 2009 symmetric T1, 1 mm (via nilearn)",
+ "affine": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   -98.0
+  ],
+  [
+   0.0,
+   1.0,
+   0.0,
+   -134.0
+  ],
+  [
+   0.0,
+   0.0,
+   1.0,
+   -72.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "shape": [
+  197,
+  233,
+  189
+ ],
+ "crop_lo": [
+  57,
+  70,
+  25
+ ],
+ "crop_shape": [
+  82,
+  96,
+  79
+ ],
+ "layout": "uint8 planes [label1, pct1, label2, pct2], each C-order over crop (i,j,k) with k fastest",
+ "labels": [
+  {
+   "index": 1,
+   "name": "Caudate",
+   "acronym": "cau",
+   "hemi": "l",
+   "centroid_mm": [
+    -14.5,
+    9.5,
+    9.0
+   ],
+   "volume_mm3": 5239.2
+  },
+  {
+   "index": 2,
+   "name": "Caudate",
+   "acronym": "cau",
+   "hemi": "r",
+   "centroid_mm": [
+    14.6,
+    10.9,
+    9.6
+   ],
+   "volume_mm3": 5331.9
+  },
+  {
+   "index": 3,
+   "name": "Subthalamic nucleus",
+   "acronym": "stn",
+   "hemi": "l",
+   "centroid_mm": [
+    -10.7,
+    -12.5,
+    -7.5
+   ],
+   "volume_mm3": 206.9
+  },
+  {
+   "index": 4,
+   "name": "Subthalamic nucleus",
+   "acronym": "stn",
+   "hemi": "r",
+   "centroid_mm": [
+    10.8,
+    -12.0,
+    -8.0
+   ],
+   "volume_mm3": 235.8
+  },
+  {
+   "index": 5,
+   "name": "Substantia nigra",
+   "acronym": "sn",
+   "hemi": "l",
+   "centroid_mm": [
+    -9.7,
+    -17.1,
+    -14.1
+   ],
+   "volume_mm3": 1008.5
+  },
+  {
+   "index": 6,
+   "name": "Substantia nigra",
+   "acronym": "sn",
+   "hemi": "r",
+   "centroid_mm": [
+    9.7,
+    -17.0,
+    -14.3
+   ],
+   "volume_mm3": 955.6
+  },
+  {
+   "index": 7,
+   "name": "Red nucleus",
+   "acronym": "rn",
+   "hemi": "l",
+   "centroid_mm": [
+    -5.3,
+    -19.2,
+    -9.6
+   ],
+   "volume_mm3": 418.8
+  },
+  {
+   "index": 8,
+   "name": "Red nucleus",
+   "acronym": "rn",
+   "hemi": "r",
+   "centroid_mm": [
+    5.3,
+    -18.9,
+    -9.6
+   ],
+   "volume_mm3": 409.8
+  },
+  {
+   "index": 9,
+   "name": "Globus pallidus pars interna",
+   "acronym": "gpi",
+   "hemi": "l",
+   "centroid_mm": [
+    -18.1,
+    -5.3,
+    -5.3
+   ],
+   "volume_mm3": 846.3
+  },
+  {
+   "index": 10,
+   "name": "Globus pallidus pars interna",
+   "acronym": "gpi",
+   "hemi": "r",
+   "centroid_mm": [
+    17.9,
+    -4.2,
+    -5.6
+   ],
+   "volume_mm3": 828.4
+  },
+  {
+   "index": 11,
+   "name": "Globus pallidus pars externa",
+   "acronym": "gpe",
+   "hemi": "l",
+   "centroid_mm": [
+    -21.5,
+    -2.9,
+    -1.8
+   ],
+   "volume_mm3": 2256.8
+  },
+  {
+   "index": 12,
+   "name": "Globus pallidus pars externa",
+   "acronym": "gpe",
+   "hemi": "r",
+   "centroid_mm": [
+    21.1,
+    -1.7,
+    -1.8
+   ],
+   "volume_mm3": 2144.8
+  },
+  {
+   "index": 13,
+   "name": "Thalamus",
+   "acronym": "tha",
+   "hemi": "l",
+   "centroid_mm": [
+    -12.7,
+    -19.4,
+    5.6
+   ],
+   "volume_mm3": 9680.6
+  },
+  {
+   "index": 14,
+   "name": "Thalamus",
+   "acronym": "tha",
+   "hemi": "r",
+   "centroid_mm": [
+    12.3,
+    -18.1,
+    5.8
+   ],
+   "volume_mm3": 9477.3
+  },
+  {
+   "index": 15,
+   "name": "Lateral ventricle",
+   "acronym": "vent",
+   "hemi": "l",
+   "centroid_mm": [
+    -15.1,
+    -14.7,
+    12.8
+   ],
+   "volume_mm3": 13357.1
+  },
+  {
+   "index": 16,
+   "name": "Lateral ventricle",
+   "acronym": "vent",
+   "hemi": "r",
+   "centroid_mm": [
+    15.2,
+    -14.1,
+    12.7
+   ],
+   "volume_mm3": 12498.8
+  },
+  {
+   "index": 17,
+   "name": "Third ventricle",
+   "acronym": "vent",
+   "hemi": "3",
+   "centroid_mm": [
+    0.1,
+    -18.0,
+    3.3
+   ],
+   "volume_mm3": 3420.8
+  },
+  {
+   "index": 18,
+   "name": "Fourth ventricle",
+   "acronym": "vent",
+   "hemi": "4",
+   "centroid_mm": [
+    -0.4,
+    -44.6,
+    -33.5
+   ],
+   "volume_mm3": 2238.5
+  },
+  {
+   "index": 19,
+   "name": "Amygdala",
+   "acronym": "amg",
+   "hemi": "l",
+   "centroid_mm": [
+    -25.3,
+    -4.8,
+    -21.7
+   ],
+   "volume_mm3": 2170.1
+  },
+  {
+   "index": 20,
+   "name": "Amygdala",
+   "acronym": "amg",
+   "hemi": "r",
+   "centroid_mm": [
+    24.7,
+    -3.6,
+    -21.7
+   ],
+   "volume_mm3": 2090.8
+  },
+  {
+   "index": 21,
+   "name": "Internal capsule",
+   "acronym": "ic",
+   "hemi": "l",
+   "centroid_mm": [
+    -19.8,
+    -4.3,
+    8.8
+   ],
+   "volume_mm3": 6421.5
+  },
+  {
+   "index": 22,
+   "name": "Internal capsule",
+   "acronym": "ic",
+   "hemi": "r",
+   "centroid_mm": [
+    19.5,
+    -2.7,
+    8.6
+   ],
+   "volume_mm3": 6349.3
+  },
+  {
+   "index": 23,
+   "name": "Ventral tegmental area",
+   "acronym": "vta",
+   "hemi": "l",
+   "centroid_mm": [
+    -3.0,
+    -18.1,
+    -12.4
+   ],
+   "volume_mm3": 324.2
+  },
+  {
+   "index": 24,
+   "name": "Ventral tegmental area",
+   "acronym": "vta",
+   "hemi": "r",
+   "centroid_mm": [
+    3.8,
+    -17.8,
+    -12.2
+   ],
+   "volume_mm3": 345.8
+  },
+  {
+   "index": 25,
+   "name": "Fornix",
+   "acronym": "fx",
+   "hemi": "lr",
+   "centroid_mm": [
+    0.1,
+    -17.3,
+    7.7
+   ],
+   "volume_mm3": 2051.0
+  },
+  {
+   "index": 26,
+   "name": "Periaqueductal gray",
+   "acronym": "pag",
+   "hemi": "l",
+   "centroid_mm": [
+    -2.4,
+    -30.9,
+    -10.7
+   ],
+   "volume_mm3": 359.0
+  },
+  {
+   "index": 27,
+   "name": "Periaqueductal gray",
+   "acronym": "pag",
+   "hemi": "r",
+   "centroid_mm": [
+    2.0,
+    -30.9,
+    -10.6
+   ],
+   "volume_mm3": 362.1
+  },
+  {
+   "index": 28,
+   "name": "Pedunculopontine nucleus",
+   "acronym": "ppn",
+   "hemi": "l",
+   "centroid_mm": [
+    -8.1,
+    -30.5,
+    -17.7
+   ],
+   "volume_mm3": 269.9
+  },
+  {
+   "index": 29,
+   "name": "Pedunculopontine nucleus",
+   "acronym": "ppn",
+   "hemi": "r",
+   "centroid_mm": [
+    7.6,
+    -30.0,
+    -17.3
+   ],
+   "volume_mm3": 305.1
+  },
+  {
+   "index": 30,
+   "name": "Claustrum",
+   "acronym": "cl",
+   "hemi": "l",
+   "centroid_mm": [
+    -34.6,
+    -2.7,
+    0.6
+   ],
+   "volume_mm3": 1154.1
+  },
+  {
+   "index": 31,
+   "name": "Claustrum",
+   "acronym": "cl",
+   "hemi": "r",
+   "centroid_mm": [
+    33.8,
+    0.8,
+    -1.8
+   ],
+   "volume_mm3": 984.9
+  },
+  {
+   "index": 32,
+   "name": "Inferior colliculus",
+   "acronym": "ico",
+   "hemi": "l",
+   "centroid_mm": [
+    -5.6,
+    -35.6,
+    -11.9
+   ],
+   "volume_mm3": 112.5
+  },
+  {
+   "index": 33,
+   "name": "Inferior colliculus",
+   "acronym": "ico",
+   "hemi": "r",
+   "centroid_mm": [
+    5.3,
+    -35.5,
+    -11.4
+   ],
+   "volume_mm3": 114.0
+  },
+  {
+   "index": 34,
+   "name": "Superior colliculus",
+   "acronym": "sco",
+   "hemi": "l",
+   "centroid_mm": [
+    -5.3,
+    -31.6,
+    -5.2
+   ],
+   "volume_mm3": 188.2
+  },
+  {
+   "index": 35,
+   "name": "Superior colliculus",
+   "acronym": "sco",
+   "hemi": "r",
+   "centroid_mm": [
+    5.2,
+    -31.6,
+    -5.2
+   ],
+   "volume_mm3": 185.5
+  },
+  {
+   "index": 36,
+   "name": "Lateral habenula",
+   "acronym": "lh",
+   "hemi": "l",
+   "centroid_mm": [
+    -3.3,
+    -24.5,
+    1.1
+   ],
+   "volume_mm3": 28.4
+  },
+  {
+   "index": 37,
+   "name": "Lateral habenula",
+   "acronym": "lh",
+   "hemi": "r",
+   "centroid_mm": [
+    3.5,
+    -24.0,
+    0.8
+   ],
+   "volume_mm3": 33.0
+  },
+  {
+   "index": 38,
+   "name": "Putamen",
+   "acronym": "put",
+   "hemi": "l",
+   "centroid_mm": [
+    -27.0,
+    1.3,
+    -0.6
+   ],
+   "volume_mm3": 7043.9
+  },
+  {
+   "index": 39,
+   "name": "Putamen",
+   "acronym": "put",
+   "hemi": "r",
+   "centroid_mm": [
+    26.4,
+    2.8,
+    -1.2
+   ],
+   "volume_mm3": 6966.4
+  },
+  {
+   "index": 40,
+   "name": "Accumbens",
+   "acronym": "acc",
+   "hemi": "l",
+   "centroid_mm": [
+    -11.6,
+    11.1,
+    -10.7
+   ],
+   "volume_mm3": 831.5
+  },
+  {
+   "index": 41,
+   "name": "Accumbens",
+   "acronym": "acc",
+   "hemi": "r",
+   "centroid_mm": [
+    9.9,
+    12.2,
+    -9.5
+   ],
+   "volume_mm3": 798.7
+  },
+  {
+   "index": 42,
+   "name": "Cornu ammonis 1",
+   "acronym": "ca1",
+   "hemi": "l",
+   "centroid_mm": [
+    -31.4,
+    -25.5,
+    -13.8
+   ],
+   "volume_mm3": 1147.1
+  },
+  {
+   "index": 43,
+   "name": "Cornu ammonis 1",
+   "acronym": "ca1",
+   "hemi": "r",
+   "centroid_mm": [
+    31.8,
+    -24.5,
+    -13.6
+   ],
+   "volume_mm3": 1259.1
+  },
+  {
+   "index": 44,
+   "name": "Cornu ammonis 2,3",
+   "acronym": "ca23",
+   "hemi": "l",
+   "centroid_mm": [
+    -28.9,
+    -28.9,
+    -6.4
+   ],
+   "volume_mm3": 472.1
+  },
+  {
+   "index": 45,
+   "name": "Cornu ammonis 2,3",
+   "acronym": "ca23",
+   "hemi": "r",
+   "centroid_mm": [
+    30.6,
+    -25.5,
+    -8.7
+   ],
+   "volume_mm3": 469.1
+  },
+  {
+   "index": 46,
+   "name": "Dentate gyrus",
+   "acronym": "dg",
+   "hemi": "l",
+   "centroid_mm": [
+    -30.3,
+    -24.7,
+    -13.4
+   ],
+   "volume_mm3": 643.4
+  },
+  {
+   "index": 47,
+   "name": "Dentate gyrus",
+   "acronym": "dg",
+   "hemi": "r",
+   "centroid_mm": [
+    30.1,
+    -23.9,
+    -12.7
+   ],
+   "volume_mm3": 676.3
+  },
+  {
+   "index": 48,
+   "name": "Pre/pro subiculum",
+   "acronym": "presub",
+   "hemi": "l",
+   "centroid_mm": [
+    -17.9,
+    -26.5,
+    -13.5
+   ],
+   "volume_mm3": 281.6
+  },
+  {
+   "index": 49,
+   "name": "Pre/pro subiculum",
+   "acronym": "presub",
+   "hemi": "r",
+   "centroid_mm": [
+    19.1,
+    -23.1,
+    -16.2
+   ],
+   "volume_mm3": 341.3
+  },
+  {
+   "index": 50,
+   "name": "Subiculum",
+   "acronym": "sub",
+   "hemi": "l",
+   "centroid_mm": [
+    -25.7,
+    -22.7,
+    -17.7
+   ],
+   "volume_mm3": 1352.7
+  },
+  {
+   "index": 51,
+   "name": "Subiculum",
+   "acronym": "sub",
+   "hemi": "r",
+   "centroid_mm": [
+    26.5,
+    -20.4,
+    -19.3
+   ],
+   "volume_mm3": 1280.2
+  },
+  {
+   "index": 52,
+   "name": "Uncus",
+   "acronym": "unc",
+   "hemi": "l",
+   "centroid_mm": [
+    -22.0,
+    -14.3,
+    -20.1
+   ],
+   "volume_mm3": 701.6
+  },
+  {
+   "index": 53,
+   "name": "Uncus",
+   "acronym": "unc",
+   "hemi": "r",
+   "centroid_mm": [
+    22.8,
+    -13.1,
+    -21.0
+   ],
+   "volume_mm3": 758.2
+  },
+  {
+   "index": 54,
+   "name": "Anterior commissure",
+   "acronym": "ac",
+   "hemi": "lr",
+   "centroid_mm": [
+    -1.2,
+    2.8,
+    -7.5
+   ],
+   "volume_mm3": 330.6
+  },
+  {
+   "index": 55,
+   "name": "Posterior commissure",
+   "acronym": "pc",
+   "hemi": "lr",
+   "centroid_mm": [
+    -0.2,
+    -25.5,
+    -2.0
+   ],
+   "volume_mm3": 20.3
+  },
+  {
+   "index": 56,
+   "name": "Cholinergic forebrain nuclei",
+   "acronym": "chn",
+   "hemi": "l",
+   "centroid_mm": [
+    -11.6,
+    2.0,
+    -9.9
+   ],
+   "volume_mm3": 190.5
+  },
+  {
+   "index": 57,
+   "name": "Cholinergic forebrain nuclei",
+   "acronym": "chn",
+   "hemi": "r",
+   "centroid_mm": [
+    11.8,
+    3.1,
+    -9.6
+   ],
+   "volume_mm3": 205.8
+  },
+  {
+   "index": 58,
+   "name": "Dorsal raphe nucleus",
+   "acronym": "drn",
+   "hemi": "lr",
+   "centroid_mm": [
+    -0.1,
+    -24.4,
+    -10.7
+   ],
+   "volume_mm3": 81.1
+  },
+  {
+   "index": 59,
+   "name": "Medial raphe nucleus",
+   "acronym": "mrn",
+   "hemi": "lr",
+   "centroid_mm": [
+    -0.2,
+    -32.0,
+    -20.9
+   ],
+   "volume_mm3": 60.1
+  },
+  {
+   "index": 60,
+   "name": "Lateral geniculate nucleus",
+   "acronym": "lgn",
+   "hemi": "l",
+   "centroid_mm": [
+    -24.3,
+    -24.2,
+    -8.0
+   ],
+   "volume_mm3": 171.6
+  },
+  {
+   "index": 61,
+   "name": "Lateral geniculate nucleus",
+   "acronym": "lgn",
+   "hemi": "r",
+   "centroid_mm": [
+    24.1,
+    -24.6,
+    -7.3
+   ],
+   "volume_mm3": 137.9
+  },
+  {
+   "index": 62,
+   "name": "Medial geniculate nucleus",
+   "acronym": "mgn",
+   "hemi": "l",
+   "centroid_mm": [
+    -15.6,
+    -26.8,
+    -7.7
+   ],
+   "volume_mm3": 59.4
+  },
+  {
+   "index": 63,
+   "name": "Medial geniculate nucleus",
+   "acronym": "mgn",
+   "hemi": "r",
+   "centroid_mm": [
+    14.8,
+    -26.0,
+    -7.2
+   ],
+   "volume_mm3": 83.9
+  }
+ ]
+}
