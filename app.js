@@ -175,11 +175,16 @@ const infoCoords = document.getElementById("info-coords");
 const infoBody = document.getElementById("info-body");
 let lastKey = null;
 
+function hitsAt(mm) {
+  return atlases.flatMap((a) => a.lookup(mm).map((h) => ({ ...h, atlas: a })))
+    .sort((a, b) => (b.label.key === selected) - (a.label.key === selected) || b.pct - a.pct);
+}
+// The info panel always describes the spot under the red cross (set by clicking, tapping,
+// dragging, scrolling or searching). Hovering only shows a small label next to the pointer.
 function showInfo(mm) {
   if (!mm || mm.some((v) => !Number.isFinite(v))) return;
   infoCoords.textContent = `MNI x ${mm[0].toFixed(0)}, y ${mm[1].toFixed(0)}, z ${mm[2].toFixed(0)} mm`;
-  const hits = atlases.flatMap((a) => a.lookup(mm).map((h) => ({ ...h, atlas: a })))
-    .sort((a, b) => (b.label.key === selected) - (a.label.key === selected) || b.pct - a.pct);
+  const hits = hitsAt(mm);
   const key = hits.map((h) => h.label.key + h.label.hemi + h.pct).join(",");
   if (key === lastKey) return;
   lastKey = key;
@@ -225,10 +230,24 @@ function mmAt(clientX, clientY) {
   } catch (_) { /* 3D tile */ }
   return null;
 }
+const hoverTip = document.getElementById("hover-tip");
+const wrap = document.getElementById("viewer-wrap");
+function hideTip() { hoverTip.hidden = true; }
 canvas.addEventListener("mousemove", (e) => {
   const mm = mmAt(e.clientX, e.clientY);
-  if (mm) showInfo(mm);
+  const hits = mm ? hitsAt(mm) : [];
+  if (!hits.length) return hideTip();
+  const h = hits[0];
+  hoverTip.replaceChildren(el("b", "", h.label.displayName), el("span", "", ` ${h.pct}%`));
+  hoverTip.hidden = false;
+  const r = wrap.getBoundingClientRect();
+  let x = e.clientX - r.left + 14, y = e.clientY - r.top + 14;
+  if (x + hoverTip.offsetWidth > r.width - 4) x = e.clientX - r.left - hoverTip.offsetWidth - 10;
+  if (y + hoverTip.offsetHeight > r.height - 4) y = e.clientY - r.top - hoverTip.offsetHeight - 10;
+  hoverTip.style.transform = `translate(${x}px, ${y}px)`;
 });
+canvas.addEventListener("mouseleave", hideTip);
+canvas.addEventListener("mousedown", hideTip);
 // Touch screens have no hover: a short one-finger tap on a slice shows that spot and moves the slices there.
 let tapStart = null;
 canvas.addEventListener("touchstart", (e) => {

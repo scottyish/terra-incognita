@@ -10,7 +10,7 @@
   <header class="header-row">
     <div>
       <h1>Terra Incognita</h1>
-      <p class="tagline">Explore the human brain in 3D. <span class="only-mouse">Hover or click</span><span class="only-touch">Tap</span> anywhere to see which area you're probably in.</p>
+      <p class="tagline">Explore the human brain in 3D. <span class="only-mouse">Click</span><span class="only-touch">Tap</span> anywhere to see which area you're probably in.</p>
     </div>
     <button id="help-open" aria-haspopup="dialog">How to use</button>
   </header>
@@ -19,12 +19,13 @@
     <p class="muted">An interactive map of the human brain: 227 cortical areas and 35 deep (subcortical) structures, each drawn from real brain scans.</p>
     <h3>Find out where you are</h3>
     <ul>
-      <li><span class="only-mouse">Move the pointer over a slice</span><span class="only-touch">Tap a slice</span> to see which area is there, what it does, and how likely it is to be that area.</li>
+      <li><span class="only-mouse">Click a slice</span><span class="only-touch">Tap a slice</span> to put the red cross there. The panel shows which area it is, what it does, and how likely it is to be that area.</li>
+      <li class="only-mouse">Just hovering shows a quick label with the area's name next to the pointer.</li>
       <li>The percentage is a probability: brains differ, so the same spot can belong to different areas in different people.</li>
     </ul>
     <h3>Move around</h3>
     <ul>
-      <li><span class="only-mouse">Click</span><span class="only-touch">Tap</span> a slice to move the other slices to that point.<span class="only-mouse"> Scroll over a slice to step through the brain.</span></li>
+      <li>Clicking or tapping also moves the other slices to that point.<span class="only-mouse"> Scroll over a slice to step through the brain.</span></li>
       <li>In the 3D view, drag to rotate and <span class="only-mouse">scroll</span><span class="only-touch">pinch</span> to zoom.</li>
       <li>Untick <b>Julich-Brain (cortex)</b> to see the deep structures inside the 3D brain.</li>
     </ul>
@@ -73,6 +74,7 @@
     </aside>
     <div id="viewer-wrap">
       <canvas id="gl"></canvas>
+      <div id="hover-tip" hidden></div>
     </div>
     <div id="info">
       <div class="tabs" role="tablist">
@@ -81,7 +83,7 @@
       </div>
       <div id="tab-here" aria-live="polite">
         <div id="info-coords"></div>
-        <div id="info-body"><p class="muted"><span class="only-mouse">Move the pointer over a slice, or click in any view.</span><span class="only-touch">Tap a slice to see what is there.</span></p></div>
+        <div id="info-body"><p class="muted"><span class="only-mouse">Click any slice to put the red cross there and see what it is.</span><span class="only-touch">Tap a slice to see what is there.</span></p></div>
       </div>
       <div id="tab-dark" hidden>
         <div id="dark-summary"></div>

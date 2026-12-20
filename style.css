@@ -84,3 +84,6 @@ dialog#help li { margin:3px 0; }
 dialog#help .actions { margin-top:16px; text-align:right; }
 .only-touch { display:none; }
 @media (pointer: coarse) { .only-touch { display:inline; } .only-mouse { display:none; } }
+#hover-tip { position:absolute; left:0; top:0; pointer-events:none; background:rgba(15,17,21,.92); border:1px solid var(--border); border-radius:6px; padding:4px 8px; font-size:13px; white-space:nowrap; z-index:5; }
+#hover-tip span { color:var(--muted); }
+@media (hover: none) { #hover-tip { display:none; } }
