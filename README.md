@@ -9,7 +9,7 @@ and a short summary of what the structure does.
 
 ## Dark matter
 
-Of the 455 subcortical grey-matter structures named in human anatomy (Alkemade, Keuken & Forstmann 2013,
+Of the roughly 455 subcortical grey-matter structures named in human anatomy (Alkemade, Keuken & Forstmann 2013,
 [doi:10.3389/fnana.2013.00040](https://doi.org/10.3389/fnana.2013.00040)), only a small share has a 3D
 MRI map. The viewer shows this in two ways:
 
@@ -18,9 +18,18 @@ MRI map. The viewer shows this in two ways:
 * **The Dark matter tab** lists the structures least studied first, marks which have a 3D map, and links
   each count to its PubMed search.
 
-The structure list is provisional: it combines the Terminologia Anatomica terms that Wikidata holds
-(`tools/ta98_cns_wikidata.csv`, partial coverage) with the atlases' own structures. Paper counts use
-title/abstract matches for each name and a few synonyms, any species. Rebuild with
+The structure list is the Forstmann lab's own list of subcortical structures from the FCAT
+Terminologia Anatomica, as used in Keuken et al. 2018, Sci Rep
+([doi:10.1038/s41598-018-33796-y](https://doi.org/10.1038/s41598-018-33796-y)), downloaded from their OSF
+project ([osf.io/nf482](https://osf.io/nf482/), file `structures_eng_lat.txt`) and cached in
+`tools/keuken2018_structures_eng_lat.txt`. That file has 424 English names (416 once duplicates are
+removed); the 455 figure in the 2013 paper is an earlier count from the same terminology. Atlas
+structures the list doesn't name (such as the ventral tegmental area) are added as extras.
+
+Paper counts use title/abstract matches for each name and a few synonyms, any species. Short names that
+are ambiguous on their own (for example "posterior nucleus") must also appear with "thalamus",
+"hypothalamus" or "cerebellum". Many official FCAT names are rarely written in papers in exactly that
+form, so a zero count can mean "studied under another name" as well as "unstudied". Rebuild with
 `python tools/build_darkmatter.py data` (needs network access to eutils.ncbi.nlm.nih.gov).
 
 ## Run it locally

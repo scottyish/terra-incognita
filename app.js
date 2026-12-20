@@ -310,14 +310,16 @@ const allLabels = new Map(atlases.flatMap((a) => a.labels.map((l) => [l.key, l])
 const darkList = document.getElementById("dark-list");
 const onlyUnmapped = document.getElementById("dark-unmapped");
 {
-  const listed = dark.structures.length;
-  const mappedN = dark.structures.filter((d) => d.atlas_keys?.length).length;
+  const fcat = dark.structures.filter((d) => d.source === "fcat");
+  const extras = dark.structures.length - fcat.length;
+  const mappedN = fcat.filter((d) => d.atlas_keys?.length).length;
   const sum = document.getElementById("dark-summary");
   const p1 = el("p");
   p1.append(el("span", "big", `${Math.round((mappedN / dark.reference_total) * 100)}%`),
-    ` of the ${dark.reference_total} subcortical grey-matter structures named in human anatomy have a 3D map in this viewer (${mappedN}).`);
+    ` of the ${dark.reference_total} subcortical structures in the Forstmann lab's anatomical list have a 3D map in this viewer (${mappedN}).`);
   const p2 = el("p", "muted small",
-    `Below are ${listed} of them, least studied first. Pink means few papers. Click a mapped structure to fly to it.`);
+    `Below are all ${fcat.length}` + (extras ? `, plus ${extras} atlas structures the list doesn't name` : "") +
+    `, least studied first. Pink means few papers. Click a mapped structure to fly to it.`);
   sum.append(p1, p2);
   const ref = document.getElementById("dark-note");
   ref.textContent = `${dark.note} Total of ${dark.reference_total} from ${dark.reference}. Counts from ${dark.built}.`;

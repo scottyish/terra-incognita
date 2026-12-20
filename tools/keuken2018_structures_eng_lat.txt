@@ -1,0 +1,989 @@
+rhombencephalon
+myelencephalon
+gracile nucleus
+central part of gracile nucleus
+rostral part of gracile nucleus
+rostrodorsal subnucleus of gracile nucleus
+cuneate nucleus
+central part of cuneate nucleus
+rostral part of cuneate nucleus
+accessory cuneate nucleus
+preaccessory cuneate nucleus
+spinal nucleus of the trigeminal nerve
+caudal part of spinal nucleus of trigeminal nerve
+zonal subnucleus of spinal nucleus of trigeminal nerve
+gelatinous subnucleus of spinal nucleus of trigeminal nerve
+magnocellular subnucleus of spinal nucleus of trigeminal nerve
+interpolar part of spinal nucleus of trigeminal nerve
+retrotrigeminal nucleus
+retrofacial nucleus
+inferior olivary complex
+principal inferior olivary nucleus
+dorsal lamella of principal inferior olivary nucleus
+ventral lamella of principal inferior olivary nucleus
+lateral lamella of principal inferior olivary nucleus
+hilum of inferior olivary complex
+dorsal accessory inferior olivary nucleus
+medial accessory inferior olivary nucleus
+hypoglossal nerve nucleus
+dorsal paramedian reticular nucleus
+dorsal nucleus of vagus nerve
+solitary tract nuclear complex
+parasolitary nucleus
+commissural nucleus of vagus nerve
+gelatinous nucleus of solitary tract
+intermediate nucleus of solitary tract
+interstitial nucleus of solitary tract
+medial nucleus of solitary tract
+paracommissural nucleus of solitary tract
+dorsal nucleus of solitary tract
+dorsolateral nucleus of solitary tract
+ventral nucleus of solitary tract
+ventrolateral nucleus of solitary tract
+vestibular nuclear complex
+inferior vestibular nucleus
+magnocellular part of inferior vestibular nucleus
+medial vestibular nucleus
+marginal nucleus of restiform body
+cochlear nuclear complex
+posterior cochlear nucleus
+anterior cochlear nucleus
+anteroventral cochlear nucleus
+posteroventral cochlear nucleus
+commissural nucleus of vagus nerve
+nucleus ambiguus
+retroambiguus nucleus
+inferior salivatory nucleus
+arcuate nucleus of medulla
+set of raphe nuclei
+area postrema
+endolemniscal nucleus
+medial pericuneate nucleus
+lateral pericuneate nucleus
+set of perihypoglossal nuclei
+subhypoglossal nucleus
+nucleus intercalatus
+nucleus prepositus
+peritrigeminal nucleus
+pontobulbar nucleus
+supraspinal nucleus
+set of reticular nuclei
+gigantocellular reticular nucleus
+pars alpha of gigantocellular nucleus
+ventral gigantocellular reticular nucleus
+lateral paragigantocellular reticular nucleus
+interfascicular nucleus of hypoglossal nerve
+intermediate reticular nucleus
+lateral reticular nucleus
+magnocellular part of lateral reticular nucleus
+parvocellular part of lateral reticular nucleus
+subtrigeminal part of lateral reticular nucleus
+parvocellular reticular nucleus
+dorsal paragigantocellular reticular nucleus
+ventral reticular nucleus
+dorsal paramedian reticular nucleus
+ventral paramedian reticular nucleus
+medial reticular nucleus
+obscurus raphe nucleus
+pallidal raphe nucleus
+magnus raphe nucleus
+metencephalon
+pons
+pontine nuclear group
+anterior nucleus of pons
+lateral nucleus of pons
+median nucleus of pons
+paramedian nucleus of pons
+peduncular nucleus of pons
+dorsal nucleus of pons
+dorsolateral nucleus of pons
+dorsomedial nucleus of pons
+reticulotegmental nucleus
+pontine reticular formation
+spinal nucleus of trigeminal nerve
+oral subnucleus of spinal nucleus of trigeminal nerve
+principal sensory nucleus of trigeminal nerve
+dorsomedial nucleus of principal sensory nucleus of trigeminal nerve
+ventrolateral nucleus of principal sensory nucleus of trigeminal nerve
+mesencephalic nucleus of trigeminal nerve
+trigeminal motor nucleus
+nucleus of abducens nerve
+motor nucleus of facial nerve
+superior salivatory nucleus
+lacrimal nucleus
+superior olivary complex
+lateral superior olivary nucleus
+medial superior olivary nucleus
+dorsal periolivary nucleus
+set of medial periolivary nuclei
+set of lateral periolivary nuclei
+set of nuclei of trapezoid body
+ventral nucleus of trapezoid body
+lateral nucleus of trapezoid body
+medial nucleus of trapezoid body
+vestibular nuclear complex
+medial vestibular nucleus
+lateral vestibular nucleus
+parvocellular part of lateral vestibular nucleus
+superior vestibular nucleus
+set of nuclei of lateral lemniscus
+dorsal nucleus of lateral lemniscus
+intermediate nucleus of lateral lemniscus
+ventral nucleus of lateral lemniscus
+ventral tegmental nucleus
+locus coeruleus
+subcaerulean nucleus
+set of interstitial nuclei of medial longitudinal fasciculus
+set of parabrachial nuclei
+subparabrachial nucleus
+lateral parabrachial nucleus
+lateral part of lateral parabrachial nucleus
+medial part of lateral parabrachial nucleus
+dorsal part of lateral parabrachial nucleus
+ventral part of lateral parabrachial nucleus
+medial parabrachial nucleus
+medial part of medial parabrachial nucleus
+lateral part of medial parabrachial nucleus
+dorsal tegmental nucleus
+supralemniscal nucleus
+reticular nuclei
+caudal pontine reticular nucleus
+oral pontine reticular nucleus
+paralemniscal nucleus
+ventral paramedian reticular nucleus
+reticulotegmental nucleus
+pontine raphe nucleus
+median raphe nucleus
+posterior raphe nucleus
+vestibular area
+tenia of fourth ventricle
+choroid plexus of cerebral hemisphere
+obex
+substantia nigra
+compact part of substantia nigra
+lateral part of substantia nigra
+reticular part of substantia nigra
+retrorubral part of substantia nigra
+mesencephalon
+oculomotor nuclear complex
+set of accessory nuclei of oculomotor nerve
+visceral nuclei
+anterior medial nucleus of oculomotor nerve
+posterior nucleus of oculomotor nerve
+interstitial nucleus of medial longitudinal fasciculus
+central precommissural nucleus
+nucleus of posterior commissure
+ventral subdivision of nucleus of posterior commissure
+interstitial subdivision of nucleus of posterior commissure
+dorsal subdivision of nucleus of posterior commissure
+interpeduncular nucleus
+set of accessory nuclei of optic tract
+dorsal accessory nucleus of optic tract
+lateral accessory nucleus of optic tract
+medial accessory nucleus of optic tract
+laterodorsal tegmental nucleus
+mesencephalic nucleus of trigeminal nerve
+trochlear nucleus
+parabigeminal nucleus
+central gray substance
+peripeduncular nucleus
+red nucleus
+magnocellular part of red nucleus
+parvocellular part of red nucleus
+dorsomedial part of red nucleus
+reticular formation
+sagulum nucleus
+subbrachial nucleus
+interfascicular nucleus of ventral tegmental area
+parabrachial pigmented nucleus
+paranigral nucleus
+cuneiform nucleus
+subcuneiform nucleus
+pedunculopontine tegmental nucleus
+compact part of pedunculopontine tegmental nucleus
+dissipated part of pedunculopontine tegmental nucleus
+inferior linear nucleus
+intermediate linear nucleus
+superior linear nucleus
+midbrain tectum
+inferior colliculus
+set of nuclei of inferior colliculus
+central nucleus of inferior colliculus
+external nucleus of inferior colliculus
+pericentral nucleus of inferior colliculus
+superior colliculus
+zonal layer of superior colliculus
+superficial gray layer of superior colliculus
+superficial white layer of superior colliculus
+middle gray layer of superior colliculus
+middle white layer of superior colliculus
+deep gray layer of superior colliculus
+deep white layer of superior colliculus
+parapeduncular nucleus
+dentate nucleus
+hilum of dentate nucleus
+emboliform nucleus
+globose nucleus
+fastigial nucleus
+prosencephalon
+diencephalon
+epithalamus
+habenula
+lateral habenular nucleus
+medial habenular nucleus
+pineal body
+pretectal area
+pretectal nuclei
+anterior pretectal nucleus
+nucleus of optic tract
+olivary pretectal nucleus
+posterior pretectal nucleus
+thalamus
+anterior nucleus of thalamus
+anterodorsal nucleus
+anteromedial nucleus
+anteroventral nucleus
+dorsal nuclei of thalamus
+lateral dorsal nucleus
+lateral posterior nucleus
+pulvinar nuclei
+anterior pulvinar nucleus
+inferior pulvinar nucleus
+lateral pulvinar nucleus
+medial pulvinar nucleus
+intralaminar nuclei of thalamus
+central lateral nucleus
+central medial nucleus
+centromedian nucleus
+paracentral nucleus
+parafascicular nucleus
+medial nuclei of thalamus
+dorsomedial nucleus
+parvicellular part of medial dorsal nucleus
+magnocellular part of medial dorsal nucleus
+paralaminar part of medial dorsal nucleus
+medial ventral nucleus
+median nuclei of thalamus
+parataenial nucleus
+paraventricular nuclei of thalamus
+ventral paraventricular nucleus of thalamus
+dorsal paraventricular nucleus of thalamus
+reuniens nucleus
+rhomboidal nucleus
+posterior nuclear group of thalamus
+limitans nucleus
+posterior nucleus
+suprageniculate nucleus
+thalamic reticular nucleus
+ventral nuclear group of thalamus
+ventrobasal complex
+posterior ventrolateral nucleus of thalamus
+ventral posteromedial nucleus
+parvicellular part of ventral posteromedial nucleus
+ventral medial complex
+basal ventral medial nucleus
+principal ventral medial nucleus
+submedial nucleus
+ventral posterior inferior nucleus
+ventral lateral complex
+anterior ventrolateral nucleus
+posterior ventrolateral nucleus
+ventral anterior nucleus
+magnocellular division of ventral anterior nucleus
+principal division of ventral anterior nucleus
+ventral intermediate nucleus
+ventral posterolateral nucleus
+ventral posterior internal nucleus
+ventral posterior parvocellular nucleus
+subthalamus
+subthalamic nucleus
+nuclei of perizonal fields
+nucleus of medial field
+nucleus of dorsal field
+nucleus of ventral field
+zona incerta
+metathalamus
+dorsal lateral geniculate nucleus
+koniocellular layer of dorsal nucleus of lateral geniculate body
+magnocellular layer of dorsal nucleus of lateral geniculate body
+parvocellular layer of dorsal nucleus of lateral geniculate body
+ventral nucleus of lateral geniculate body
+intergeniculate leaf
+medial geniculate body
+ventral nucleus of medial geniculate body
+dorsal nucleus of medial geniculate body
+magnocellular nucleus of medial geniculate body
+hypothalamus
+anterior hypothalamic area
+anterior hypothalamic nucleus
+anterior periventricular nucleus
+interstitial nuclei of anterior hypothalamus
+lateral preoptic nucleus
+medial preoptic nucleus
+median preoptic nucleus
+nucleus paraventricularis hypothalami
+periventricularpreoptic nucleus
+suprachiasmatic nucleus
+supra-optic nucleus
+dorsolateral part of supraoptic nucleus
+dorsomedial part of supraoptic nucleus
+ventromedial part of supraoptic nucleus
+dorsal hypothalamic area
+dorsomedial nucleus
+endopeduncular nucleus
+nucleus of ansa lenticularis
+intermediate hypothalamic region
+dorsal nucleus of hypothalamus
+dorsomedial nucleus of hypothalamus
+arcuate nucleus
+periventricular nucleus
+posterior periventricular nucleus of hypothalamus
+retrochiasmatic area
+lateral tuberal nucleus
+ventromedial nucleus of hypothalamus
+lateral hypothalamic area
+perifornical nucleus
+tuberomammillary nucleus
+posterior hypothalamic area
+dorsal premammillary nucleus
+lateral nucleus of mammillary body
+medial nucleus of mammillary body
+supramammillary nucleus
+ventral premammillary nucleus
+posterior nucleus of hypothalamus
+vascular organ of lamina terminalis
+zones of hypothalamus
+periventricular zone of hypothalamus
+medial zone of hypothalamus
+lateral zone of hypothalamus
+neurohypophysis
+infundibulum of neurohypophysis
+neural lobe of neurohypophysis
+telecephalon
+basal forebrain
+amygdaloid body
+amygdaloclaustral area
+amygdalohippocampal area
+amygdalopiriform transition area
+anterior amygdaloid area
+basolateral amygdaloid nucleus
+basomedial amygdaloid nucleus
+central amygdaloid nucleus
+cortical amygdaloid nucleus
+interstitial amygdaloid nucleus
+lateral amygdaloid nucleus
+medial amygdaloid nucleus
+nucleus of lateral olfactory tract
+periamygdaloid cortex
+anterior olfactory nucleus
+basal substance
+basal nucleus
+bed nucleus of stria terminalis
+sublenticular extended amygdala
+claustrum
+diagonal band
+horizontal limb of diagonal band
+vertical limb of diagonal band
+nucleus of diagonal band
+innominate substance
+olfactory islets
+olfactory bulb
+olfactory trigone
+olfactory tubercle
+olfactory striae
+medial olfactory stria
+lateral olfactory stria
+anterior perforated substance
+ventral pallidum
+ventral striatum
+nucleus accumbens
+lateral part of nucleus accumbens
+medial part of nucleus accumbens
+septal area
+dorsal septal nucleus
+lateral septal nucleus
+medial septal nucleus
+septofimbrial nucleus
+triangular septal nucleus
+subfornical organ
+basal nuclei
+caudate nucleus
+head of caudate nucleus
+body of caudate nucleus
+tail of caudate nucleus
+lentiform nucleus
+putamen
+globus pallidus external segment
+globus pallidus internal segment
+globus pallidus internal segment lateral part
+globus pallidus internal segment medial part
+corpus striatum
+striatum
+dorsal striatum
+pallidum
+dorsal pallidum
+hindbrain
+medula oblongata
+cell nest region of gracile nucleus
+shell region of gracile nucleus
+cell group z
+cell nest region of cuneate nucleus
+shell region of cuneate nucleus
+cell group x
+principal olivary nucleus
+posterior accessory inferior olivary nucleus
+posterior paramedian nucleus
+posterior nucleus of vagus nerve
+solitary nuclei
+posterior solitary nucleus
+posterolateral solitary nucleus
+anterior solitary nucleus
+anterolateral solitary nucleus
+cell group f
+cell group y
+cochlear nuclei
+dorsal cochlear nucleus
+ventral cochlear nucleus
+anterior part of ventral cochlear nucleus
+posterior part of ventral cochlear nucleus
+retro-ambiguus nucleus
+arcuate nucleus
+raphe nuclei
+perihypogiossal nuclei
+intercalated nucleus
+prepositus nucleus
+anterior gigantocellular reticular nucleus
+posterior paragigantocellular reticular nucleus
+central reticular nucleus
+ventral nucleus of pons
+peripeduncular nucleus of pons
+posterior nucleus of pons
+posterolateral nucleus of pons
+posteromedial nucleus of pons
+reticular formation
+posteromedial nucleus of principal sensory nucleus of trigeminal nerve
+anterolateral nucleus of principal sensory nucleus of trigeminal nerve
+motor nucleus of trigeminal nerve
+superior olivary nucleus
+peri-olivary nuclei
+nuclei of trapezoid body
+anterior nucleus of trapezoid body
+cell group l
+posterior nucleus of lateral lemniscus
+anterior nucleus of lateral lemniscus
+anterior tegmental nucleus
+caerulean nucleus
+interstitial nuclei of medial longitudinal fasciculus
+lateral subnucleus of lateral parabrachial nucleus
+medial subnucleus of lateral parabrachial nucleus
+dorsal subnucleus of lateral parabrachial nucleus
+ventral subnucleus of lateral parabrachial nucleus
+medial subnucleus of medial parabrachial nucleus
+lateral subnucleus of medial parabrachial nucleus
+posterior tegmental nucleus
+superior central nucleus
+dorsal raphe nucleus
+grey line
+choroid plexus
+nucleus of oculomotor nerve
+accessory nuclei of oculomotor nerve
+autonomic nuclei
+ventral medial nucleus of oculomotor nerve
+dorsal nucleus of oculomotor nerve
+posterior accessory nucleus of optic tract
+lateroposterior tegmental nucleus
+nucleus of trochlear nerve
+periaqueductal grey substance
+posteromedial part of red nucleus
+compact subnucleus of pedunculopontine tegmental nucleus
+dissipated subnucleus of pedunculopontine tegmental nucleus
+tectum of midbrain
+nuclei of inferior colliculus
+anterior interpositus nucleus
+posterior interpositus nucleus
+pineal gland
+medial dorsal nucleus
+midline nuclear group of thalamus
+set of ventrobasal nuclei of thalamus
+anterior hypothalamic region
+dorsal hypothalamic region
+intermediate hypothalamic area
+infundibular nucleus
+retrochiasmatic region
+posterior hypothalamic region
+amygdaloid complex
+core region of nucleus accumbens
+shell region of nucleus accumbens
+lenticular nucleus
+globus pallidus lateral segment
+globus pallidus medial segment
+neostriatum
+paleostriatum
+bulb
+posterior subnucleus of lateral parabrachial nucleus
+anterior part of lateral parabrachial nucleus
+posterior partof lateral parabrachial nucleus
+anterior subnucleus of lateral parabrachial nucleus
+rhombencephalon
+myelencephalon
+nucleus gracilis
+nucleus gracilis pars centralis
+nucleus gracilis pars rostralis
+nucleus gracilis subnucleus rostrodorsalis
+nucleus cuneatus
+nucleus cuneatus pars centralis
+nucleus cuneatus pars rostralis
+nucleus cuneatus accessorius
+nucleus precuneatus accessorius
+nucleus spinalis nervi trigemini
+nucleus spinalis nervi trigemini pars caudalis
+nucleus spinalis nervi trigemini subnucleus zonalis
+nucleus spinalis nervi trigemini subnucleus gelatinosus
+nucleus spinalis nervi trigemini subnucleus magnocellularis
+nucleus spinalis nervi trigemini pars interpolaris
+nucleus retrotrigeminalis
+nucleus retrofacialis
+complexus olivaris inferior
+nucleus olivaris principalis
+nucleus olivaris principalis lamella posterior
+nucleus olivaris principalis lamella anterior
+nucleus olivaris principalis lamella lateralis
+hilum nuclei olivaris inferioris
+nucleus olivaris accessorius posterior
+nucleus olivaris accessorius medialis
+nucleus nervi hypoglossi
+nucleus paramedianus posterior
+nucleus posterior nervi vagi
+nuclei tractus solitarii
+nucleus parasolitarius
+nucleus commissuralis
+nucleus gelatinosus solitarius
+nucleus intermedius solitarius
+nucleus interstitialis solitarius
+nucleus medialis solitarius
+paracommissural solitary nucleus
+nucleus solitarius posterior
+nucleus solitarius posterolateralis
+nucleus solitarius anterior
+nucleus solitarius anterolateralis
+nuclei vestibulares
+nucleus vestibularis inferior
+pars magnocellularis nuclei vestibularis inferioris
+nucleus vestibularis medialis
+nucleus marginalis corporis restiformis
+nuclei cochleares
+nucleus cochlearis posterior
+nucleus cochlearis anterior
+nucleus cochlearis anterior pars anterior
+nucleus cochlearis anterior pars posterior
+nucleus commissuralis nervi vagi
+nucleus ambiguus
+nucleus retroambiguus
+nucleus salivatorius inferior
+nucleus arcuatus
+nuclei raphes
+area postrema
+nucleus endolemniscalis
+nucleus pericuneatus medialis
+nucleus pericuneatus lateralis
+nuclei perihypoglossales
+nucleus subhypoglossalis
+nucleus intercalatus
+nucleus prepositus
+nucleus peritrigeminalis
+nucleus pontobulbaris
+nucleus supraspinalis
+nuclei reticulares
+nucleus gigantocellularis
+nucleus gigantocellularis pars alpha
+nucleus gigantocellularis anterior
+nucleus paragigantocellularis lateralis
+nucleus interfascicularis nervi hypoglossi
+nucleus reticularis intermedius
+nucleus reticularis lateralis
+nucleus reticularis lateralis pars magnocellularis
+nucleus reticularis lateralis pars parvocellularis
+nucleus reticularis lateralis pars subtrigeminalis
+nucleus reticularis parvocellularis
+nucleus paragigantocellularis posterior
+nucleus reticularis centralis
+nucleus reticularis centralis pars dorsalis
+nucleus reticularis centralis pars ventralis
+nucleus reticularis medialis
+nucleus raphes obscurus
+nucleus raphes pallidus
+nucleus raphes magnus
+metencephalon
+pons
+nuclei pontis
+nucleus anterior
+nucleus lateralis
+nucleus medianus
+nucleus paramedianus
+nucleus peduncularis
+nucleus posterior
+nucleus posterior lateralis
+nucleus posterior medialis
+nucleus reticularis tegmenti pontis
+formatio reticularis
+nucleus spinalis nervi trigemini
+nucleus spinalis nervi trigemini subnucleus oralis
+nucleus principalis nervi trigemini
+nucleus posteromedialis
+nucleus anterolateralis
+nucleus mesencephalicus nervi trigemini
+nucleus motorius nervi trigemini
+nucleus nervi abducentis
+nucleus nervi facialis
+nucleus salivatorius superior
+nucleus lacrimalis
+nucleus olivaris superior
+nucleus olivaris superior lateralis
+nucleus olivaris superior medialis
+nuclei periolivares
+nuclei medialis
+nuclei laterales
+nuclei corporis trapezoidei
+nucleus anterior corporis trapezoidei
+nucleus lateralis corporis trapezoidei
+nucleus medialis corporis trapezoidei
+nuclei vestibulares
+nucleus vestibularis medialis
+nucleus vestibularis lateralis
+nucleus vestibularis lateralis pars parvocellularis
+nucleus vestibularis superior
+nuclei lemnisci lateralis
+nucleus posterior lemnisci lateralis
+nucleus intermedius lemnisci lateralis
+nucleus anterior lemnisci lateralis
+nucleus tegmentalis anterior
+nucleus caeruleus
+nucleus subcaeruleus
+nuclei interstitiales fasciculi longitudinalis medialis
+nuclei parabrachiales
+nucleus subparabrachialis
+nucleus parabrachialis lateralis
+nucleus parabrachialis lateralis pars lateralis
+nucleus parabrachialis lateralis pars medialis
+nucleus parabrachialis lateralis pars posterior
+nucleus parabrachialis lateralis pars anterior
+nucleus parabrachialis medialis
+nucleus parabrachialis medialis pars medialis
+nucleus parabrachialis medialis pars lateralis
+nucleus tegmentalis posterior
+nucleus supralemniscalis
+nuclei reticulares
+nucleus reticularis pontis caudalis
+nucleus reticularis pontis rostralis
+nucleus paralemniscalis
+nucleus reticularis paramedianus
+nucleus reticularis tegmenti pontis
+nucleus raphes pontis
+nucleus raphes medianus
+nucleus raphes posterior
+area vestibularis
+taenia cinerea
+plexus choroideus
+obex
+substantia nigra
+substantia nigra pars compacta
+substantia nigra pars lateralis
+substantia nigra pars reticularis
+substantia nigra pars retrorubralis
+mesencephalon
+nucleus nervi oculomotorii
+nuclei accessorii nervi oculomotorii
+nuclei viscerales
+nucleus anteromedialis
+nucleus dorsalis
+nucleus interstitialis
+central precommissural nucleus
+nucleus commissurae posterioris
+nucleus commissurae posterioris pars ventralis
+nucleus commissurae posterioris pars interstitialis
+nucleus commissurae posterioris pars dorsalis
+nucleus interpeduncularis
+nuclei accessorii tractus optici
+nucleus tegmentalis posterolateralis
+nucleus mesencephalicus nervi trigemini
+nucleus nervi trochlearis
+nucleus parabigeminalis
+substantia grisea centralis
+nucleus peripeduncularis
+nucleus ruber
+nucleus ruber pars magnocellularis
+nucleus ruber pars parvocellularis
+nucleus ruber pars posteromedialis
+formatio reticularis
+nucleus saguli
+nucleus subbrachialis
+nucleus pigmentosus parabrachialis
+nucleus paranigralis
+nucleus cuneiformis
+nucleus subcuneiformis
+nucleus tegmentalis pedunculopontinus
+nucleus tegmentalis pedunculopontinus pars compacta
+nucleus tegmentalis pedunculopontinus pars dissipata
+nucleus linearis inferior
+nucleus linearis intermedius
+nucleus linearis superior
+tectum mesencephali
+colliculus inferior
+nuclei colliculi inferioris
+nucleus centralis
+nucleus externus
+nucleus pericentralis
+colliculus superior
+colliculus superior stratum zonale
+colliculus superior stratum griseum superficiale
+colliculus superior stratum superficiale superficiale
+colliculus superior stratum griseum intermedium
+colliculus superior stratum medullare intermedium
+colliculus superior stratum griseum profundum
+colliculus superior stratum medullare profundum
+nucleus parapeduncularis
+nucleus dentatus
+hilum nuclei dentati
+nucleus interpositus anterior
+nucleus interpositus posterior
+nucleus fastigii
+prosencephalon
+diencephalon
+epithalamus
+habenula
+nucleus habenularis lateralis
+nucleus habenularis medialis
+glandula pinealis
+area pretectalis
+nuclei pretectales
+nucleus pretectalis anterior
+nucleus tractus optici
+nucleus pretectalis olivaris
+nucleus pretectalis posterior
+thalamus
+nuclei anteriores thalami
+nucleus anterodorsalis
+nucleus anteromedialis
+nucleus anteroventralis
+nuclei dorsales thalami
+nucleus dorsalis lateralis
+nucleus lateralis posterior
+nuclei pulvinares
+nucleus pulvinaris anterior
+nucleus pulvinaris inferior
+nucleus pulvinaris lateralis
+nucleus pulvinaris medialis
+nuclei intralaminares thalami
+nucleus centralis lateralis
+nucleus centralis medialis
+nucleus centromedianus
+nucleus paracentralis
+nucleus parafascicularis
+nuclei mediales thalami
+nucleus mediodorsalis
+nucleus mediodorsalis pars parvocellularis lateralis
+nucleus mediodorsalis pars parvocellularis medialis
+nucleus mediodorsalis pars paralaminaris
+nucleus medioventralis
+nuclei mediani thalami
+nucleus parataenialis
+nuclei paraventriculares thalami
+nucleus paraventricularis anterior
+nucleus paraventricularis posterior
+nucleus reuniens
+nucleus commissuralis rhomboidalis
+nucleus posteriores thalami
+nucleus limitans
+nucleus posterior
+nucleus suprageniculatus
+nucleus reticularis thalami
+nuclei ventrales thalami
+nuclei ventrobasales
+nucleus ventralis posterolateralis
+nucleus ventralis posteromedialis
+nucleus ventralis posteromedialis pars parvocellularis
+nuclei ventrales mediales
+nucleus baslis ventralis medialis
+nucleus principalis ventralis medialis
+nucleus submedialis
+nucleus ventralis posterior inferior
+nuclei ventrales laterales
+nucleus anterior ventrolateralis
+nucleus posterior ventrolateral
+nucleus ventralis anterior
+nucleus ventralis anterior pars magnocellularis
+nucleus ventralis anterior pars principalis
+nucleus ventralis intermedius
+nucleus ventralis posterolateralis
+nucleus ventralis posterior internus
+nucleus ventroposterior parvocellularis
+subthalamus
+nucleus subthalamicus
+nuclei campi perizonalis
+nucleus campi medialis
+nucleus campi dorsalis
+nucleus campi ventralis
+zona incerta
+metathalamus
+nucleus dorsalis corporis geniculati lateralis
+nucleus dorsalis corporis geniculati lateralis stratum koniocellulare
+nucleus dorsalis corporis geniculati lateralis stratum magnocellularia
+nucleus dorsalis corporis geniculati lateralis stratum parvocellularia
+nucleus ventralis corporis geniculati lateralis
+folium intergeniculatum
+nuclei corporis geniculati medialis
+nucleus ventralis
+nucleus dorsalis
+nucleus medialis magnocellularis
+hypothalamus
+area hypothalamica rostralis
+nucleus anterior hypothalami
+nucleus periventricularis ventralis
+nuclei interstitiales hypothalami anterioris
+nucleus preopticus lateralis
+nucleus preopticus medialis
+nucleus preopticius medianus
+nucleus paraventricularis hypothalami
+nucleus preopticus periventricularis
+nucleus suprachiasmaticus
+nucleus supraopticus
+nucleus supraopticus pars dorsolateralis
+nucleus supraopticus pars dorsomedialis
+nucleus supraopticus pars ventromedialis
+area hypothalamica dorsalis
+nucleus dorsomedialis
+nucleus endopeduncularis
+nucleus ansae lenticularis
+area hyopthalamica intermedia
+nucleus dorsalis hypothalami
+nucleus dorsomedialis hypothalami
+nucleus arcuatus
+nucleus periventricularis
+nucleus periventricularis posterior
+area retrochiasmatica
+nuclei tuberales laterales
+nucleus ventromedialis hypothalmi
+area hypothalamica lateralis
+nucleus perifornicalis
+nucleus tuberomammillaris
+area hypothalamica posterior
+nucleus premammilaris dorsalis
+nucleus mammilaris lateralis
+nucleus mammilaris medialis
+nucleus supramammilaris
+nucleus premammilaris ventralis
+nucleus posterior hypothalami
+organum vasculosum laminae terminalis
+zonae hypothalamicae
+zona periventricularis
+zona medialis
+zona lateralis
+neurohypophysis
+neurohypophysis infundibulum
+neurohypophysis pas nervosa
+telecephalon
+pars basalis telencephali
+corpus amygdaloideum
+area amygdaloclaustralis
+area parahippocampalis
+area transitionis amygdalopiriformis
+area amygdaloidea anterior
+nucleus basalis lateralis amygdalae
+nucleus basalis medialis amygdalae
+nucleus centralis amygdalae
+nucleus corticalis amygdalae
+nucleus interstitialis amygdalae
+nucleus lateralis amygdalae
+nucleus medialis amygdalae
+nucleus tractus olfactoril lateralis
+cortex periamygdaloideus
+nucleus olfactorius anterior
+substantia basalis
+nucleus basalis
+nucleus striae terminalis
+pars sublenticularis amygdalae
+claustrum
+stria diagonalis
+curs horizontale
+crus verticale
+nucleus striae diagonalis
+substantia innominata
+insulae olfactoriae
+blublus olfactorius
+trigonum olfactorium
+tuberculum olfactorium
+striae olfactoriae
+stria olfactoria medialis
+stria olfactoria lateralis
+substantia perforata anterior
+pallidum ventrale
+striatum ventrale
+nucleus accumbens
+nucleus accumbens pars lateralis
+nucleus accumbens pars medialis
+area septalis
+nucleus septalis dorsalis
+nucleus septalis lateralis
+nucleus septalis medialis
+nucleus septofimbrialis
+nucleus triangularis septi
+organum subfornicale
+nuclei basales
+nucleus caudatus
+nucleus caudatus caput
+nucleus caudatus corpus
+nucleus caudatus cauda
+nucleus lentiformis
+putamen
+globus pallidus lateralis
+globus pallidus medialis
+globus pallidus medialis pars lateralis
+globus pallidus medialis pars medialis
+striatum
+striatum dorsale
+pallidum
+pallidum dorsale
+medulla oblongata
+nuclei olivares inferiores
+nucleus dorsalis nervi vagi
+nuclei autonomici
+nucleus ruber pars dorsomedialis
+sagulum
+nucleus lateralis cerebelli
+nucleus emboliformis
+nucleus globosus
+nucleus medialis cerebelli
+corpus pineale
+nucleus infundibularis
+nucleus amygdalae basalis lateralis
+nucleus amygdalae basalis medialis
+nucleus amygdalae centralis
+nucleus amygdalae corticalis
+nucleus amygdalae interstitialis
+nucleus amygdalae lateralis
+nucleus amygdalae medialis
+substantia perforata rostralis
+corpus striatum ventrale
+medulla oblongata
+nuclei olivares inferiores
+nucleus dorsalis nervi vagi
+nuclei autonomici
+nucleus ruber pars dorsomedialis
+sagulum
+nucleus lateralis cerebelli
+nucleus emboliformis
+nucleus globosus
+nucleus medialis cerebelli
+corpus pineale
+nucleus infundibularis
+nucleus amygdalae basalis lateralis
+nucleus amygdalae basalis medialis
+nucleus amygdalae centralis
+nucleus amygdalae corticalis
+nucleus amygdalae interstitialis
+nucleus amygdalae lateralis
+nucleus amygdalae medialis
+substantia perforata rostralis
+corpus striatum ventrale
+bulbus
+nucleus semilunaris
