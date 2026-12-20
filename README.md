@@ -4,8 +4,8 @@ An interactive 3D atlas of the human brain that runs entirely in the browser.
 Hover over or click any point to see which structure you are probably in, how likely that is,
 and a short summary of what the structure does.
 
-**Status:** first version, subcortex only. Cortical areas (Julich-Brain) and the
-"dark matter" map of poorly mapped subcortical structures come next.
+**Status:** cortex (Julich-Brain, 227 areas) and subcortex (MASSP 2.0, 35 structures) are in.
+The "dark matter" map of poorly mapped subcortical structures comes next.
 
 ## Run it locally
 
@@ -22,12 +22,16 @@ It is a plain static site (no build step), so it can be hosted for free on GitHu
 
 | Layer | Source | Licence |
 |---|---|---|
+| Cortex and extra subcortical nuclei (227 areas per hemisphere) | Julich-Brain Cytoarchitectonic Atlas v3.1, Amunts et al. 2020, *Science*, [doi:10.1126/science.abb4588](https://doi.org/10.1126/science.abb4588); copy from [AFNI](https://afni.nimh.nih.gov/pub/dist/atlases/JulichBrain/) | CC BY-NC-SA 4.0 |
 | Subcortex (35 structures, 63 left/right masks) | MASSP 2.0 lifespan probabilistic atlas, Bazin et al. 2025, *Imaging Neuroscience*, [doi:10.1162/imag_a_00560](https://doi.org/10.1162/imag_a_00560); files at [doi:10.21942/uva.27291579](https://doi.org/10.21942/uva.27291579) | CC BY 4.0 |
 | Background brain | MNI152 2009 symmetric T1 template at 1 mm (as shipped with nilearn) | MNI template licence (free use with copyright notice) |
 | Viewer | [NiiVue](https://github.com/niivue/niivue) 0.69.0, vendored in `lib/` | BSD 2-Clause |
 
 The MASSP atlas is in MNI2009b space and the background is the MNI2009a symmetric template, so
 small offsets of about a millimetre are possible.
+
+**Licences to keep in mind.** Julich-Brain is CC BY-NC-SA 4.0: the site must stay non-commercial,
+and the files built from it (`data/julich_*`) are shared under the same licence. MASSP 2.0 is CC BY 4.0.
 
 ### Rebuilding the atlas files
 
@@ -42,4 +46,11 @@ It resamples every probability map to the 1 mm template and stores, for each vox
 the subcortex, the two most likely structures and their probabilities (`subcortex_prob.bin.gz`,
 about 200 KB). The browser looks up the pointer position in that file.
 
-Structure summaries are in `data/structures.json` and are a first draft to be checked by a neuroscientist.
+`tools/build_julich.py` does the same for the Julich-Brain probability maps (both hemispheres of all
+227 areas), after `build_subcortex.py` has written `data/template.nii.gz`:
+
+```bash
+python tools/build_julich.py <JULICH folder from Julich_v3.1.tgz> data
+```
+
+Structure summaries are in `data/structures.json` (MASSP) and `data/julich_families.json` (Julich-Brain, by family) and are a first draft to be checked by a neuroscientist.

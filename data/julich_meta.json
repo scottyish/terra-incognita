@@ -1,0 +1,6404 @@
+{
+"source": "Julich-Brain Cytoarchitectonic Atlas v3.1 (Amunts et al. 2020, Science, doi:10.1126/science.abb4588), CC BY-NC-SA 4.0",
+"affine": [
+[
+1.0,
+0.0,
+0.0,
+-98.0
+],
+[
+0.0,
+1.0,
+0.0,
+-134.0
+],
+[
+0.0,
+0.0,
+1.0,
+-72.0
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"shape": [
+197,
+233,
+189
+],
+"crop_lo": [
+25,
+26,
+19
+],
+"crop_shape": [
+147,
+184,
+137
+],
+"layout": "uint16 little-endian planes [label1, pct1, label2, pct2], each C-order over crop (i,j,k) with k fastest",
+"labels": [
+{
+"label": "Amygdala-Astr",
+"name": "Astr (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-28.0,
+-7.0,
+-14.4
+],
+"max_pct": 80,
+"index": 1,
+"area_number": 29
+},
+{
+"label": "Amygdala-Astr",
+"name": "Astr (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+27.3,
+-5.7,
+-14.4
+],
+"max_pct": 84,
+"index": 2,
+"area_number": 29
+},
+{
+"label": "Amygdala-CM.AAA",
+"name": "CM.AAA (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-22.3,
+-2.6,
+-13.0
+],
+"max_pct": 66,
+"index": 3,
+"area_number": 30
+},
+{
+"label": "Amygdala-CM.AAA",
+"name": "CM.AAA (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+20.9,
+-1.8,
+-13.1
+],
+"max_pct": 58,
+"index": 4,
+"area_number": 30
+},
+{
+"label": "Amygdala-CM.Ce",
+"name": "CM.Ce (Amygdala)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-24.2,
+-8.0,
+-12.1
+],
+"max_pct": 42,
+"index": 5,
+"area_number": 31
+},
+{
+"label": "Amygdala-CM.Ce",
+"name": "CM.Ce (Amygdala)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+23.9,
+-7.3,
+-12.5
+],
+"max_pct": 44,
+"index": 6,
+"area_number": 31
+},
+{
+"label": "Amygdala-CM.Me",
+"name": "CM.Me (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-20.4,
+-5.6,
+-13.9
+],
+"max_pct": 59,
+"index": 7,
+"area_number": 32
+},
+{
+"label": "Amygdala-CM.Me",
+"name": "CM.Me (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+20.2,
+-4.2,
+-14.1
+],
+"max_pct": 52,
+"index": 8,
+"area_number": 32
+},
+{
+"label": "Amygdala-IF.ice",
+"name": "IF.ice (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-25.5,
+-1.9,
+-18.3
+],
+"max_pct": 44,
+"index": 9,
+"area_number": 33
+},
+{
+"label": "Amygdala-IF.ice",
+"name": "IF.ice (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+25.4,
+-0.5,
+-17.8
+],
+"max_pct": 44,
+"index": 10,
+"area_number": 33
+},
+{
+"label": "Amygdala-IF.iol",
+"name": "IF.iol (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-29.8,
+-1.2,
+-20.3
+],
+"max_pct": 75,
+"index": 11,
+"area_number": 34
+},
+{
+"label": "Amygdala-IF.iol",
+"name": "IF.iol (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+29.3,
+-0.2,
+-20.2
+],
+"max_pct": 71,
+"index": 12,
+"area_number": 34
+},
+{
+"label": "Amygdala-IF.ld",
+"name": "IF.ld (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-23.8,
+-6.9,
+-14.1
+],
+"max_pct": 33,
+"index": 13,
+"area_number": 35
+},
+{
+"label": "Amygdala-IF.ld",
+"name": "IF.ld (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+23.8,
+-5.6,
+-14.6
+],
+"max_pct": 28,
+"index": 14,
+"area_number": 35
+},
+{
+"label": "Amygdala-LB.Bl",
+"name": "LB.Bl (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-23.2,
+-3.6,
+-22.4
+],
+"max_pct": 77,
+"index": 15,
+"area_number": 36
+},
+{
+"label": "Amygdala-LB.Bl",
+"name": "LB.Bl (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+23.2,
+-2.5,
+-22.0
+],
+"max_pct": 68,
+"index": 16,
+"area_number": 36
+},
+{
+"label": "Amygdala-LB.Bm",
+"name": "LB.Bm (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-21.1,
+-5.9,
+-17.9
+],
+"max_pct": 53,
+"index": 17,
+"area_number": 37
+},
+{
+"label": "Amygdala-LB.Bm",
+"name": "LB.Bm (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+21.0,
+-5.2,
+-18.0
+],
+"max_pct": 42,
+"index": 18,
+"area_number": 37
+},
+{
+"label": "Amygdala-LB.La",
+"name": "LB.La (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-29.2,
+-2.2,
+-25.6
+],
+"max_pct": 90,
+"index": 19,
+"area_number": 38
+},
+{
+"label": "Amygdala-LB.La",
+"name": "LB.La (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+28.2,
+-0.8,
+-25.9
+],
+"max_pct": 90,
+"index": 20,
+"area_number": 38
+},
+{
+"label": "Amygdala-LB.Pl",
+"name": "LB.Pl (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-20.9,
+-2.4,
+-26.6
+],
+"max_pct": 71,
+"index": 21,
+"area_number": 39
+},
+{
+"label": "Amygdala-LB.Pl",
+"name": "LB.Pl (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+20.3,
+-0.7,
+-25.9
+],
+"max_pct": 65,
+"index": 22,
+"area_number": 39
+},
+{
+"label": "Amygdala-MF.icm",
+"name": "MF.icm (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-19.8,
+-6.7,
+-14.9
+],
+"max_pct": 29,
+"index": 23,
+"area_number": 40
+},
+{
+"label": "Amygdala-MF.icm",
+"name": "MF.icm (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+19.0,
+-6.0,
+-15.1
+],
+"max_pct": 27,
+"index": 24,
+"area_number": 40
+},
+{
+"label": "Amygdala-MF.lm",
+"name": "MF.lm (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-18.4,
+-9.1,
+-17.9
+],
+"max_pct": 39,
+"index": 25,
+"area_number": 41
+},
+{
+"label": "Amygdala-MF.lm",
+"name": "MF.lm (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+18.7,
+-8.0,
+-17.7
+],
+"max_pct": 36,
+"index": 26,
+"area_number": 41
+},
+{
+"label": "Amygdala-SF.AHi",
+"name": "SF.AHi (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-16.5,
+-9.3,
+-16.4
+],
+"max_pct": 52,
+"index": 27,
+"area_number": 42
+},
+{
+"label": "Amygdala-SF.AHi",
+"name": "SF.AHi (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+15.8,
+-7.7,
+-16.6
+],
+"max_pct": 60,
+"index": 28,
+"area_number": 42
+},
+{
+"label": "Amygdala-SF.APir",
+"name": "SF.APir (Amygdala)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-19.8,
+1.3,
+-24.9
+],
+"max_pct": 74,
+"index": 29,
+"area_number": 43
+},
+{
+"label": "Amygdala-SF.APir",
+"name": "SF.APir (Amygdala)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+21.3,
+3.9,
+-22.5
+],
+"max_pct": 81,
+"index": 30,
+"area_number": 43
+},
+{
+"label": "Amygdala-SF.VCo",
+"name": "SF.VCo (Amygdala)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-17.5,
+-4.6,
+-19.3
+],
+"max_pct": 61,
+"index": 31,
+"area_number": 44
+},
+{
+"label": "Amygdala-SF.VCo",
+"name": "SF.VCo (Amygdala)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+17.3,
+-2.7,
+-19.0
+],
+"max_pct": 82,
+"index": 32,
+"area_number": 44
+},
+{
+"label": "Amygdala-VTM",
+"name": "VTM (Amygdala)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-25.5,
+-9.6,
+-17.5
+],
+"max_pct": 46,
+"index": 33,
+"area_number": 45
+},
+{
+"label": "Amygdala-VTM",
+"name": "VTM (Amygdala)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+23.7,
+-9.2,
+-18.7
+],
+"max_pct": 71,
+"index": 34,
+"area_number": 45
+},
+{
+"label": "Area-1",
+"name": "Area 1 (PostCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-46.7,
+-25.4,
+58.3
+],
+"max_pct": 87,
+"index": 35,
+"area_number": 46
+},
+{
+"label": "Area-1",
+"name": "Area 1 (PostCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+45.7,
+-23.0,
+57.7
+],
+"max_pct": 85,
+"index": 36,
+"area_number": 46
+},
+{
+"label": "Area-2",
+"name": "Area 2 (PostCS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-45.4,
+-29.6,
+50.5
+],
+"max_pct": 82,
+"index": 37,
+"area_number": 47
+},
+{
+"label": "Area-2",
+"name": "Area 2 (PostCS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+38.6,
+-31.0,
+54.0
+],
+"max_pct": 82,
+"index": 38,
+"area_number": 47
+},
+{
+"label": "Area-25.25a",
+"name": "Area 25.25a (sACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-4.8,
+14.5,
+-8.3
+],
+"max_pct": 52,
+"index": 39,
+"area_number": 48
+},
+{
+"label": "Area-25.25a",
+"name": "Area 25.25a (sACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+3.2,
+14.8,
+-7.5
+],
+"max_pct": 53,
+"index": 40,
+"area_number": 48
+},
+{
+"label": "Area-25.25p",
+"name": "Area 25.25p (sACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-6.0,
+12.2,
+-13.6
+],
+"max_pct": 78,
+"index": 41,
+"area_number": 49
+},
+{
+"label": "Area-25.25p",
+"name": "Area 25.25p (sACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+4.6,
+11.5,
+-14.6
+],
+"max_pct": 74,
+"index": 42,
+"area_number": 49
+},
+{
+"label": "Area-33",
+"name": "Area 33 (ACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-6.4,
+13.6,
+24.6
+],
+"max_pct": 68,
+"index": 43,
+"area_number": 50
+},
+{
+"label": "Area-33",
+"name": "Area 33 (ACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+5.2,
+16.9,
+17.8
+],
+"max_pct": 72,
+"index": 44,
+"area_number": 50
+},
+{
+"label": "Area-3a",
+"name": "Area 3a (PostCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-36.4,
+-21.2,
+41.5
+],
+"max_pct": 88,
+"index": 45,
+"area_number": 51
+},
+{
+"label": "Area-3a",
+"name": "Area 3a (PostCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+39.4,
+-14.9,
+35.9
+],
+"max_pct": 88,
+"index": 46,
+"area_number": 51
+},
+{
+"label": "Area-3b",
+"name": "Area 3b (PostCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-44.9,
+-21.0,
+46.3
+],
+"max_pct": 89,
+"index": 47,
+"area_number": 52
+},
+{
+"label": "Area-3b",
+"name": "Area 3b (PostCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+39.7,
+-21.3,
+48.8
+],
+"max_pct": 87,
+"index": 48,
+"area_number": 52
+},
+{
+"label": "Area-44",
+"name": "Area 44 (IFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-53.4,
+17.4,
+11.3
+],
+"max_pct": 89,
+"index": 49,
+"area_number": 53
+},
+{
+"label": "Area-44",
+"name": "Area 44 (IFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+54.3,
+16.6,
+12.1
+],
+"max_pct": 90,
+"index": 50,
+"area_number": 53
+},
+{
+"label": "Area-45",
+"name": "Area 45 (IFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-52.1,
+28.2,
+15.8
+],
+"max_pct": 87,
+"index": 51,
+"area_number": 54
+},
+{
+"label": "Area-45",
+"name": "Area 45 (IFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+52.3,
+29.7,
+14.1
+],
+"max_pct": 89,
+"index": 52,
+"area_number": 54
+},
+{
+"label": "Area-4a",
+"name": "Area 4a (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-14.4,
+-24.0,
+67.1
+],
+"max_pct": 89,
+"index": 53,
+"area_number": 55
+},
+{
+"label": "Area-4a",
+"name": "Area 4a (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+20.4,
+-23.6,
+64.5
+],
+"max_pct": 87,
+"index": 54,
+"area_number": 55
+},
+{
+"label": "Area-4p",
+"name": "Area 4p (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-35.6,
+-21.2,
+50.0
+],
+"max_pct": 89,
+"index": 55,
+"area_number": 56
+},
+{
+"label": "Area-4p",
+"name": "Area 4p (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+36.4,
+-19.0,
+48.0
+],
+"max_pct": 91,
+"index": 56,
+"area_number": 56
+},
+{
+"label": "Area-5Ci",
+"name": "Area 5Ci (SPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-14.9,
+-32.1,
+42.6
+],
+"max_pct": 90,
+"index": 57,
+"area_number": 57
+},
+{
+"label": "Area-5Ci",
+"name": "Area 5Ci (SPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+13.6,
+-31.4,
+44.8
+],
+"max_pct": 89,
+"index": 58,
+"area_number": 57
+},
+{
+"label": "Area-5L",
+"name": "Area 5L (SPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-16.8,
+-43.1,
+68.0
+],
+"max_pct": 80,
+"index": 59,
+"area_number": 58
+},
+{
+"label": "Area-5L",
+"name": "Area 5L (SPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+17.1,
+-47.8,
+69.9
+],
+"max_pct": 90,
+"index": 60,
+"area_number": 58
+},
+{
+"label": "Area-5M",
+"name": "Area 5M (SPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-9.1,
+-38.6,
+55.8
+],
+"max_pct": 83,
+"index": 61,
+"area_number": 59
+},
+{
+"label": "Area-5M",
+"name": "Area 5M (SPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+6.2,
+-40.3,
+60.3
+],
+"max_pct": 90,
+"index": 62,
+"area_number": 59
+},
+{
+"label": "Area-6d1",
+"name": "Area 6d1 (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-19.9,
+-12.7,
+67.7
+],
+"max_pct": 86,
+"index": 63,
+"area_number": 60
+},
+{
+"label": "Area-6d1",
+"name": "Area 6d1 (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+17.6,
+-13.5,
+68.7
+],
+"max_pct": 91,
+"index": 64,
+"area_number": 60
+},
+{
+"label": "Area-6d2",
+"name": "Area 6d2 (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-14.7,
+2.7,
+67.4
+],
+"max_pct": 87,
+"index": 65,
+"area_number": 61
+},
+{
+"label": "Area-6d2",
+"name": "Area 6d2 (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+14.2,
+3.6,
+68.9
+],
+"max_pct": 91,
+"index": 66,
+"area_number": 61
+},
+{
+"label": "Area-6d3",
+"name": "Area 6d3 (SFS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-23.9,
+4.0,
+51.4
+],
+"max_pct": 87,
+"index": 67,
+"area_number": 62
+},
+{
+"label": "Area-6d3",
+"name": "Area 6d3 (SFS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+23.5,
+3.2,
+53.9
+],
+"max_pct": 92,
+"index": 68,
+"area_number": 62
+},
+{
+"label": "Area-6ma",
+"name": "Area 6ma (preSMA, mesial SFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-7.1,
+6.2,
+57.7
+],
+"max_pct": 90,
+"index": 69,
+"area_number": 63
+},
+{
+"label": "Area-6ma",
+"name": "Area 6ma (preSMA, mesial SFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+7.1,
+6.7,
+58.0
+],
+"max_pct": 91,
+"index": 70,
+"area_number": 63
+},
+{
+"label": "Area-6mp",
+"name": "Area 6mp (SMA, mesial SFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-6.4,
+-11.9,
+57.6
+],
+"max_pct": 89,
+"index": 71,
+"area_number": 64
+},
+{
+"label": "Area-6mp",
+"name": "Area 6mp (SMA, mesial SFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+5.9,
+-10.8,
+55.5
+],
+"max_pct": 91,
+"index": 72,
+"area_number": 64
+},
+{
+"label": "Area-6r1",
+"name": "Area 6r1 (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-55.1,
+7.2,
+14.2
+],
+"max_pct": 69,
+"index": 73,
+"area_number": 65
+},
+{
+"label": "Area-6r1",
+"name": "Area 6r1 (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+58.3,
+7.9,
+15.1
+],
+"max_pct": 91,
+"index": 74,
+"area_number": 65
+},
+{
+"label": "Area-6v1",
+"name": "Area 6v1 (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-36.7,
+-1.5,
+57.2
+],
+"max_pct": 92,
+"index": 75,
+"area_number": 66
+},
+{
+"label": "Area-6v1",
+"name": "Area 6v1 (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+35.5,
+-0.8,
+56.8
+],
+"max_pct": 91,
+"index": 76,
+"area_number": 66
+},
+{
+"label": "Area-6v2",
+"name": "Area 6v2 (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-44.1,
+2.3,
+41.2
+],
+"max_pct": 88,
+"index": 77,
+"area_number": 67
+},
+{
+"label": "Area-6v2",
+"name": "Area 6v2 (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+44.8,
+5.2,
+39.2
+],
+"max_pct": 82,
+"index": 78,
+"area_number": 67
+},
+{
+"label": "Area-6v3",
+"name": "Area 6v3 (PreCG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-54.0,
+4.4,
+32.3
+],
+"max_pct": 82,
+"index": 79,
+"area_number": 68
+},
+{
+"label": "Area-6v3",
+"name": "Area 6v3 (PreCG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+56.8,
+7.4,
+31.5
+],
+"max_pct": 85,
+"index": 80,
+"area_number": 68
+},
+{
+"label": "Area-7A",
+"name": "Area 7A (SPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-20.4,
+-60.0,
+62.8
+],
+"max_pct": 88,
+"index": 81,
+"area_number": 69
+},
+{
+"label": "Area-7A",
+"name": "Area 7A (SPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+21.4,
+-59.6,
+63.2
+],
+"max_pct": 91,
+"index": 82,
+"area_number": 69
+},
+{
+"label": "Area-7M",
+"name": "Area 7M (SPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-3.2,
+-77.2,
+36.9
+],
+"max_pct": 63,
+"index": 83,
+"area_number": 70
+},
+{
+"label": "Area-7M",
+"name": "Area 7M (SPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+4.3,
+-73.8,
+38.8
+],
+"max_pct": 84,
+"index": 84,
+"area_number": 70
+},
+{
+"label": "Area-7P",
+"name": "Area 7P (SPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-6.7,
+-74.0,
+53.2
+],
+"max_pct": 78,
+"index": 85,
+"area_number": 71
+},
+{
+"label": "Area-7P",
+"name": "Area 7P (SPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+14.2,
+-71.7,
+57.2
+],
+"max_pct": 91,
+"index": 86,
+"area_number": 71
+},
+{
+"label": "Area-7PC",
+"name": "Area 7PC (SPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-36.7,
+-47.1,
+61.8
+],
+"max_pct": 76,
+"index": 87,
+"area_number": 72
+},
+{
+"label": "Area-7PC",
+"name": "Area 7PC (SPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+26.9,
+-45.6,
+62.8
+],
+"max_pct": 91,
+"index": 88,
+"area_number": 72
+},
+{
+"label": "Area-8d1",
+"name": "Area 8d1 (SFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-15.5,
+29.6,
+56.1
+],
+"max_pct": 89,
+"index": 89,
+"area_number": 73
+},
+{
+"label": "Area-8d1",
+"name": "Area 8d1 (SFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+12.9,
+30.1,
+57.8
+],
+"max_pct": 88,
+"index": 90,
+"area_number": 73
+},
+{
+"label": "Area-8d2",
+"name": "Area 8d2 (SFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-22.7,
+27.8,
+43.2
+],
+"max_pct": 89,
+"index": 91,
+"area_number": 74
+},
+{
+"label": "Area-8d2",
+"name": "Area 8d2 (SFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+21.1,
+32.2,
+42.6
+],
+"max_pct": 91,
+"index": 92,
+"area_number": 74
+},
+{
+"label": "Area-8v1",
+"name": "Area 8v1 (MFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-34.1,
+24.3,
+50.4
+],
+"max_pct": 83,
+"index": 93,
+"area_number": 75
+},
+{
+"label": "Area-8v1",
+"name": "Area 8v1 (MFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+31.3,
+24.7,
+52.6
+],
+"max_pct": 87,
+"index": 94,
+"area_number": 75
+},
+{
+"label": "Area-8v2",
+"name": "Area 8v2 (MFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-35.5,
+28.4,
+37.7
+],
+"max_pct": 91,
+"index": 95,
+"area_number": 76
+},
+{
+"label": "Area-8v2",
+"name": "Area 8v2 (MFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+34.6,
+27.4,
+41.1
+],
+"max_pct": 90,
+"index": 96,
+"area_number": 76
+},
+{
+"label": "Area-CoS1",
+"name": "Area CoS1 (CoS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-40.3,
+-27.0,
+-20.1
+],
+"max_pct": 88,
+"index": 97,
+"area_number": 77
+},
+{
+"label": "Area-CoS1",
+"name": "Area CoS1 (CoS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+36.6,
+-30.5,
+-20.4
+],
+"max_pct": 89,
+"index": 98,
+"area_number": 77
+},
+{
+"label": "Area-EC",
+"name": "Area EC (Hippocampal Region, Entorhinal Cortex)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-25.7,
+-7.5,
+-35.0
+],
+"max_pct": 92,
+"index": 99,
+"area_number": 78
+},
+{
+"label": "Area-EC",
+"name": "Area EC (Hippocampal Region, Entorhinal Cortex)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+23.1,
+-5.4,
+-35.0
+],
+"max_pct": 91,
+"index": 100,
+"area_number": 78
+},
+{
+"label": "Area-FG1",
+"name": "Area FG1 (FusG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-28.9,
+-70.0,
+-9.8
+],
+"max_pct": 88,
+"index": 101,
+"area_number": 79
+},
+{
+"label": "Area-FG1",
+"name": "Area FG1 (FusG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+33.2,
+-65.5,
+-11.5
+],
+"max_pct": 79,
+"index": 102,
+"area_number": 79
+},
+{
+"label": "Area-FG2",
+"name": "Area FG2 (FusG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-42.6,
+-68.0,
+-14.8
+],
+"max_pct": 88,
+"index": 103,
+"area_number": 80
+},
+{
+"label": "Area-FG2",
+"name": "Area FG2 (FusG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+43.0,
+-65.3,
+-15.9
+],
+"max_pct": 83,
+"index": 104,
+"area_number": 80
+},
+{
+"label": "Area-FG3",
+"name": "Area FG3 (FusG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-31.7,
+-48.2,
+-13.6
+],
+"max_pct": 90,
+"index": 105,
+"area_number": 81
+},
+{
+"label": "Area-FG3",
+"name": "Area FG3 (FusG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+32.8,
+-46.7,
+-14.1
+],
+"max_pct": 92,
+"index": 106,
+"area_number": 81
+},
+{
+"label": "Area-FG4",
+"name": "Area FG4 (FusG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-43.7,
+-47.8,
+-17.3
+],
+"max_pct": 90,
+"index": 107,
+"area_number": 82
+},
+{
+"label": "Area-FG4",
+"name": "Area FG4 (FusG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+43.6,
+-45.8,
+-19.9
+],
+"max_pct": 91,
+"index": 108,
+"area_number": 82
+},
+{
+"label": "Area-FG5",
+"name": "Area FG5 (FusG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-41.8,
+-22.2,
+-27.1
+],
+"max_pct": 91,
+"index": 109,
+"area_number": 83
+},
+{
+"label": "Area-FG5",
+"name": "Area FG5 (FusG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.5,
+-21.4,
+-30.0
+],
+"max_pct": 91,
+"index": 110,
+"area_number": 83
+},
+{
+"label": "Area-Fo1",
+"name": "Area Fo1 (OFC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-9.6,
+40.9,
+-23.8
+],
+"max_pct": 92,
+"index": 111,
+"area_number": 84
+},
+{
+"label": "Area-Fo1",
+"name": "Area Fo1 (OFC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+8.8,
+40.8,
+-23.8
+],
+"max_pct": 92,
+"index": 112,
+"area_number": 84
+},
+{
+"label": "Area-Fo2",
+"name": "Area Fo2 (OFC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-10.8,
+21.1,
+-20.2
+],
+"max_pct": 91,
+"index": 113,
+"area_number": 85
+},
+{
+"label": "Area-Fo2",
+"name": "Area Fo2 (OFC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+9.4,
+20.9,
+-20.2
+],
+"max_pct": 92,
+"index": 114,
+"area_number": 85
+},
+{
+"label": "Area-Fo3",
+"name": "Area Fo3 (OFC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-21.9,
+32.8,
+-19.3
+],
+"max_pct": 92,
+"index": 115,
+"area_number": 86
+},
+{
+"label": "Area-Fo3",
+"name": "Area Fo3 (OFC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+20.8,
+35.0,
+-19.1
+],
+"max_pct": 92,
+"index": 116,
+"area_number": 86
+},
+{
+"label": "Area-Fo4",
+"name": "Area Fo4 (OFC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-28.6,
+51.6,
+-14.4
+],
+"max_pct": 88,
+"index": 117,
+"area_number": 87
+},
+{
+"label": "Area-Fo4",
+"name": "Area Fo4 (OFC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+32.0,
+53.7,
+-14.5
+],
+"max_pct": 89,
+"index": 118,
+"area_number": 87
+},
+{
+"label": "Area-Fo5",
+"name": "Area Fo5 (OFC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-39.0,
+55.7,
+-10.5
+],
+"max_pct": 67,
+"index": 119,
+"area_number": 88
+},
+{
+"label": "Area-Fo5",
+"name": "Area Fo5 (OFC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+39.1,
+56.9,
+-8.0
+],
+"max_pct": 70,
+"index": 120,
+"area_number": 88
+},
+{
+"label": "Area-Fo6",
+"name": "Area Fo6 (OFC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-44.1,
+44.4,
+-14.5
+],
+"max_pct": 87,
+"index": 121,
+"area_number": 89
+},
+{
+"label": "Area-Fo6",
+"name": "Area Fo6 (OFC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+46.6,
+43.6,
+-13.8
+],
+"max_pct": 87,
+"index": 122,
+"area_number": 89
+},
+{
+"label": "Area-Fo7",
+"name": "Area Fo7 (OFC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-37.0,
+39.5,
+-11.9
+],
+"max_pct": 91,
+"index": 123,
+"area_number": 90
+},
+{
+"label": "Area-Fo7",
+"name": "Area Fo7 (OFC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+36.0,
+41.2,
+-13.2
+],
+"max_pct": 91,
+"index": 124,
+"area_number": 90
+},
+{
+"label": "Area-Fp1",
+"name": "Area Fp1 (FPole)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-17.7,
+64.5,
+-2.0
+],
+"max_pct": 92,
+"index": 125,
+"area_number": 91
+},
+{
+"label": "Area-Fp1",
+"name": "Area Fp1 (FPole)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+17.5,
+65.7,
+-3.5
+],
+"max_pct": 92,
+"index": 126,
+"area_number": 91
+},
+{
+"label": "Area-Fp2",
+"name": "Area Fp2 (FPole)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-7.1,
+61.0,
+-2.3
+],
+"max_pct": 91,
+"index": 127,
+"area_number": 92
+},
+{
+"label": "Area-Fp2",
+"name": "Area Fp2 (FPole)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+6.6,
+63.3,
+0.1
+],
+"max_pct": 90,
+"index": 128,
+"area_number": 92
+},
+{
+"label": "Area-IFJ1",
+"name": "Area IFJ1 (IFS, PreCS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-39.2,
+14.0,
+28.9
+],
+"max_pct": 69,
+"index": 129,
+"area_number": 93
+},
+{
+"label": "Area-IFJ1",
+"name": "Area IFJ1 (IFS, PreCS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+43.3,
+16.5,
+26.7
+],
+"max_pct": 64,
+"index": 130,
+"area_number": 93
+},
+{
+"label": "Area-IFJ2",
+"name": "Area IFJ2 (IFS, PreCS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-40.4,
+8.7,
+29.8
+],
+"max_pct": 68,
+"index": 131,
+"area_number": 94
+},
+{
+"label": "Area-IFJ2",
+"name": "Area IFJ2 (IFS, PreCS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+42.9,
+11.0,
+23.1
+],
+"max_pct": 89,
+"index": 132,
+"area_number": 94
+},
+{
+"label": "Area-IFS1",
+"name": "Area IFS1 (IFS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-40.9,
+26.0,
+22.1
+],
+"max_pct": 86,
+"index": 133,
+"area_number": 95
+},
+{
+"label": "Area-IFS1",
+"name": "Area IFS1 (IFS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.6,
+25.8,
+25.2
+],
+"max_pct": 73,
+"index": 134,
+"area_number": 95
+},
+{
+"label": "Area-IFS2",
+"name": "Area IFS2 (IFS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-45.5,
+24.2,
+20.6
+],
+"max_pct": 59,
+"index": 135,
+"area_number": 96
+},
+{
+"label": "Area-IFS2",
+"name": "Area IFS2 (IFS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+44.1,
+24.2,
+23.0
+],
+"max_pct": 69,
+"index": 136,
+"area_number": 96
+},
+{
+"label": "Area-IFS3",
+"name": "Area IFS3 (IFS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-41.9,
+20.4,
+28.6
+],
+"max_pct": 81,
+"index": 137,
+"area_number": 97
+},
+{
+"label": "Area-IFS3",
+"name": "Area IFS3 (IFS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+38.9,
+22.7,
+32.8
+],
+"max_pct": 79,
+"index": 138,
+"area_number": 97
+},
+{
+"label": "Area-IFS4",
+"name": "Area IFS4 (IFS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-44.0,
+19.0,
+23.9
+],
+"max_pct": 64,
+"index": 139,
+"area_number": 98
+},
+{
+"label": "Area-IFS4",
+"name": "Area IFS4 (IFS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+42.4,
+20.9,
+27.9
+],
+"max_pct": 53,
+"index": 140,
+"area_number": 98
+},
+{
+"label": "Area-Ia1",
+"name": "Area Ia1 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-40.6,
+-3.7,
+-7.5
+],
+"max_pct": 65,
+"index": 141,
+"area_number": 99
+},
+{
+"label": "Area-Ia1",
+"name": "Area Ia1 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+40.3,
+-0.3,
+-7.9
+],
+"max_pct": 72,
+"index": 142,
+"area_number": 99
+},
+{
+"label": "Area-Ia2",
+"name": "Area Ia2 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-42.1,
+1.4,
+-21.3
+],
+"max_pct": 84,
+"index": 143,
+"area_number": 100
+},
+{
+"label": "Area-Ia2",
+"name": "Area Ia2 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+40.0,
+2.4,
+-20.6
+],
+"max_pct": 81,
+"index": 144,
+"area_number": 100
+},
+{
+"label": "Area-Ia3",
+"name": "Area Ia3 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-39.4,
+-0.0,
+-14.2
+],
+"max_pct": 78,
+"index": 145,
+"area_number": 101
+},
+{
+"label": "Area-Ia3",
+"name": "Area Ia3 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+38.1,
+4.4,
+-15.0
+],
+"max_pct": 85,
+"index": 146,
+"area_number": 101
+},
+{
+"label": "Area-Id1",
+"name": "Area Id1 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-40.4,
+-18.3,
+-5.3
+],
+"max_pct": 80,
+"index": 147,
+"area_number": 102
+},
+{
+"label": "Area-Id1",
+"name": "Area Id1 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+39.5,
+-16.4,
+-5.0
+],
+"max_pct": 89,
+"index": 148,
+"area_number": 102
+},
+{
+"label": "Area-Id10",
+"name": "Area Id10 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-28.7,
+18.3,
+-13.5
+],
+"max_pct": 85,
+"index": 149,
+"area_number": 103
+},
+{
+"label": "Area-Id10",
+"name": "Area Id10 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+29.1,
+21.0,
+-12.8
+],
+"max_pct": 91,
+"index": 150,
+"area_number": 103
+},
+{
+"label": "Area-Id2",
+"name": "Area Id2 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-41.0,
+-12.3,
+5.3
+],
+"max_pct": 81,
+"index": 151,
+"area_number": 104
+},
+{
+"label": "Area-Id2",
+"name": "Area Id2 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+42.5,
+-9.8,
+3.8
+],
+"max_pct": 89,
+"index": 152,
+"area_number": 104
+},
+{
+"label": "Area-Id3",
+"name": "Area Id3 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-40.0,
+-9.3,
+-8.1
+],
+"max_pct": 91,
+"index": 153,
+"area_number": 105
+},
+{
+"label": "Area-Id3",
+"name": "Area Id3 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+40.0,
+-6.3,
+-8.9
+],
+"max_pct": 86,
+"index": 154,
+"area_number": 105
+},
+{
+"label": "Area-Id4",
+"name": "Area Id4 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-38.2,
+-4.1,
+11.6
+],
+"max_pct": 88,
+"index": 155,
+"area_number": 106
+},
+{
+"label": "Area-Id4",
+"name": "Area Id4 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.8,
+-2.4,
+10.7
+],
+"max_pct": 75,
+"index": 156,
+"area_number": 106
+},
+{
+"label": "Area-Id5",
+"name": "Area Id5 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-38.9,
+-4.4,
+1.0
+],
+"max_pct": 88,
+"index": 157,
+"area_number": 107
+},
+{
+"label": "Area-Id5",
+"name": "Area Id5 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+38.9,
+-2.8,
+1.0
+],
+"max_pct": 87,
+"index": 158,
+"area_number": 107
+},
+{
+"label": "Area-Id6",
+"name": "Area Id6 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-35.7,
+9.9,
+3.5
+],
+"max_pct": 86,
+"index": 159,
+"area_number": 108
+},
+{
+"label": "Area-Id6",
+"name": "Area Id6 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+35.8,
+11.5,
+4.1
+],
+"max_pct": 92,
+"index": 160,
+"area_number": 108
+},
+{
+"label": "Area-Id7",
+"name": "Area Id7 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-31.2,
+24.3,
+4.4
+],
+"max_pct": 91,
+"index": 161,
+"area_number": 109
+},
+{
+"label": "Area-Id7",
+"name": "Area Id7 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+32.3,
+27.4,
+2.8
+],
+"max_pct": 88,
+"index": 162,
+"area_number": 109
+},
+{
+"label": "Area-Id8",
+"name": "Area Id8 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-34.0,
+21.8,
+-4.7
+],
+"max_pct": 90,
+"index": 163,
+"area_number": 110
+},
+{
+"label": "Area-Id8",
+"name": "Area Id8 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+35.1,
+22.9,
+-4.5
+],
+"max_pct": 91,
+"index": 164,
+"area_number": 110
+},
+{
+"label": "Area-Id9",
+"name": "Area Id9 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-40.7,
+6.2,
+-8.0
+],
+"max_pct": 88,
+"index": 165,
+"area_number": 111
+},
+{
+"label": "Area-Id9",
+"name": "Area Id9 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+40.3,
+11.2,
+-8.8
+],
+"max_pct": 90,
+"index": 166,
+"area_number": 111
+},
+{
+"label": "Area-Ig1",
+"name": "Area Ig1 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-33.3,
+-25.3,
+9.8
+],
+"max_pct": 90,
+"index": 167,
+"area_number": 112
+},
+{
+"label": "Area-Ig1",
+"name": "Area Ig1 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+34.1,
+-23.2,
+9.3
+],
+"max_pct": 89,
+"index": 168,
+"area_number": 112
+},
+{
+"label": "Area-Ig2",
+"name": "Area Ig2 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-36.7,
+-19.2,
+3.0
+],
+"max_pct": 83,
+"index": 169,
+"area_number": 113
+},
+{
+"label": "Area-Ig2",
+"name": "Area Ig2 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.8,
+-17.3,
+6.3
+],
+"max_pct": 83,
+"index": 170,
+"area_number": 113
+},
+{
+"label": "Area-Ig3",
+"name": "Area Ig3 (Insula)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-37.3,
+-14.2,
+15.3
+],
+"max_pct": 61,
+"index": 171,
+"area_number": 114
+},
+{
+"label": "Area-Ig3",
+"name": "Area Ig3 (Insula)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+38.0,
+-13.1,
+14.5
+],
+"max_pct": 72,
+"index": 172,
+"area_number": 114
+},
+{
+"label": "Area-MFG1",
+"name": "Area MFG1 (MFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-37.4,
+51.2,
+21.5
+],
+"max_pct": 87,
+"index": 173,
+"area_number": 115
+},
+{
+"label": "Area-MFG1",
+"name": "Area MFG1 (MFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.6,
+52.5,
+21.5
+],
+"max_pct": 82,
+"index": 174,
+"area_number": 115
+},
+{
+"label": "Area-MFG2",
+"name": "Area MFG2 (MFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-25.2,
+53.0,
+17.5
+],
+"max_pct": 89,
+"index": 175,
+"area_number": 116
+},
+{
+"label": "Area-MFG2",
+"name": "Area MFG2 (MFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+30.9,
+55.4,
+10.4
+],
+"max_pct": 90,
+"index": 176,
+"area_number": 116
+},
+{
+"label": "Area-MFG4",
+"name": "Area MFG4 (MFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-37.7,
+40.3,
+28.1
+],
+"max_pct": 87,
+"index": 177,
+"area_number": 117
+},
+{
+"label": "Area-MFG4",
+"name": "Area MFG4 (MFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+35.7,
+40.3,
+30.6
+],
+"max_pct": 87,
+"index": 178,
+"area_number": 117
+},
+{
+"label": "Area-MFG5",
+"name": "Area MFG5 (MFG, IFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-42.4,
+37.3,
+17.2
+],
+"max_pct": 87,
+"index": 179,
+"area_number": 118
+},
+{
+"label": "Area-MFG5",
+"name": "Area MFG5 (MFG, IFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+44.0,
+36.1,
+23.3
+],
+"max_pct": 81,
+"index": 180,
+"area_number": 118
+},
+{
+"label": "Area-OTS1",
+"name": "Area OTS1 (OTS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-50.5,
+-25.9,
+-22.3
+],
+"max_pct": 90,
+"index": 181,
+"area_number": 119
+},
+{
+"label": "Area-OTS1",
+"name": "Area OTS1 (OTS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+46.5,
+-29.8,
+-21.3
+],
+"max_pct": 89,
+"index": 182,
+"area_number": 119
+},
+{
+"label": "Area-Op1",
+"name": "Area Op1 (POperc)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-49.2,
+-23.6,
+19.1
+],
+"max_pct": 91,
+"index": 183,
+"area_number": 120
+},
+{
+"label": "Area-Op1",
+"name": "Area Op1 (POperc)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+49.8,
+-18.6,
+18.7
+],
+"max_pct": 90,
+"index": 184,
+"area_number": 120
+},
+{
+"label": "Area-Op10",
+"name": "Area Op10 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-35.4,
+28.8,
+8.9
+],
+"max_pct": 90,
+"index": 185,
+"area_number": 121
+},
+{
+"label": "Area-Op10",
+"name": "Area Op10 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+35.8,
+30.9,
+5.5
+],
+"max_pct": 90,
+"index": 186,
+"area_number": 121
+},
+{
+"label": "Area-Op2",
+"name": "Area Op2 (POperc)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-35.9,
+-23.1,
+19.4
+],
+"max_pct": 89,
+"index": 187,
+"area_number": 122
+},
+{
+"label": "Area-Op2",
+"name": "Area Op2 (POperc)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+35.7,
+-20.4,
+19.5
+],
+"max_pct": 87,
+"index": 188,
+"area_number": 122
+},
+{
+"label": "Area-Op3",
+"name": "Area Op3 (POperc)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-41.4,
+-13.4,
+19.7
+],
+"max_pct": 89,
+"index": 189,
+"area_number": 123
+},
+{
+"label": "Area-Op3",
+"name": "Area Op3 (POperc)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+40.9,
+-9.7,
+18.7
+],
+"max_pct": 79,
+"index": 190,
+"area_number": 123
+},
+{
+"label": "Area-Op4",
+"name": "Area Op4 (POperc)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-58.1,
+-10.0,
+13.1
+],
+"max_pct": 88,
+"index": 191,
+"area_number": 124
+},
+{
+"label": "Area-Op4",
+"name": "Area Op4 (POperc)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+59.3,
+-6.2,
+11.3
+],
+"max_pct": 89,
+"index": 192,
+"area_number": 124
+},
+{
+"label": "Area-Op5",
+"name": "Area Op5 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-45.4,
+-4.9,
+13.9
+],
+"max_pct": 90,
+"index": 193,
+"area_number": 125
+},
+{
+"label": "Area-Op5",
+"name": "Area Op5 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+45.6,
+0.3,
+10.8
+],
+"max_pct": 89,
+"index": 194,
+"area_number": 125
+},
+{
+"label": "Area-Op6",
+"name": "Area Op6 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-50.3,
+4.2,
+4.9
+],
+"max_pct": 89,
+"index": 195,
+"area_number": 126
+},
+{
+"label": "Area-Op6",
+"name": "Area Op6 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+53.5,
+6.1,
+3.3
+],
+"max_pct": 75,
+"index": 196,
+"area_number": 126
+},
+{
+"label": "Area-Op7",
+"name": "Area Op7 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-38.9,
+8.8,
+10.2
+],
+"max_pct": 85,
+"index": 197,
+"area_number": 127
+},
+{
+"label": "Area-Op7",
+"name": "Area Op7 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.6,
+13.7,
+10.4
+],
+"max_pct": 78,
+"index": 198,
+"area_number": 127
+},
+{
+"label": "Area-Op8",
+"name": "Area Op8 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-41.7,
+17.8,
+7.3
+],
+"max_pct": 88,
+"index": 199,
+"area_number": 128
+},
+{
+"label": "Area-Op8",
+"name": "Area Op8 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+42.7,
+17.1,
+5.3
+],
+"max_pct": 84,
+"index": 200,
+"area_number": 128
+},
+{
+"label": "Area-Op9",
+"name": "Area Op9 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-47.8,
+27.5,
+3.0
+],
+"max_pct": 91,
+"index": 201,
+"area_number": 129
+},
+{
+"label": "Area-Op9",
+"name": "Area Op9 (Frontal Operculum)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+44.9,
+26.6,
+2.4
+],
+"max_pct": 86,
+"index": 202,
+"area_number": 129
+},
+{
+"label": "Area-PF",
+"name": "Area PF (IPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-61.3,
+-37.6,
+36.7
+],
+"max_pct": 87,
+"index": 203,
+"area_number": 130
+},
+{
+"label": "Area-PF",
+"name": "Area PF (IPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+64.5,
+-30.9,
+31.8
+],
+"max_pct": 83,
+"index": 204,
+"area_number": 130
+},
+{
+"label": "Area-PFcm",
+"name": "Area PFcm (IPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-52.0,
+-38.0,
+24.2
+],
+"max_pct": 89,
+"index": 205,
+"area_number": 131
+},
+{
+"label": "Area-PFcm",
+"name": "Area PFcm (IPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+52.7,
+-28.6,
+24.1
+],
+"max_pct": 89,
+"index": 206,
+"area_number": 131
+},
+{
+"label": "Area-PFm",
+"name": "Area PFm (IPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-55.6,
+-52.6,
+40.0
+],
+"max_pct": 72,
+"index": 207,
+"area_number": 132
+},
+{
+"label": "Area-PFm",
+"name": "Area PFm (IPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+59.1,
+-42.7,
+38.3
+],
+"max_pct": 83,
+"index": 208,
+"area_number": 132
+},
+{
+"label": "Area-PFop",
+"name": "Area PFop (IPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-61.6,
+-25.0,
+25.5
+],
+"max_pct": 83,
+"index": 209,
+"area_number": 133
+},
+{
+"label": "Area-PFop",
+"name": "Area PFop (IPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+58.2,
+-17.5,
+27.9
+],
+"max_pct": 78,
+"index": 210,
+"area_number": 133
+},
+{
+"label": "Area-PFt",
+"name": "Area PFt (IPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-55.5,
+-28.0,
+39.9
+],
+"max_pct": 81,
+"index": 211,
+"area_number": 134
+},
+{
+"label": "Area-PFt",
+"name": "Area PFt (IPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+55.1,
+-21.4,
+40.2
+],
+"max_pct": 84,
+"index": 212,
+"area_number": 134
+},
+{
+"label": "Area-PGa",
+"name": "Area PGa (IPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-50.5,
+-61.4,
+38.4
+],
+"max_pct": 81,
+"index": 213,
+"area_number": 135
+},
+{
+"label": "Area-PGa",
+"name": "Area PGa (IPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+57.0,
+-53.0,
+29.6
+],
+"max_pct": 84,
+"index": 214,
+"area_number": 135
+},
+{
+"label": "Area-PGp",
+"name": "Area PGp (IPL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-45.6,
+-74.0,
+30.6
+],
+"max_pct": 89,
+"index": 215,
+"area_number": 136
+},
+{
+"label": "Area-PGp",
+"name": "Area PGp (IPL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+48.6,
+-68.4,
+33.4
+],
+"max_pct": 90,
+"index": 216,
+"area_number": 136
+},
+{
+"label": "Area-Ph1",
+"name": "Area Ph1 (PhG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-25.0,
+-52.7,
+-6.1
+],
+"max_pct": 80,
+"index": 217,
+"area_number": 137
+},
+{
+"label": "Area-Ph1",
+"name": "Area Ph1 (PhG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+27.6,
+-52.1,
+-9.5
+],
+"max_pct": 86,
+"index": 218,
+"area_number": 137
+},
+{
+"label": "Area-Ph2",
+"name": "Area Ph2 (PhG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-30.2,
+-40.3,
+-13.2
+],
+"max_pct": 88,
+"index": 219,
+"area_number": 138
+},
+{
+"label": "Area-Ph2",
+"name": "Area Ph2 (PhG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+31.2,
+-38.5,
+-12.8
+],
+"max_pct": 83,
+"index": 220,
+"area_number": 138
+},
+{
+"label": "Area-Ph3",
+"name": "Area Ph3 (PhG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-16.9,
+-52.6,
+-7.8
+],
+"max_pct": 74,
+"index": 221,
+"area_number": 139
+},
+{
+"label": "Area-Ph3",
+"name": "Area Ph3 (PhG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+18.8,
+-48.3,
+-9.4
+],
+"max_pct": 90,
+"index": 222,
+"area_number": 139
+},
+{
+"label": "Area-PirT.Tit",
+"name": "Area PirT.Tit (PiriformCortexMesial, Piriform temporal Area, Incisura temporalis)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-32.3,
+6.2,
+-28.7
+],
+"max_pct": 88,
+"index": 223,
+"area_number": 140
+},
+{
+"label": "Area-PirT.Tit",
+"name": "Area PirT.Tit (PiriformCortexMesial, Piriform temporal Area, Incisura temporalis)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+30.2,
+7.6,
+-28.6
+],
+"max_pct": 89,
+"index": 224,
+"area_number": 140
+},
+{
+"label": "Area-PirT.Tu",
+"name": "Area PirT.Tu (PiriformCortexMesial, Piriform temporal Area, Uncus)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-24.4,
+3.8,
+-31.0
+],
+"max_pct": 69,
+"index": 225,
+"area_number": 141
+},
+{
+"label": "Area-PirT.Tu",
+"name": "Area PirT.Tu (PiriformCortexMesial, Piriform temporal Area, Uncus)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+23.5,
+6.9,
+-29.7
+],
+"max_pct": 80,
+"index": 226,
+"area_number": 141
+},
+{
+"label": "Area-PirTB.TBd",
+"name": "Area PirTB.TBd (PiriformCortexMesial, Piriform temporobasal Area, dorsal part)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-28.6,
+3.4,
+-16.0
+],
+"max_pct": 84,
+"index": 227,
+"area_number": 142
+},
+{
+"label": "Area-PirTB.TBd",
+"name": "Area PirTB.TBd (PiriformCortexMesial, Piriform temporobasal Area, dorsal part)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+26.8,
+5.5,
+-16.3
+],
+"max_pct": 86,
+"index": 228,
+"area_number": 142
+},
+{
+"label": "Area-PirTB.TBv",
+"name": "Area PirTB.TBv (PiriformCortexMesial, Piriform temporobasal Area, ventral part)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-29.2,
+3.2,
+-20.2
+],
+"max_pct": 68,
+"index": 229,
+"area_number": 143
+},
+{
+"label": "Area-PirTB.TBv",
+"name": "Area PirTB.TBv (PiriformCortexMesial, Piriform temporobasal Area, ventral part)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+27.5,
+6.0,
+-20.4
+],
+"max_pct": 73,
+"index": 230,
+"area_number": 143
+},
+{
+"label": "Area-SFG2",
+"name": "Area SFG2 (SFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-11.5,
+51.4,
+39.7
+],
+"max_pct": 90,
+"index": 231,
+"area_number": 144
+},
+{
+"label": "Area-SFG2",
+"name": "Area SFG2 (SFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+13.6,
+50.2,
+40.6
+],
+"max_pct": 91,
+"index": 232,
+"area_number": 144
+},
+{
+"label": "Area-SFG3",
+"name": "Area SFG3 (SFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-18.8,
+54.3,
+23.4
+],
+"max_pct": 84,
+"index": 233,
+"area_number": 145
+},
+{
+"label": "Area-SFG3",
+"name": "Area SFG3 (SFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+19.2,
+54.5,
+27.4
+],
+"max_pct": 79,
+"index": 234,
+"area_number": 145
+},
+{
+"label": "Area-SFG4",
+"name": "Area SFG4 (SFG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-22.9,
+43.5,
+34.8
+],
+"max_pct": 87,
+"index": 235,
+"area_number": 146
+},
+{
+"label": "Area-SFG4",
+"name": "Area SFG4 (SFG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+26.1,
+43.4,
+35.6
+],
+"max_pct": 91,
+"index": 236,
+"area_number": 146
+},
+{
+"label": "Area-SFS1",
+"name": "Area SFS1 (SFS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-26.0,
+49.6,
+21.5
+],
+"max_pct": 90,
+"index": 237,
+"area_number": 147
+},
+{
+"label": "Area-SFS1",
+"name": "Area SFS1 (SFS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+24.3,
+52.8,
+21.0
+],
+"max_pct": 86,
+"index": 238,
+"area_number": 147
+},
+{
+"label": "Area-SFS2",
+"name": "Area SFS2 (SFS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-31.4,
+47.9,
+27.0
+],
+"max_pct": 88,
+"index": 239,
+"area_number": 148
+},
+{
+"label": "Area-SFS2",
+"name": "Area SFS2 (SFS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+29.2,
+50.7,
+23.3
+],
+"max_pct": 91,
+"index": 240,
+"area_number": 148
+},
+{
+"label": "Area-STS1",
+"name": "Area STS1 (STS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-54.6,
+-17.1,
+-6.9
+],
+"max_pct": 91,
+"index": 241,
+"area_number": 149
+},
+{
+"label": "Area-STS1",
+"name": "Area STS1 (STS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+51.8,
+-14.9,
+-7.4
+],
+"max_pct": 90,
+"index": 242,
+"area_number": 149
+},
+{
+"label": "Area-STS2",
+"name": "Area STS2 (STS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-56.1,
+-6.7,
+-16.8
+],
+"max_pct": 91,
+"index": 243,
+"area_number": 150
+},
+{
+"label": "Area-STS2",
+"name": "Area STS2 (STS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+54.5,
+-5.5,
+-17.6
+],
+"max_pct": 91,
+"index": 244,
+"area_number": 150
+},
+{
+"label": "Area-TI",
+"name": "Area TI (STG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-46.7,
+-4.9,
+-11.0
+],
+"max_pct": 87,
+"index": 245,
+"area_number": 151
+},
+{
+"label": "Area-TI",
+"name": "Area TI (STG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+46.4,
+-0.4,
+-12.7
+],
+"max_pct": 88,
+"index": 246,
+"area_number": 151
+},
+{
+"label": "Area-TPJ",
+"name": "Area TPJ (STG, SMG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-60.6,
+-39.2,
+18.9
+],
+"max_pct": 83,
+"index": 247,
+"area_number": 152
+},
+{
+"label": "Area-TPJ",
+"name": "Area TPJ (STG, SMG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+62.4,
+-27.4,
+15.4
+],
+"max_pct": 73,
+"index": 248,
+"area_number": 152
+},
+{
+"label": "Area-Te-1.0",
+"name": "Area Te 1.0 (HESCHL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-46.8,
+-20.0,
+8.6
+],
+"max_pct": 78,
+"index": 249,
+"area_number": 153
+},
+{
+"label": "Area-Te-1.0",
+"name": "Area Te 1.0 (HESCHL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+50.2,
+-12.1,
+5.7
+],
+"max_pct": 90,
+"index": 250,
+"area_number": 153
+},
+{
+"label": "Area-Te-1.1",
+"name": "Area Te 1.1 (HESCHL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-38.8,
+-27.5,
+11.1
+],
+"max_pct": 89,
+"index": 251,
+"area_number": 154
+},
+{
+"label": "Area-Te-1.1",
+"name": "Area Te 1.1 (HESCHL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+41.2,
+-23.8,
+11.0
+],
+"max_pct": 91,
+"index": 252,
+"area_number": 154
+},
+{
+"label": "Area-Te-1.2",
+"name": "Area Te 1.2 (HESCHL)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-52.9,
+-4.7,
+3.3
+],
+"max_pct": 67,
+"index": 253,
+"area_number": 155
+},
+{
+"label": "Area-Te-1.2",
+"name": "Area Te 1.2 (HESCHL)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+54.4,
+-1.5,
+-0.9
+],
+"max_pct": 72,
+"index": 254,
+"area_number": 155
+},
+{
+"label": "Area-Te-2.1",
+"name": "Area Te 2.1 (STG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-54.5,
+-18.8,
+6.2
+],
+"max_pct": 86,
+"index": 255,
+"area_number": 156
+},
+{
+"label": "Area-Te-2.1",
+"name": "Area Te 2.1 (STG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+57.1,
+-10.1,
+1.1
+],
+"max_pct": 90,
+"index": 256,
+"area_number": 156
+},
+{
+"label": "Area-Te-2.2",
+"name": "Area Te 2.2 (STG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-55.6,
+-28.7,
+8.8
+],
+"max_pct": 80,
+"index": 257,
+"area_number": 157
+},
+{
+"label": "Area-Te-2.2",
+"name": "Area Te 2.2 (STG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+54.6,
+-22.1,
+10.1
+],
+"max_pct": 91,
+"index": 258,
+"area_number": 157
+},
+{
+"label": "Area-Te-3",
+"name": "Area Te 3 (STG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-63.5,
+-12.4,
+2.0
+],
+"max_pct": 74,
+"index": 259,
+"area_number": 158
+},
+{
+"label": "Area-Te-3",
+"name": "Area Te 3 (STG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+63.5,
+-5.3,
+-1.2
+],
+"max_pct": 91,
+"index": 260,
+"area_number": 158
+},
+{
+"label": "Area-TeI",
+"name": "Area TeI (STG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-47.4,
+-16.0,
+-0.7
+],
+"max_pct": 85,
+"index": 261,
+"area_number": 159
+},
+{
+"label": "Area-TeI",
+"name": "Area TeI (STG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+49.8,
+-2.9,
+-5.1
+],
+"max_pct": 89,
+"index": 262,
+"area_number": 159
+},
+{
+"label": "Area-hIP1",
+"name": "Area hIP1 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-36.6,
+-49.4,
+40.0
+],
+"max_pct": 91,
+"index": 263,
+"area_number": 160
+},
+{
+"label": "Area-hIP1",
+"name": "Area hIP1 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+40.4,
+-46.0,
+39.5
+],
+"max_pct": 89,
+"index": 264,
+"area_number": 160
+},
+{
+"label": "Area-hIP2",
+"name": "Area hIP2 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-47.8,
+-40.4,
+42.6
+],
+"max_pct": 87,
+"index": 265,
+"area_number": 161
+},
+{
+"label": "Area-hIP2",
+"name": "Area hIP2 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+43.5,
+-39.2,
+46.0
+],
+"max_pct": 86,
+"index": 266,
+"area_number": 161
+},
+{
+"label": "Area-hIP3",
+"name": "Area hIP3 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-31.8,
+-51.4,
+48.6
+],
+"max_pct": 88,
+"index": 267,
+"area_number": 162
+},
+{
+"label": "Area-hIP3",
+"name": "Area hIP3 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+33.5,
+-48.5,
+50.3
+],
+"max_pct": 89,
+"index": 268,
+"area_number": 162
+},
+{
+"label": "Area-hIP4",
+"name": "Area hIP4 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-29.5,
+-79.6,
+24.9
+],
+"max_pct": 80,
+"index": 269,
+"area_number": 163
+},
+{
+"label": "Area-hIP4",
+"name": "Area hIP4 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+35.5,
+-77.1,
+24.8
+],
+"max_pct": 89,
+"index": 270,
+"area_number": 163
+},
+{
+"label": "Area-hIP5",
+"name": "Area hIP5 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-28.3,
+-73.6,
+35.6
+],
+"max_pct": 83,
+"index": 271,
+"area_number": 164
+},
+{
+"label": "Area-hIP5",
+"name": "Area hIP5 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+34.0,
+-69.3,
+34.8
+],
+"max_pct": 83,
+"index": 272,
+"area_number": 164
+},
+{
+"label": "Area-hIP6",
+"name": "Area hIP6 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-33.5,
+-66.2,
+47.5
+],
+"max_pct": 90,
+"index": 273,
+"area_number": 165
+},
+{
+"label": "Area-hIP6",
+"name": "Area hIP6 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.8,
+-63.4,
+46.0
+],
+"max_pct": 90,
+"index": 274,
+"area_number": 165
+},
+{
+"label": "Area-hIP7",
+"name": "Area hIP7 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-24.5,
+-80.1,
+29.1
+],
+"max_pct": 83,
+"index": 275,
+"area_number": 166
+},
+{
+"label": "Area-hIP7",
+"name": "Area hIP7 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+30.7,
+-78.2,
+29.0
+],
+"max_pct": 89,
+"index": 276,
+"area_number": 166
+},
+{
+"label": "Area-hIP8",
+"name": "Area hIP8 (IPS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-19.6,
+-70.5,
+40.8
+],
+"max_pct": 90,
+"index": 277,
+"area_number": 167
+},
+{
+"label": "Area-hIP8",
+"name": "Area hIP8 (IPS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+26.8,
+-70.5,
+40.8
+],
+"max_pct": 84,
+"index": 278,
+"area_number": 167
+},
+{
+"label": "Area-hOc1",
+"name": "Area hOc1 (V1, 17, CalcS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-10.2,
+-85.1,
+2.1
+],
+"max_pct": 92,
+"index": 279,
+"area_number": 168
+},
+{
+"label": "Area-hOc1",
+"name": "Area hOc1 (V1, 17, CalcS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+14.0,
+-80.8,
+3.4
+],
+"max_pct": 92,
+"index": 280,
+"area_number": 168
+},
+{
+"label": "Area-hOc2",
+"name": "Area hOc2 (V2, 18)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-9.8,
+-88.6,
+2.2
+],
+"max_pct": 81,
+"index": 281,
+"area_number": 169
+},
+{
+"label": "Area-hOc2",
+"name": "Area hOc2 (V2, 18)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+11.4,
+-83.9,
+2.7
+],
+"max_pct": 91,
+"index": 282,
+"area_number": 169
+},
+{
+"label": "Area-hOc3d",
+"name": "Area hOc3d (Cuneus)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-11.6,
+-91.1,
+24.3
+],
+"max_pct": 90,
+"index": 283,
+"area_number": 170
+},
+{
+"label": "Area-hOc3d",
+"name": "Area hOc3d (Cuneus)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+15.0,
+-89.4,
+25.8
+],
+"max_pct": 79,
+"index": 284,
+"area_number": 170
+},
+{
+"label": "Area-hOc3v",
+"name": "Area hOc3v (LingG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-17.9,
+-86.0,
+-10.1
+],
+"max_pct": 89,
+"index": 285,
+"area_number": 171
+},
+{
+"label": "Area-hOc3v",
+"name": "Area hOc3v (LingG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+22.3,
+-82.7,
+-9.6
+],
+"max_pct": 75,
+"index": 286,
+"area_number": 171
+},
+{
+"label": "Area-hOc4d",
+"name": "Area hOc4d (Cuneus)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-18.3,
+-90.5,
+24.3
+],
+"max_pct": 78,
+"index": 287,
+"area_number": 172
+},
+{
+"label": "Area-hOc4d",
+"name": "Area hOc4d (Cuneus)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+18.8,
+-87.3,
+29.7
+],
+"max_pct": 83,
+"index": 288,
+"area_number": 172
+},
+{
+"label": "Area-hOc4la",
+"name": "Area hOc4la (LOC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-46.4,
+-79.9,
+-0.4
+],
+"max_pct": 91,
+"index": 289,
+"area_number": 173
+},
+{
+"label": "Area-hOc4la",
+"name": "Area hOc4la (LOC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+47.9,
+-75.1,
+0.3
+],
+"max_pct": 91,
+"index": 290,
+"area_number": 173
+},
+{
+"label": "Area-hOc4lp",
+"name": "Area hOc4lp (LOC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-33.8,
+-90.1,
+6.0
+],
+"max_pct": 86,
+"index": 291,
+"area_number": 174
+},
+{
+"label": "Area-hOc4lp",
+"name": "Area hOc4lp (LOC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+37.6,
+-86.0,
+2.6
+],
+"max_pct": 92,
+"index": 292,
+"area_number": 174
+},
+{
+"label": "Area-hOc4v",
+"name": "Area hOc4v (LingG)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-25.5,
+-80.7,
+-11.4
+],
+"max_pct": 86,
+"index": 293,
+"area_number": 175
+},
+{
+"label": "Area-hOc4v",
+"name": "Area hOc4v (LingG)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+31.6,
+-77.4,
+-11.4
+],
+"max_pct": 91,
+"index": 294,
+"area_number": 175
+},
+{
+"label": "Area-hOc5",
+"name": "Area hOc5 (LOC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-43.1,
+-73.4,
+1.0
+],
+"max_pct": 89,
+"index": 295,
+"area_number": 176
+},
+{
+"label": "Area-hOc5",
+"name": "Area hOc5 (LOC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+49.1,
+-65.0,
+4.8
+],
+"max_pct": 91,
+"index": 296,
+"area_number": 176
+},
+{
+"label": "Area-hOc6",
+"name": "Area hOc6 (POS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-17.1,
+-71.7,
+15.0
+],
+"max_pct": 91,
+"index": 297,
+"area_number": 177
+},
+{
+"label": "Area-hOc6",
+"name": "Area hOc6 (POS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+18.4,
+-67.5,
+18.5
+],
+"max_pct": 91,
+"index": 298,
+"area_number": 177
+},
+{
+"label": "Area-hPO1",
+"name": "Area hPO1 (POS)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-16.1,
+-81.4,
+37.2
+],
+"max_pct": 89,
+"index": 299,
+"area_number": 178
+},
+{
+"label": "Area-hPO1",
+"name": "Area hPO1 (POS)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+21.6,
+-81.7,
+37.8
+],
+"max_pct": 91,
+"index": 300,
+"area_number": 178
+},
+{
+"label": "Area-p24ab.p24a",
+"name": "Area p24ab.p24a (pACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-4.9,
+35.4,
+5.5
+],
+"max_pct": 64,
+"index": 301,
+"area_number": 179
+},
+{
+"label": "Area-p24ab.p24a",
+"name": "Area p24ab.p24a (pACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+4.6,
+37.4,
+4.6
+],
+"max_pct": 53,
+"index": 302,
+"area_number": 179
+},
+{
+"label": "Area-p24ab.p24b",
+"name": "Area p24ab.p24b (pACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-4.9,
+42.0,
+5.8
+],
+"max_pct": 64,
+"index": 303,
+"area_number": 180
+},
+{
+"label": "Area-p24ab.p24b",
+"name": "Area p24ab.p24b (pACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+5.4,
+41.4,
+10.0
+],
+"max_pct": 63,
+"index": 304,
+"area_number": 180
+},
+{
+"label": "Area-p24c.pd24cd",
+"name": "Area p24c.pd24cd (pACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-11.3,
+42.9,
+14.1
+],
+"max_pct": 63,
+"index": 305,
+"area_number": 181
+},
+{
+"label": "Area-p24c.pd24cd",
+"name": "Area p24c.pd24cd (pACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+12.2,
+45.6,
+12.0
+],
+"max_pct": 75,
+"index": 306,
+"area_number": 181
+},
+{
+"label": "Area-p24c.pd24cv",
+"name": "Area p24c.pd24cv (pACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-8.6,
+41.1,
+12.7
+],
+"max_pct": 68,
+"index": 307,
+"area_number": 182
+},
+{
+"label": "Area-p24c.pd24cv",
+"name": "Area p24c.pd24cv (pACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+9.1,
+43.3,
+14.6
+],
+"max_pct": 74,
+"index": 308,
+"area_number": 182
+},
+{
+"label": "Area-p24c.pv24c",
+"name": "Area p24c.pv24c (pACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-7.4,
+40.3,
+-2.1
+],
+"max_pct": 64,
+"index": 309,
+"area_number": 183
+},
+{
+"label": "Area-p24c.pv24c",
+"name": "Area p24c.pv24c (pACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+6.9,
+39.7,
+-5.7
+],
+"max_pct": 64,
+"index": 310,
+"area_number": 183
+},
+{
+"label": "Area-p32",
+"name": "Area p32 (pACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-9.1,
+50.5,
+10.6
+],
+"max_pct": 92,
+"index": 311,
+"area_number": 184
+},
+{
+"label": "Area-p32",
+"name": "Area p32 (pACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+8.2,
+51.1,
+10.2
+],
+"max_pct": 89,
+"index": 312,
+"area_number": 184
+},
+{
+"label": "Area-s24.s24a",
+"name": "Area s24.s24a (sACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-5.9,
+20.5,
+-9.1
+],
+"max_pct": 66,
+"index": 313,
+"area_number": 185
+},
+{
+"label": "Area-s24.s24a",
+"name": "Area s24.s24a (sACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+4.2,
+20.8,
+-8.6
+],
+"max_pct": 61,
+"index": 314,
+"area_number": 185
+},
+{
+"label": "Area-s24.s24b",
+"name": "Area s24.s24b (sACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-5.7,
+26.5,
+-11.9
+],
+"max_pct": 75,
+"index": 315,
+"area_number": 186
+},
+{
+"label": "Area-s24.s24b",
+"name": "Area s24.s24b (sACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+4.4,
+24.8,
+-12.6
+],
+"max_pct": 70,
+"index": 316,
+"area_number": 186
+},
+{
+"label": "Area-s32",
+"name": "Area s32 (sACC)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-8.6,
+35.9,
+-13.5
+],
+"max_pct": 91,
+"index": 317,
+"area_number": 187
+},
+{
+"label": "Area-s32",
+"name": "Area s32 (sACC)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+4.9,
+36.3,
+-14.0
+],
+"max_pct": 91,
+"index": 318,
+"area_number": 187
+},
+{
+"label": "BasalForebrain-BST",
+"name": "BST (Basal Forebrain, Bed Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-6.2,
+1.1,
+-2.9
+],
+"max_pct": 89,
+"index": 319,
+"area_number": 188
+},
+{
+"label": "BasalForebrain-BST",
+"name": "BST (Basal Forebrain, Bed Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+5.9,
+2.3,
+-2.4
+],
+"max_pct": 91,
+"index": 320,
+"area_number": 188
+},
+{
+"label": "BasalForebrain-Ch-123",
+"name": "Ch 123 (Basal Forebrain)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-4.4,
+3.9,
+-9.8
+],
+"max_pct": 66,
+"index": 321,
+"area_number": 189
+},
+{
+"label": "BasalForebrain-Ch-123",
+"name": "Ch 123 (Basal Forebrain)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+3.7,
+4.8,
+-9.7
+],
+"max_pct": 76,
+"index": 322,
+"area_number": 189
+},
+{
+"label": "BasalForebrain-Ch-4",
+"name": "Ch 4 (Basal Forebrain)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-20.9,
+-3.9,
+-10.5
+],
+"max_pct": 78,
+"index": 323,
+"area_number": 190
+},
+{
+"label": "BasalForebrain-Ch-4",
+"name": "Ch 4 (Basal Forebrain)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+19.4,
+-1.5,
+-11.1
+],
+"max_pct": 77,
+"index": 324,
+"area_number": 190
+},
+{
+"label": "BasalForebrain-Tu",
+"name": "Tu (Basal Forebrain, Tuberculum)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-10.8,
+6.0,
+-14.9
+],
+"max_pct": 54,
+"index": 325,
+"area_number": 191
+},
+{
+"label": "BasalForebrain-Tu",
+"name": "Tu (Basal Forebrain, Tuberculum)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+12.2,
+5.9,
+-14.6
+],
+"max_pct": 54,
+"index": 326,
+"area_number": 191
+},
+{
+"label": "BasalForebrain-TuTi",
+"name": "TuTi (Basal Forebrain, Terminal islands)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-12.6,
+5.2,
+-12.7
+],
+"max_pct": 73,
+"index": 327,
+"area_number": 192
+},
+{
+"label": "BasalForebrain-TuTi",
+"name": "TuTi (Basal Forebrain, Terminal islands)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+12.5,
+6.0,
+-12.7
+],
+"max_pct": 57,
+"index": 328,
+"area_number": 192
+},
+{
+"label": "Cerebellum-Ndentd",
+"name": "Ndentd (Cerebellum, Dorsal Dentate Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-16.6,
+-57.7,
+-36.9
+],
+"max_pct": 87,
+"index": 329,
+"area_number": 193
+},
+{
+"label": "Cerebellum-Ndentd",
+"name": "Ndentd (Cerebellum, Dorsal Dentate Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+14.1,
+-59.6,
+-36.8
+],
+"max_pct": 91,
+"index": 330,
+"area_number": 193
+},
+{
+"label": "Cerebellum-Ndentv",
+"name": "Ndentv (Cerebellum, Ventral Dentate Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-13.3,
+-58.0,
+-31.7
+],
+"max_pct": 82,
+"index": 331,
+"area_number": 194
+},
+{
+"label": "Cerebellum-Ndentv",
+"name": "Ndentv (Cerebellum, Ventral Dentate Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+10.5,
+-57.6,
+-32.5
+],
+"max_pct": 81,
+"index": 332,
+"area_number": 194
+},
+{
+"label": "Cerebellum-Nfast",
+"name": "Nfast (Cerebellum, Fastigial Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-5.1,
+-55.3,
+-29.3
+],
+"max_pct": 87,
+"index": 333,
+"area_number": 195
+},
+{
+"label": "Cerebellum-Nfast",
+"name": "Nfast (Cerebellum, Fastigial Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+2.1,
+-54.7,
+-29.0
+],
+"max_pct": 91,
+"index": 334,
+"area_number": 195
+},
+{
+"label": "Cerebellum-Ninterp",
+"name": "Ninterp (Cerebellum, Interposed Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-9.0,
+-56.7,
+-30.2
+],
+"max_pct": 73,
+"index": 335,
+"area_number": 196
+},
+{
+"label": "Cerebellum-Ninterp",
+"name": "Ninterp (Cerebellum, Interposed Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+7.0,
+-55.5,
+-31.0
+],
+"max_pct": 73,
+"index": 336,
+"area_number": 196
+},
+{
+"label": "GapMap-Frontal-I.1",
+"name": "Frontal-I.1 (GapMap)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-39.4,
+47.8,
+0.7
+],
+"max_pct": 100,
+"index": 337,
+"area_number": 197
+},
+{
+"label": "GapMap-Frontal-I.1",
+"name": "Frontal-I.1 (GapMap)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+38.1,
+49.0,
+-0.3
+],
+"max_pct": 100,
+"index": 338,
+"area_number": 197
+},
+{
+"label": "GapMap-Frontal-I.2",
+"name": "Frontal-I.2 (GapMap)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-6.9,
+30.2,
+42.6
+],
+"max_pct": 100,
+"index": 339,
+"area_number": 198
+},
+{
+"label": "GapMap-Frontal-I.2",
+"name": "Frontal-I.2 (GapMap)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+6.7,
+31.4,
+42.9
+],
+"max_pct": 100,
+"index": 340,
+"area_number": 198
+},
+{
+"label": "GapMap-Frontal-II",
+"name": "Frontal-II (GapMap)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-45.4,
+14.8,
+38.4
+],
+"max_pct": 100,
+"index": 341,
+"area_number": 199
+},
+{
+"label": "GapMap-Frontal-II",
+"name": "Frontal-II (GapMap)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+39.7,
+13.6,
+37.0
+],
+"max_pct": 100,
+"index": 342,
+"area_number": 199
+},
+{
+"label": "GapMap-Frontal-to-Occipital",
+"name": "Frontal-to-Occipital (GapMap)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-9.5,
+-33.6,
+29.7
+],
+"max_pct": 100,
+"index": 343,
+"area_number": 200
+},
+{
+"label": "GapMap-Frontal-to-Occipital",
+"name": "Frontal-to-Occipital (GapMap)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+9.1,
+-36.7,
+32.2
+],
+"max_pct": 100,
+"index": 344,
+"area_number": 200
+},
+{
+"label": "GapMap-Frontal-to-Temporal-I",
+"name": "Frontal-to-Temporal-I (GapMap)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-41.2,
+26.4,
+-10.3
+],
+"max_pct": 100,
+"index": 345,
+"area_number": 201
+},
+{
+"label": "GapMap-Frontal-to-Temporal-I",
+"name": "Frontal-to-Temporal-I (GapMap)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+41.5,
+26.0,
+-13.2
+],
+"max_pct": 100,
+"index": 346,
+"area_number": 201
+},
+{
+"label": "GapMap-Frontal-to-Temporal-II",
+"name": "Frontal-to-Temporal-II (GapMap)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-27.1,
+-12.0,
+-14.0
+],
+"max_pct": 100,
+"index": 347,
+"area_number": 202
+},
+{
+"label": "GapMap-Frontal-to-Temporal-II",
+"name": "Frontal-to-Temporal-II (GapMap)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+20.6,
+-10.1,
+-11.4
+],
+"max_pct": 100,
+"index": 348,
+"area_number": 202
+},
+{
+"label": "GapMap-Temporal-to-Parietal",
+"name": "Temporal-to-Parietal (GapMap)",
+"type": "cortical",
+"hemi": "l",
+"centroid_mm": [
+-49.9,
+-27.0,
+-17.2
+],
+"max_pct": 100,
+"index": 349,
+"area_number": 203
+},
+{
+"label": "GapMap-Temporal-to-Parietal",
+"name": "Temporal-to-Parietal (GapMap)",
+"type": "cortical",
+"hemi": "r",
+"centroid_mm": [
+46.7,
+-27.8,
+-14.9
+],
+"max_pct": 100,
+"index": 350,
+"area_number": 203
+},
+{
+"label": "Hippocampus-CA1",
+"name": "CA1 (Hippocampus)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-29.3,
+-27.8,
+-13.0
+],
+"max_pct": 85,
+"index": 351,
+"area_number": 204
+},
+{
+"label": "Hippocampus-CA1",
+"name": "CA1 (Hippocampus)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+29.4,
+-25.5,
+-13.0
+],
+"max_pct": 82,
+"index": 352,
+"area_number": 204
+},
+{
+"label": "Hippocampus-CA2",
+"name": "CA2 (Hippocampus)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-25.9,
+-21.1,
+-12.1
+],
+"max_pct": 68,
+"index": 353,
+"area_number": 205
+},
+{
+"label": "Hippocampus-CA2",
+"name": "CA2 (Hippocampus)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+28.4,
+-22.4,
+-11.0
+],
+"max_pct": 66,
+"index": 354,
+"area_number": 205
+},
+{
+"label": "Hippocampus-CA3",
+"name": "CA3 (Hippocampus)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-26.5,
+-24.4,
+-11.5
+],
+"max_pct": 61,
+"index": 355,
+"area_number": 206
+},
+{
+"label": "Hippocampus-CA3",
+"name": "CA3 (Hippocampus)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+26.8,
+-23.5,
+-11.4
+],
+"max_pct": 54,
+"index": 356,
+"area_number": 206
+},
+{
+"label": "Hippocampus-DG",
+"name": "DG (Hippocampus)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-28.6,
+-27.1,
+-12.3
+],
+"max_pct": 68,
+"index": 357,
+"area_number": 207
+},
+{
+"label": "Hippocampus-DG",
+"name": "DG (Hippocampus)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+28.9,
+-25.7,
+-11.9
+],
+"max_pct": 56,
+"index": 358,
+"area_number": 207
+},
+{
+"label": "Hippocampus-HATA",
+"name": "HATA (Hippocampus)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-15.3,
+-10.9,
+-18.6
+],
+"max_pct": 65,
+"index": 359,
+"area_number": 208
+},
+{
+"label": "Hippocampus-HATA",
+"name": "HATA (Hippocampus)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+14.4,
+-10.3,
+-18.6
+],
+"max_pct": 72,
+"index": 360,
+"area_number": 208
+},
+{
+"label": "Hippocampus-Subc.PaS",
+"name": "Subc.PaS (Hippocampus, Parasubiculum)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-20.5,
+-18.0,
+-26.9
+],
+"max_pct": 62,
+"index": 361,
+"area_number": 209
+},
+{
+"label": "Hippocampus-Subc.PaS",
+"name": "Subc.PaS (Hippocampus, Parasubiculum)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+19.6,
+-16.7,
+-26.7
+],
+"max_pct": 62,
+"index": 362,
+"area_number": 209
+},
+{
+"label": "Hippocampus-Subc.PreS",
+"name": "Subc.PreS (Hippocampus, Presubiculum)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-19.8,
+-25.4,
+-18.6
+],
+"max_pct": 62,
+"index": 363,
+"area_number": 210
+},
+{
+"label": "Hippocampus-Subc.PreS",
+"name": "Subc.PreS (Hippocampus, Presubiculum)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+20.5,
+-24.5,
+-17.2
+],
+"max_pct": 69,
+"index": 364,
+"area_number": 210
+},
+{
+"label": "Hippocampus-Subc.ProS",
+"name": "Subc.ProS (Hippocampus, Prosubiculum)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-25.0,
+-24.5,
+-18.0
+],
+"max_pct": 61,
+"index": 365,
+"area_number": 211
+},
+{
+"label": "Hippocampus-Subc.ProS",
+"name": "Subc.ProS (Hippocampus, Prosubiculum)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+25.6,
+-26.0,
+-15.0
+],
+"max_pct": 68,
+"index": 366,
+"area_number": 211
+},
+{
+"label": "Hippocampus-Subc.Sub",
+"name": "Subc.Sub (Hippocampus, Subiculum)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-24.1,
+-19.4,
+-23.3
+],
+"max_pct": 68,
+"index": 367,
+"area_number": 212
+},
+{
+"label": "Hippocampus-Subc.Sub",
+"name": "Subc.Sub (Hippocampus, Subiculum)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+23.6,
+-21.6,
+-19.4
+],
+"max_pct": 72,
+"index": 368,
+"area_number": 212
+},
+{
+"label": "Hippocampus-TrS",
+"name": "TrS (Hippocampus, Transsubiculum)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-15.8,
+-42.8,
+-5.8
+],
+"max_pct": 85,
+"index": 369,
+"area_number": 213
+},
+{
+"label": "Hippocampus-TrS",
+"name": "TrS (Hippocampus, Transsubiculum)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+17.8,
+-36.1,
+-10.3
+],
+"max_pct": 79,
+"index": 370,
+"area_number": 213
+},
+{
+"label": "Metathalamus-CGL",
+"name": "CGL (Metathalamus)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-24.4,
+-24.3,
+-8.4
+],
+"max_pct": 55,
+"index": 371,
+"area_number": 214
+},
+{
+"label": "Metathalamus-CGL",
+"name": "CGL (Metathalamus)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+23.5,
+-22.9,
+-9.1
+],
+"max_pct": 60,
+"index": 372,
+"area_number": 214
+},
+{
+"label": "Metathalamus-CGM",
+"name": "CGM (Metathalamus)",
+"type": "transition",
+"hemi": "l",
+"centroid_mm": [
+-15.6,
+-26.0,
+-6.7
+],
+"max_pct": 48,
+"index": 373,
+"area_number": 215
+},
+{
+"label": "Metathalamus-CGM",
+"name": "CGM (Metathalamus)",
+"type": "transition",
+"hemi": "r",
+"centroid_mm": [
+15.1,
+-27.0,
+-8.4
+],
+"max_pct": 53,
+"index": 374,
+"area_number": 215
+},
+{
+"label": "Midbrain-NRm",
+"name": "NRm (Midbrain, Nucleus Ruber, magnocellular part)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-3.1,
+-26.8,
+-15.9
+],
+"max_pct": 75,
+"index": 375,
+"area_number": 216
+},
+{
+"label": "Midbrain-NRm",
+"name": "NRm (Midbrain, Nucleus Ruber, magnocellular part)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+3.3,
+-28.4,
+-16.3
+],
+"max_pct": 78,
+"index": 376,
+"area_number": 216
+},
+{
+"label": "Midbrain-NRp",
+"name": "NRp (Midbrain, Nucleus Ruber, parvocellular part)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-4.1,
+-20.8,
+-11.3
+],
+"max_pct": 74,
+"index": 377,
+"area_number": 217
+},
+{
+"label": "Midbrain-NRp",
+"name": "NRp (Midbrain, Nucleus Ruber, parvocellular part)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+4.5,
+-20.4,
+-11.7
+],
+"max_pct": 57,
+"index": 378,
+"area_number": 217
+},
+{
+"label": "Midbrain-SNC",
+"name": "SNC (Midbrain, Substantia Nigra pars compacta)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-7.4,
+-20.4,
+-15.7
+],
+"max_pct": 72,
+"index": 379,
+"area_number": 218
+},
+{
+"label": "Midbrain-SNC",
+"name": "SNC (Midbrain, Substantia Nigra pars compacta)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+7.5,
+-20.0,
+-16.4
+],
+"max_pct": 75,
+"index": 380,
+"area_number": 218
+},
+{
+"label": "Midbrain-SNR",
+"name": "SNR (Midbrain, Substantia Nigra pars reticulata)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-10.0,
+-18.6,
+-15.4
+],
+"max_pct": 80,
+"index": 381,
+"area_number": 219
+},
+{
+"label": "Midbrain-SNR",
+"name": "SNR (Midbrain, Substantia Nigra pars reticulata)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+10.1,
+-18.4,
+-16.1
+],
+"max_pct": 80,
+"index": 382,
+"area_number": 219
+},
+{
+"label": "Subthalamus-STN",
+"name": "STN (Subthalamus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-10.7,
+-13.7,
+-10.2
+],
+"max_pct": 90,
+"index": 383,
+"area_number": 220
+},
+{
+"label": "Subthalamus-STN",
+"name": "STN (Subthalamus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+10.4,
+-13.5,
+-10.3
+],
+"max_pct": 92,
+"index": 384,
+"area_number": 220
+},
+{
+"label": "Thalamus-AM",
+"name": "AM (Thalamus, anteromedial Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-4.4,
+-6.1,
+9.1
+],
+"max_pct": 59,
+"index": 385,
+"area_number": 221
+},
+{
+"label": "Thalamus-AM",
+"name": "AM (Thalamus, anteromedial Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+3.5,
+-4.5,
+9.4
+],
+"max_pct": 59,
+"index": 386,
+"area_number": 221
+},
+{
+"label": "Thalamus-AV",
+"name": "AV (Thalamus, anteroventral Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-6.2,
+-10.0,
+14.4
+],
+"max_pct": 79,
+"index": 387,
+"area_number": 222
+},
+{
+"label": "Thalamus-AV",
+"name": "AV (Thalamus, anteroventral Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+5.1,
+-7.6,
+13.6
+],
+"max_pct": 81,
+"index": 388,
+"area_number": 222
+},
+{
+"label": "Thalamus-CL",
+"name": "CL (Thalamus, anterior intralaminar nuclei)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-8.9,
+-17.7,
+5.6
+],
+"max_pct": 65,
+"index": 389,
+"area_number": 223
+},
+{
+"label": "Thalamus-CL",
+"name": "CL (Thalamus, anterior intralaminar nuclei)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+8.3,
+-17.0,
+5.6
+],
+"max_pct": 62,
+"index": 390,
+"area_number": 223
+},
+{
+"label": "Thalamus-CM",
+"name": "CM (Thalamus, centromedian Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-10.6,
+-22.2,
+-1.0
+],
+"max_pct": 62,
+"index": 391,
+"area_number": 224
+},
+{
+"label": "Thalamus-CM",
+"name": "CM (Thalamus, centromedian Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+9.7,
+-21.4,
+-1.0
+],
+"max_pct": 72,
+"index": 392,
+"area_number": 224
+},
+{
+"label": "Thalamus-LD",
+"name": "LD (Thalamus, lateral dorsal Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-9.2,
+-21.7,
+16.1
+],
+"max_pct": 75,
+"index": 393,
+"area_number": 225
+},
+{
+"label": "Thalamus-LD",
+"name": "LD (Thalamus, lateral dorsal Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+8.8,
+-20.9,
+16.0
+],
+"max_pct": 77,
+"index": 394,
+"area_number": 225
+},
+{
+"label": "Thalamus-LP",
+"name": "LP (Thalamus, lateral posterior Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-17.1,
+-28.6,
+12.2
+],
+"max_pct": 82,
+"index": 395,
+"area_number": 226
+},
+{
+"label": "Thalamus-LP",
+"name": "LP (Thalamus, lateral posterior Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+17.7,
+-27.5,
+12.9
+],
+"max_pct": 78,
+"index": 396,
+"area_number": 226
+},
+{
+"label": "Thalamus-Li",
+"name": "Li (Thalamus, limitans Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-8.4,
+-27.7,
+-2.5
+],
+"max_pct": 74,
+"index": 397,
+"area_number": 227
+},
+{
+"label": "Thalamus-Li",
+"name": "Li (Thalamus, limitans Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+7.6,
+-28.2,
+-2.2
+],
+"max_pct": 81,
+"index": 398,
+"area_number": 227
+},
+{
+"label": "Thalamus-MD",
+"name": "MD (Thalamus, mediodorsal Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-6.4,
+-18.7,
+7.3
+],
+"max_pct": 91,
+"index": 399,
+"area_number": 228
+},
+{
+"label": "Thalamus-MD",
+"name": "MD (Thalamus, mediodorsal Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+5.8,
+-17.9,
+7.9
+],
+"max_pct": 92,
+"index": 400,
+"area_number": 228
+},
+{
+"label": "Thalamus-MV",
+"name": "MV (Thalamus, medioventral Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-3.3,
+-8.3,
+-1.1
+],
+"max_pct": 47,
+"index": 401,
+"area_number": 229
+},
+{
+"label": "Thalamus-MV",
+"name": "MV (Thalamus, medioventral Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+2.4,
+-8.1,
+-1.1
+],
+"max_pct": 65,
+"index": 402,
+"area_number": 229
+},
+{
+"label": "Thalamus-PUa",
+"name": "PUa (Thalamus, anterior pulvinar)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-15.2,
+-26.4,
+3.4
+],
+"max_pct": 65,
+"index": 403,
+"area_number": 230
+},
+{
+"label": "Thalamus-PUa",
+"name": "PUa (Thalamus, anterior pulvinar)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+14.1,
+-25.3,
+4.0
+],
+"max_pct": 64,
+"index": 404,
+"area_number": 230
+},
+{
+"label": "Thalamus-PUi",
+"name": "PUi (Thalamus, inferior pulvinar)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-21.8,
+-30.8,
+-6.3
+],
+"max_pct": 70,
+"index": 405,
+"area_number": 231
+},
+{
+"label": "Thalamus-PUi",
+"name": "PUi (Thalamus, inferior pulvinar)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+20.8,
+-29.8,
+-5.0
+],
+"max_pct": 58,
+"index": 406,
+"area_number": 231
+},
+{
+"label": "Thalamus-PUl",
+"name": "PUl (Thalamus, lateral pulvinar)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-21.4,
+-32.6,
+2.4
+],
+"max_pct": 90,
+"index": 407,
+"area_number": 232
+},
+{
+"label": "Thalamus-PUl",
+"name": "PUl (Thalamus, lateral pulvinar)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+21.0,
+-31.3,
+3.1
+],
+"max_pct": 83,
+"index": 408,
+"area_number": 232
+},
+{
+"label": "Thalamus-PUm",
+"name": "PUm (Thalamus, medial pulvinar)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-13.5,
+-31.9,
+4.5
+],
+"max_pct": 87,
+"index": 409,
+"area_number": 233
+},
+{
+"label": "Thalamus-PUm",
+"name": "PUm (Thalamus, medial pulvinar)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+12.8,
+-31.2,
+4.0
+],
+"max_pct": 90,
+"index": 410,
+"area_number": 233
+},
+{
+"label": "Thalamus-Pf",
+"name": "Pf (Thalamus, parafascicular Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-6.0,
+-21.5,
+-2.9
+],
+"max_pct": 62,
+"index": 411,
+"area_number": 234
+},
+{
+"label": "Thalamus-Pf",
+"name": "Pf (Thalamus, parafascicular Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+5.4,
+-20.9,
+-2.7
+],
+"max_pct": 59,
+"index": 412,
+"area_number": 234
+},
+{
+"label": "Thalamus-Po",
+"name": "Po (Thalamus, posterior Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-14.1,
+-28.0,
+-2.9
+],
+"max_pct": 41,
+"index": 413,
+"area_number": 235
+},
+{
+"label": "Thalamus-Po",
+"name": "Po (Thalamus, posterior Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+13.1,
+-28.5,
+-3.2
+],
+"max_pct": 50,
+"index": 414,
+"area_number": 235
+},
+{
+"label": "Thalamus-Pv",
+"name": "Pv (Thalamus, paraventricular Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-1.9,
+-11.9,
+4.5
+],
+"max_pct": 55,
+"index": 415,
+"area_number": 236
+},
+{
+"label": "Thalamus-Pv",
+"name": "Pv (Thalamus, paraventricular Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+1.6,
+-4.3,
+5.2
+],
+"max_pct": 58,
+"index": 416,
+"area_number": 236
+},
+{
+"label": "Thalamus-Rt",
+"name": "Rt (Thalamus, reticular Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-26.2,
+-26.5,
+1.8
+],
+"max_pct": 90,
+"index": 417,
+"area_number": 237
+},
+{
+"label": "Thalamus-Rt",
+"name": "Rt (Thalamus, reticular Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+24.3,
+-23.3,
+4.4
+],
+"max_pct": 91,
+"index": 418,
+"area_number": 237
+},
+{
+"label": "Thalamus-Sg",
+"name": "Sg (Thalamus, suprageniculate Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-10.8,
+-27.1,
+-5.8
+],
+"max_pct": 50,
+"index": 419,
+"area_number": 238
+},
+{
+"label": "Thalamus-Sg",
+"name": "Sg (Thalamus, suprageniculate Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+10.3,
+-27.8,
+-6.4
+],
+"max_pct": 70,
+"index": 420,
+"area_number": 238
+},
+{
+"label": "Thalamus-VA",
+"name": "VA (Thalamus, ventral anterior Nucleus (ventral))",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-11.2,
+-6.6,
+6.0
+],
+"max_pct": 66,
+"index": 421,
+"area_number": 239
+},
+{
+"label": "Thalamus-VA",
+"name": "VA (Thalamus, ventral anterior Nucleus (ventral))",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+10.8,
+-6.0,
+5.3
+],
+"max_pct": 61,
+"index": 422,
+"area_number": 239
+},
+{
+"label": "Thalamus-VAmc",
+"name": "VAmc (Thalamus, ventral anterior Nucleus, magnocellular part)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-9.6,
+-8.8,
+7.6
+],
+"max_pct": 56,
+"index": 423,
+"area_number": 240
+},
+{
+"label": "Thalamus-VAmc",
+"name": "VAmc (Thalamus, ventral anterior Nucleus, magnocellular part)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+9.2,
+-7.8,
+7.5
+],
+"max_pct": 63,
+"index": 424,
+"area_number": 240
+},
+{
+"label": "Thalamus-VIM",
+"name": "VIM (Thalamus, ventral intermediate Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-16.0,
+-17.8,
+0.8
+],
+"max_pct": 100,
+"index": 425,
+"area_number": 241
+},
+{
+"label": "Thalamus-VIM",
+"name": "VIM (Thalamus, ventral intermediate Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+13.8,
+-16.6,
+0.6
+],
+"max_pct": 100,
+"index": 426,
+"area_number": 241
+},
+{
+"label": "Thalamus-VLA",
+"name": "VLA (Thalamus, ventral lateral anterior Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-15.4,
+-13.3,
+1.3
+],
+"max_pct": 53,
+"index": 427,
+"area_number": 242
+},
+{
+"label": "Thalamus-VLA",
+"name": "VLA (Thalamus, ventral lateral anterior Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+13.8,
+-11.6,
+-0.3
+],
+"max_pct": 50,
+"index": 428,
+"area_number": 242
+},
+{
+"label": "Thalamus-VLP",
+"name": "VLP (Thalamus, ventral lateral posterior Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-15.7,
+-17.6,
+9.2
+],
+"max_pct": 87,
+"index": 429,
+"area_number": 243
+},
+{
+"label": "Thalamus-VLP",
+"name": "VLP (Thalamus, ventral lateral posterior Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+14.8,
+-16.5,
+7.9
+],
+"max_pct": 88,
+"index": 430,
+"area_number": 243
+},
+{
+"label": "Thalamus-VM",
+"name": "VM (Thalamus, ventral medial Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-11.8,
+-16.9,
+-4.5
+],
+"max_pct": 47,
+"index": 431,
+"area_number": 244
+},
+{
+"label": "Thalamus-VM",
+"name": "VM (Thalamus, ventral medial Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+9.5,
+-14.7,
+-4.5
+],
+"max_pct": 50,
+"index": 432,
+"area_number": 244
+},
+{
+"label": "Thalamus-VPL",
+"name": "VPL (Thalamus, ventral posterior lateral Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-19.7,
+-25.2,
+4.6
+],
+"max_pct": 85,
+"index": 433,
+"area_number": 245
+},
+{
+"label": "Thalamus-VPL",
+"name": "VPL (Thalamus, ventral posterior lateral Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+18.0,
+-23.8,
+4.8
+],
+"max_pct": 81,
+"index": 434,
+"area_number": 245
+},
+{
+"label": "Thalamus-VPM",
+"name": "VPM (Thalamus, ventral posterior medial Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-13.7,
+-20.7,
+-2.5
+],
+"max_pct": 43,
+"index": 435,
+"area_number": 246
+},
+{
+"label": "Thalamus-VPM",
+"name": "VPM (Thalamus, ventral posterior medial Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+12.2,
+-19.8,
+-3.1
+],
+"max_pct": 47,
+"index": 436,
+"area_number": 246
+},
+{
+"label": "Thalamus-VPMpc",
+"name": "VPMpc (Thalamus, ventral posterior medial Nucleus, parvocellular part)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-9.7,
+-20.5,
+-5.5
+],
+"max_pct": 50,
+"index": 437,
+"area_number": 247
+},
+{
+"label": "Thalamus-VPMpc",
+"name": "VPMpc (Thalamus, ventral posterior medial Nucleus, parvocellular part)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+9.0,
+-19.9,
+-5.8
+],
+"max_pct": 45,
+"index": 438,
+"area_number": 247
+},
+{
+"label": "Thalamus-VPi",
+"name": "VPi (Thalamus, ventroposterior inferior Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-15.9,
+-22.6,
+-6.5
+],
+"max_pct": 55,
+"index": 439,
+"area_number": 248
+},
+{
+"label": "Thalamus-VPi",
+"name": "VPi (Thalamus, ventroposterior inferior Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+14.9,
+-21.3,
+-6.6
+],
+"max_pct": 57,
+"index": 440,
+"area_number": 248
+},
+{
+"label": "Thalamus-ZI",
+"name": "ZI (Thalamus, zona incerta)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-11.3,
+-15.2,
+-6.8
+],
+"max_pct": 81,
+"index": 441,
+"area_number": 249
+},
+{
+"label": "Thalamus-ZI",
+"name": "ZI (Thalamus, zona incerta)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+10.9,
+-15.3,
+-7.4
+],
+"max_pct": 87,
+"index": 442,
+"area_number": 249
+},
+{
+"label": "Thalamus-sPf",
+"name": "sPf (Thalamus, subparafascicular Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-5.5,
+-19.7,
+-5.4
+],
+"max_pct": 58,
+"index": 443,
+"area_number": 250
+},
+{
+"label": "Thalamus-sPf",
+"name": "sPf (Thalamus, subparafascicular Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+5.2,
+-20.2,
+-5.3
+],
+"max_pct": 63,
+"index": 444,
+"area_number": 250
+},
+{
+"label": "VentralPallidum-VP",
+"name": "VP (Ventral Pallidum)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-12.5,
+1.5,
+-9.1
+],
+"max_pct": 91,
+"index": 445,
+"area_number": 251
+},
+{
+"label": "VentralPallidum-VP",
+"name": "VP (Ventral Pallidum)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+12.5,
+2.5,
+-8.4
+],
+"max_pct": 92,
+"index": 446,
+"area_number": 251
+},
+{
+"label": "VentralStriatum-AcbL",
+"name": "AcbL (Ventral Striatum, Lateral Accumbens)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-12.5,
+10.6,
+-12.0
+],
+"max_pct": 87,
+"index": 447,
+"area_number": 252
+},
+{
+"label": "VentralStriatum-AcbL",
+"name": "AcbL (Ventral Striatum, Lateral Accumbens)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+11.9,
+11.9,
+-11.7
+],
+"max_pct": 90,
+"index": 448,
+"area_number": 252
+},
+{
+"label": "VentralStriatum-AcbM",
+"name": "AcbM (Ventral Striatum, Medial Accumbens)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-7.5,
+8.2,
+-8.1
+],
+"max_pct": 80,
+"index": 449,
+"area_number": 253
+},
+{
+"label": "VentralStriatum-AcbM",
+"name": "AcbM (Ventral Striatum, Medial Accumbens)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+6.2,
+8.5,
+-7.5
+],
+"max_pct": 80,
+"index": 450,
+"area_number": 253
+},
+{
+"label": "VentralStriatum-FuCd",
+"name": "FuCd (Ventral Striatum, Fundus of Caudate Nucleus)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-11.6,
+15.6,
+-5.7
+],
+"max_pct": 91,
+"index": 451,
+"area_number": 254
+},
+{
+"label": "VentralStriatum-FuCd",
+"name": "FuCd (Ventral Striatum, Fundus of Caudate Nucleus)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+10.8,
+16.8,
+-5.7
+],
+"max_pct": 92,
+"index": 452,
+"area_number": 254
+},
+{
+"label": "VentralStriatum-FuP",
+"name": "FuP (Ventral Striatum, Fundus of Putamen)",
+"type": "subcortical",
+"hemi": "l",
+"centroid_mm": [
+-22.0,
+7.7,
+-9.5
+],
+"max_pct": 92,
+"index": 453,
+"area_number": 255
+},
+{
+"label": "VentralStriatum-FuP",
+"name": "FuP (Ventral Striatum, Fundus of Putamen)",
+"type": "subcortical",
+"hemi": "r",
+"centroid_mm": [
+21.7,
+8.9,
+-9.1
+],
+"max_pct": 92,
+"index": 454,
+"area_number": 255
+}
+],
+"label_volume_note": "julich_labels.nii.gz stores area_number (offset by 28; values 1..28 unused) because NiiVue label colour tables bleed into value 0 when labels start at 1."
+}

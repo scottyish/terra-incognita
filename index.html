@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Brain Viewer: an interactive 3D atlas of the human subcortex</title>
+  <title>Brain Viewer: an interactive 3D atlas of the human brain</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <h1>Brain Viewer</h1>
-    <p class="tagline">Explore the human subcortex in 3D. Hover or click anywhere to see which structure you're probably in.</p>
+    <p class="tagline">Explore the human brain in 3D. Hover or click anywhere to see which area you're probably in.</p>
   </header>
   <main>
     <aside id="sidebar">
       <section>
         <label for="search" class="section-title">Find a structure</label>
-        <input id="search" type="search" placeholder="e.g. subthalamic, habenula" autocomplete="off">
+        <input id="search" type="search" placeholder="e.g. habenula, area 44, V1" autocomplete="off">
         <ul id="structure-list"></ul>
       </section>
       <section>
@@ -27,7 +27,10 @@
           <button data-view="coronal">Coronal</button>
           <button data-view="sagittal">Sagittal</button>
         </div>
+        <label class="row"><input type="checkbox" id="toggle-cortex" checked> Show cortical areas</label>
+        <label class="row"><input type="checkbox" id="toggle-subcortex" checked> Show subcortical structures</label>
         <label class="row"><input type="checkbox" id="toggle-clip" checked> Cut away the brain in 3D</label>
+        <p class="muted small">Tip: untick cortical areas to see the subcortex inside the 3D brain.</p>
         <label class="row">Atlas opacity <input type="range" id="opacity" min="0" max="100" value="70"></label>
         <button id="clear-selection" class="link">Show all structures</button>
       </section>
@@ -41,6 +44,8 @@
     </div>
   </main>
   <footer>
+    Cortical areas: <a href="https://doi.org/10.1126/science.abb4588">Julich-Brain v3.1</a>, Amunts et al. 2020, Science
+    (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).
     Subcortical atlas: MASSP 2.0 lifespan probabilistic atlas,
     <a href="https://doi.org/10.1162/imag_a_00560">Bazin et al. 2025, Imaging Neuroscience</a>
     (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), built from the AHEAD 7T database.
