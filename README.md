@@ -1,4 +1,6 @@
-# Brain Viewer
+# Terra Incognita
+
+*Named for the blank spaces on old maps: most of the human subcortex has still never been mapped.*
 
 An interactive 3D atlas of the human brain that runs entirely in the browser.
 Hover over or click any point to see which structure you are probably in, how likely that is,

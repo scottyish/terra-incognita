@@ -17,7 +17,7 @@ Usage: python build_darkmatter.py <data folder>
 import json, os, re, sys, time, urllib.parse, urllib.request
 
 data = sys.argv[1]
-UA = {"User-Agent": "brain-viewer-dark-matter/0.2"}
+UA = {"User-Agent": "terra-incognita-dark-matter/0.2"}
 
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
