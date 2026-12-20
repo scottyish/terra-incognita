@@ -26,10 +26,12 @@ project ([osf.io/nf482](https://osf.io/nf482/), file `structures_eng_lat.txt`) a
 removed); the 455 figure in the 2013 paper is an earlier count from the same terminology. Atlas
 structures the list doesn't name (such as the ventral tegmental area) are added as extras.
 
-Paper counts use title/abstract matches for each name and a few synonyms, any species. Short names that
-are ambiguous on their own (for example "posterior nucleus") must also appear with "thalamus",
-"hypothalamus" or "cerebellum". Many official FCAT names are rarely written in papers in exactly that
-form, so a zero count can mean "studied under another name" as well as "unstudied". Rebuild with
+Paper counts use title/abstract matches for each name plus its common spellings, any species. The
+spellings come from simple rules (for example "nucleus of abducens nerve" also searches "abducens nucleus")
+and a hand-made table of common names (`COMMON` in the build script, such as "nucleus tractus solitarius").
+Short names that are ambiguous on their own (for example "posterior nucleus") must also appear with
+"thalamus", "hypothalamus" or "cerebellum". Some structures may still be undercounted when papers use
+another name. Rebuild with
 `python tools/build_darkmatter.py data` (needs network access to eutils.ncbi.nlm.nih.gov).
 
 ## Run it locally

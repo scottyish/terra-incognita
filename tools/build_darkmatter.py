@@ -14,7 +14,7 @@ Names that are ambiguous on their own (e.g. "posterior nucleus") also require a 
 region (thalamus, hypothalamus, cerebellum) in the title or abstract.
 Usage: python build_darkmatter.py <data folder>
 """
-import json, os, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 
 data = sys.argv[1]
 UA = {"User-Agent": "brain-viewer-dark-matter/0.2"}
@@ -223,6 +223,96 @@ SYN = {
 for k, terms in SYN.items():
     if k in cat:
         cat[k]["terms"] = list(dict.fromkeys(cat[k]["terms"] + terms))
+
+# More common names, written as papers use them (keyed by FCAT name, lower case, "the" dropped).
+COMMON = {
+    "principal inferior olivary nucleus": ["principal olive", "principal olivary nucleus"],
+    "dorsal accessory inferior olivary nucleus": ["dorsal accessory olive", "dorsal accessory olivary nucleus"],
+    "medial accessory inferior olivary nucleus": ["medial accessory olive", "medial accessory olivary nucleus"],
+    "solitary tract nuclear complex": ["nucleus of the solitary tract", "nucleus tractus solitarius", "solitary nucleus"],
+    "arcuate nucleus of medulla": ["medullary arcuate nucleus"],
+    "obscurus raphe nucleus": ["raphe obscurus"], "pallidal raphe nucleus": ["raphe pallidus"],
+    "magnus raphe nucleus": ["raphe magnus"], "pontine nuclear group": ["pontine nuclei"],
+    "posterior cochlear nucleus": ["dorsal cochlear nucleus"], "anterior cochlear nucleus": ["ventral cochlear nucleus"],
+    "subcaerulean nucleus": ["subcoeruleus", "subcoerulear nucleus", "subceruleus"],
+    "retrorubral part of substantia nigra": ["retrorubral field", "retrorubral area"],
+    "interfascicular nucleus of ventral tegmental area": ["interfascicular nucleus"],
+    "inferior linear nucleus": ["caudal linear nucleus"], "superior linear nucleus": ["rostral linear nucleus"],
+    "compact part of pedunculopontine tegmental nucleus": ["pedunculopontine nucleus pars compacta", "pedunculopontine tegmental nucleus pars compacta"],
+    "dissipated part of pedunculopontine tegmental nucleus": ["pars dissipata"],
+    "set of accessory nuclei of oculomotor nerve": ["edinger-westphal nucleus", "edinger westphal nucleus"],
+    "dorsal accessory nucleus of optic tract": ["dorsal terminal nucleus"],
+    "lateral accessory nucleus of optic tract": ["lateral terminal nucleus"],
+    "medial accessory nucleus of optic tract": ["medial terminal nucleus"],
+    "set of accessory nuclei of optic tract": ["accessory optic nuclei", "accessory optic system"],
+    "superficial gray layer of superior colliculus": ["superficial layers of the superior colliculus"],
+    "middle gray layer of superior colliculus": ["intermediate layers of the superior colliculus", "intermediate gray layer"],
+    "deep gray layer of superior colliculus": ["deep layers of the superior colliculus"],
+    "intralaminar nuclei of thalamus": ["intralaminar thalamic nuclei", "intralaminar nuclei", "intralaminar thalamus"],
+    "median nuclei of thalamus": ["midline thalamic nuclei", "midline thalamus"],
+    "medial nuclei of thalamus": ["medial thalamus", "medial thalamic nuclei"],
+    "posterior nuclear group of thalamus": ["posterior thalamic nuclear group", "posterior thalamic nuclei"],
+    "parvicellular part of medial dorsal nucleus": ["parvocellular mediodorsal", "mediodorsal nucleus pars parvocellularis"],
+    "magnocellular part of medial dorsal nucleus": ["magnocellular mediodorsal", "mediodorsal nucleus pars magnocellularis"],
+    "paralaminar part of medial dorsal nucleus": ["paralaminar mediodorsal"],
+    "rhomboidal nucleus": ["rhomboid nucleus", "rhomboid thalamic nucleus"],
+    "anterior ventrolateral nucleus": ["ventral lateral anterior nucleus", "ventrolateral anterior nucleus"],
+    "posterior ventrolateral nucleus": ["ventral lateral posterior nucleus", "ventrolateral posterior nucleus"],
+    "magnocellular division of ventral anterior nucleus": ["ventral anterior nucleus pars magnocellularis", "magnocellular ventral anterior"],
+    "nucleus of medial field": ["field h of forel", "forel's field h"],
+    "nucleus of dorsal field": ["field h1", "h1 field of forel"], "nucleus of ventral field": ["field h2", "h2 field of forel"],
+    "koniocellular layer of dorsal nucleus of lateral geniculate body": ["koniocellular layers", "koniocellular layer"],
+    "magnocellular layer of dorsal nucleus of lateral geniculate body": ["magnocellular layers of the lateral geniculate", "magnocellular lgn"],
+    "parvocellular layer of dorsal nucleus of lateral geniculate body": ["parvocellular layers of the lateral geniculate", "parvocellular lgn"],
+    "ventral nucleus of lateral geniculate body": ["ventral lateral geniculate nucleus", "ventral lateral geniculate"],
+    "dorsal nucleus of medial geniculate body": ["dorsal medial geniculate"], "ventral nucleus of medial geniculate body": ["ventral medial geniculate"],
+    "lateral nucleus of mammillary body": ["lateral mammillary nucleus"], "medial nucleus of mammillary body": ["medial mammillary nucleus"],
+    "infundibulum of neurohypophysis": ["pituitary stalk", "infundibular stalk"],
+    "neural lobe of neurohypophysis": ["posterior pituitary", "neural lobe of the pituitary"],
+    "olfactory islets": ["islands of calleja", "islets of calleja"],
+    "vascular organ of lamina terminalis": ["organum vasculosum of the lamina terminalis", "organum vasculosum laminae terminalis"],
+    "motor nucleus of facial nerve": ["facial motor nucleus", "facial nucleus"],
+    "caudal part of spinal nucleus of trigeminal nerve": ["subnucleus caudalis", "trigeminal nucleus caudalis", "spinal trigeminal nucleus caudalis"],
+    "interpolar part of spinal nucleus of trigeminal nerve": ["subnucleus interpolaris", "trigeminal nucleus interpolaris"],
+    "oral subnucleus of spinal nucleus of trigeminal nerve": ["subnucleus oralis", "trigeminal nucleus oralis"],
+    "spinal nucleus of trigeminal nerve": ["spinal trigeminal nucleus"],
+    "choroid plexus of cerebral hemisphere": ["choroid plexus"],
+    "set of parabrachial nuclei": ["parabrachial nucleus"], "set of raphe nuclei": ["raphe nuclei"],
+}
+NOUN = {"thalamus": "thalamic", "hypothalamus": "hypothalamic", "pons": "pontine", "mammillary body": "mammillary",
+        "trapezoid body": "trapezoid"}
+def variants(name):
+    """Rule-based spellings: drop "set of", add "the", "<x> nucleus" for "nucleus of <x> nerve", "<adj> nucleus"
+    for "nucleus of thalamus/pons", grey/gray, parvicellular/parvocellular."""
+    out = []
+    n = name[7:] if name.startswith("set of ") else name
+    out.append(n)
+    m = re.fullmatch(r"(.*?)\bnucleus of (\w+) nerve", n)
+    if m:
+        out += [f"{m.group(1)}{m.group(2)} nucleus".strip(), f"{m.group(1)}{m.group(2)} nerve nucleus".strip()]
+    m = re.fullmatch(r"(\w+) nerve nucleus", n)
+    if m:
+        out.append(f"{m.group(1)} nucleus")
+    for noun, adj in NOUN.items():
+        m = re.fullmatch(rf"(.*) (nucleus|nuclei|area|region) of {noun}", n)
+        if m:
+            out.append(f"{m.group(1)} {adj} {m.group(2)}")
+    out += [re.sub(r"\bof (?!the\b)", "of the ", v) for v in list(out) if " of " in v]
+    out += [v.replace("gray", "grey") for v in out if "gray" in v]
+    out += [v.replace("parvicellular", "parvocellular") for v in out if "parvicellular" in v]
+    return out
+# Names that are unambiguous without a region word.
+UNAMBIGUOUS = re.compile(r"pulvinar|centromedian|parafascicular|suprageniculate|reuniens|rhomboid|parataenial|geniculate|"
+                         r"intralaminar|mammillary|supraoptic|suprachiasmatic|preoptic|emboliform|globose|fastigial|"
+                         r"infundibul|limitans|koniocellular|field")
+for k, d in cat.items():
+    if d["source"] != "fcat" or k in SAME:  # SAME entries already have curated terms
+        continue
+    base = re.sub(r" \(.*\)$", "", k).replace(" the ", " ")
+    extra = variants(base) + COMMON.get(base, [])
+    d["terms"] = list(dict.fromkeys(d["terms"] + extra))
+    if d.get("context") and UNAMBIGUOUS.search(k):
+        d["context"] = None
 
 # ---- 3. PubMed counts ----
 def query(terms, context=None):

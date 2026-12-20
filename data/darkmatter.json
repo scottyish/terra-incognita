@@ -47,10 +47,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"central part of gracile nucleus"
+"central part of gracile nucleus",
+"central part of the gracile nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22central%20part%20of%20gracile%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22central%20part%20of%20gracile%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22central%20part%20of%20the%20gracile%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Rostral part of gracile nucleus",
@@ -59,10 +60,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"rostral part of gracile nucleus"
+"rostral part of gracile nucleus",
+"rostral part of the gracile nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22rostral%20part%20of%20gracile%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22rostral%20part%20of%20gracile%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22rostral%20part%20of%20the%20gracile%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Rostrodorsal subnucleus of gracile nucleus",
@@ -71,10 +73,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"rostrodorsal subnucleus of gracile nucleus"
+"rostrodorsal subnucleus of gracile nucleus",
+"rostrodorsal subnucleus of the gracile nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22rostrodorsal%20subnucleus%20of%20gracile%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22rostrodorsal%20subnucleus%20of%20gracile%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22rostrodorsal%20subnucleus%20of%20the%20gracile%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Cuneate nucleus",
@@ -95,10 +98,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"central part of cuneate nucleus"
+"central part of cuneate nucleus",
+"central part of the cuneate nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22central%20part%20of%20cuneate%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22central%20part%20of%20cuneate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22central%20part%20of%20the%20cuneate%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Rostral part of cuneate nucleus",
@@ -107,10 +111,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"rostral part of cuneate nucleus"
+"rostral part of cuneate nucleus",
+"rostral part of the cuneate nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22rostral%20part%20of%20cuneate%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22rostral%20part%20of%20cuneate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22rostral%20part%20of%20the%20cuneate%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Accessory cuneate nucleus",
@@ -145,10 +150,12 @@
 "terms": [
 "spinal nucleus of the trigeminal nerve",
 "spinal trigeminal nucleus",
-"spinal nucleus of the trigeminal"
+"spinal nucleus of the trigeminal",
+"spinal nucleus of trigeminal nerve",
+"spinal trigeminal nerve nucleus"
 ],
-"papers": 1316,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22spinal%20nucleus%20of%20the%20trigeminal%22%5BTitle/Abstract%5D"
+"papers": 1321,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22spinal%20nucleus%20of%20the%20trigeminal%22%5BTitle/Abstract%5D%20OR%20%22spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Caudal part of spinal nucleus of trigeminal nerve",
@@ -157,10 +164,18 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"caudal part of spinal nucleus of trigeminal nerve"
+"caudal part of spinal nucleus of trigeminal nerve",
+"caudal part of spinal trigeminal nucleus",
+"caudal part of spinal trigeminal nerve nucleus",
+"caudal part of the spinal nucleus of the trigeminal nerve",
+"caudal part of the spinal trigeminal nucleus",
+"caudal part of the spinal trigeminal nerve nucleus",
+"subnucleus caudalis",
+"trigeminal nucleus caudalis",
+"spinal trigeminal nucleus caudalis"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22caudal%20part%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"papers": 1377,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22caudal%20part%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22caudal%20part%20of%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22caudal%20part%20of%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22caudal%20part%20of%20the%20spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22caudal%20part%20of%20the%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22caudal%20part%20of%20the%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22subnucleus%20caudalis%22%5BTitle/Abstract%5D%20OR%20%22trigeminal%20nucleus%20caudalis%22%5BTitle/Abstract%5D%20OR%20%22spinal%20trigeminal%20nucleus%20caudalis%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Zonal subnucleus of spinal nucleus of trigeminal nerve",
@@ -169,10 +184,15 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"zonal subnucleus of spinal nucleus of trigeminal nerve"
+"zonal subnucleus of spinal nucleus of trigeminal nerve",
+"zonal subnucleus of spinal trigeminal nucleus",
+"zonal subnucleus of spinal trigeminal nerve nucleus",
+"zonal subnucleus of the spinal nucleus of the trigeminal nerve",
+"zonal subnucleus of the spinal trigeminal nucleus",
+"zonal subnucleus of the spinal trigeminal nerve nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22zonal%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22zonal%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22zonal%20subnucleus%20of%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22zonal%20subnucleus%20of%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22zonal%20subnucleus%20of%20the%20spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22zonal%20subnucleus%20of%20the%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22zonal%20subnucleus%20of%20the%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Gelatinous subnucleus of spinal nucleus of trigeminal nerve",
@@ -181,10 +201,15 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"gelatinous subnucleus of spinal nucleus of trigeminal nerve"
+"gelatinous subnucleus of spinal nucleus of trigeminal nerve",
+"gelatinous subnucleus of spinal trigeminal nucleus",
+"gelatinous subnucleus of spinal trigeminal nerve nucleus",
+"gelatinous subnucleus of the spinal nucleus of the trigeminal nerve",
+"gelatinous subnucleus of the spinal trigeminal nucleus",
+"gelatinous subnucleus of the spinal trigeminal nerve nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22gelatinous%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22gelatinous%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22gelatinous%20subnucleus%20of%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22gelatinous%20subnucleus%20of%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22gelatinous%20subnucleus%20of%20the%20spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22gelatinous%20subnucleus%20of%20the%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22gelatinous%20subnucleus%20of%20the%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Magnocellular subnucleus of spinal nucleus of trigeminal nerve",
@@ -193,10 +218,15 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"magnocellular subnucleus of spinal nucleus of trigeminal nerve"
+"magnocellular subnucleus of spinal nucleus of trigeminal nerve",
+"magnocellular subnucleus of spinal trigeminal nucleus",
+"magnocellular subnucleus of spinal trigeminal nerve nucleus",
+"magnocellular subnucleus of the spinal nucleus of the trigeminal nerve",
+"magnocellular subnucleus of the spinal trigeminal nucleus",
+"magnocellular subnucleus of the spinal trigeminal nerve nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20subnucleus%20of%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20subnucleus%20of%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20subnucleus%20of%20the%20spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20subnucleus%20of%20the%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20subnucleus%20of%20the%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Interpolar part of spinal nucleus of trigeminal nerve",
@@ -205,10 +235,17 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"interpolar part of spinal nucleus of trigeminal nerve"
+"interpolar part of spinal nucleus of trigeminal nerve",
+"interpolar part of spinal trigeminal nucleus",
+"interpolar part of spinal trigeminal nerve nucleus",
+"interpolar part of the spinal nucleus of the trigeminal nerve",
+"interpolar part of the spinal trigeminal nucleus",
+"interpolar part of the spinal trigeminal nerve nucleus",
+"subnucleus interpolaris",
+"trigeminal nucleus interpolaris"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interpolar%20part%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"papers": 218,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interpolar%20part%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22interpolar%20part%20of%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22interpolar%20part%20of%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22interpolar%20part%20of%20the%20spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22interpolar%20part%20of%20the%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22interpolar%20part%20of%20the%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22subnucleus%20interpolaris%22%5BTitle/Abstract%5D%20OR%20%22trigeminal%20nucleus%20interpolaris%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Retrotrigeminal nucleus",
@@ -255,10 +292,12 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"principal inferior olivary nucleus"
+"principal inferior olivary nucleus",
+"principal olive",
+"principal olivary nucleus"
 ],
-"papers": 4,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 140,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22principal%20olive%22%5BTitle/Abstract%5D%20OR%20%22principal%20olivary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal lamella of principal inferior olivary nucleus",
@@ -267,10 +306,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"dorsal lamella of principal inferior olivary nucleus"
+"dorsal lamella of principal inferior olivary nucleus",
+"dorsal lamella of the principal inferior olivary nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20lamella%20of%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20lamella%20of%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20lamella%20of%20the%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral lamella of principal inferior olivary nucleus",
@@ -279,10 +319,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"ventral lamella of principal inferior olivary nucleus"
+"ventral lamella of principal inferior olivary nucleus",
+"ventral lamella of the principal inferior olivary nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20lamella%20of%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20lamella%20of%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20lamella%20of%20the%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral lamella of principal inferior olivary nucleus",
@@ -291,10 +332,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"lateral lamella of principal inferior olivary nucleus"
+"lateral lamella of principal inferior olivary nucleus",
+"lateral lamella of the principal inferior olivary nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20lamella%20of%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20lamella%20of%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20lamella%20of%20the%20principal%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Hilum of inferior olivary complex",
@@ -303,10 +345,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"hilum of inferior olivary complex"
+"hilum of inferior olivary complex",
+"hilum of the inferior olivary complex"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22hilum%20of%20inferior%20olivary%20complex%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22hilum%20of%20inferior%20olivary%20complex%22%5BTitle/Abstract%5D%20OR%20%22hilum%20of%20the%20inferior%20olivary%20complex%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal accessory inferior olivary nucleus",
@@ -315,10 +358,12 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"dorsal accessory inferior olivary nucleus"
+"dorsal accessory inferior olivary nucleus",
+"dorsal accessory olive",
+"dorsal accessory olivary nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20accessory%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 137,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20accessory%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20accessory%20olive%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20accessory%20olivary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial accessory inferior olivary nucleus",
@@ -327,10 +372,12 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"medial accessory inferior olivary nucleus"
+"medial accessory inferior olivary nucleus",
+"medial accessory olive",
+"medial accessory olivary nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20accessory%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 203,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20accessory%20inferior%20olivary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medial%20accessory%20olive%22%5BTitle/Abstract%5D%20OR%20%22medial%20accessory%20olivary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Hypoglossal nerve nucleus",
@@ -367,10 +414,13 @@
 "dorsal nucleus of vagus nerve",
 "dorsal motor nucleus of the vagus",
 "dorsal motor nucleus of vagus",
-"dorsal vagal nucleus"
+"dorsal vagal nucleus",
+"dorsal vagus nucleus",
+"dorsal vagus nerve nucleus",
+"dorsal nucleus of the vagus nerve"
 ],
-"papers": 1740,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20vagus%20nerve%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20motor%20nucleus%20of%20the%20vagus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20motor%20nucleus%20of%20vagus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20vagal%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 1778,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20vagus%20nerve%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20motor%20nucleus%20of%20the%20vagus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20motor%20nucleus%20of%20vagus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20vagal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20vagus%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20vagus%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20nucleus%20of%20the%20vagus%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Solitary tract nuclear complex",
@@ -379,10 +429,13 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"solitary tract nuclear complex"
+"solitary tract nuclear complex",
+"nucleus of the solitary tract",
+"nucleus tractus solitarius",
+"solitary nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22solitary%20tract%20nuclear%20complex%22%5BTitle/Abstract%5D"
+"papers": 5985,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22solitary%20tract%20nuclear%20complex%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20tractus%20solitarius%22%5BTitle/Abstract%5D%20OR%20%22solitary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Parasolitary nucleus",
@@ -403,10 +456,13 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"commissural nucleus of vagus nerve"
+"commissural nucleus of vagus nerve",
+"commissural vagus nucleus",
+"commissural vagus nerve nucleus",
+"commissural nucleus of the vagus nerve"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22commissural%20nucleus%20of%20vagus%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22commissural%20nucleus%20of%20vagus%20nerve%22%5BTitle/Abstract%5D%20OR%20%22commissural%20vagus%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22commissural%20vagus%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22commissural%20nucleus%20of%20the%20vagus%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Gelatinous nucleus of solitary tract",
@@ -415,10 +471,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"gelatinous nucleus of solitary tract"
+"gelatinous nucleus of solitary tract",
+"gelatinous nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22gelatinous%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22gelatinous%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22gelatinous%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Intermediate nucleus of solitary tract",
@@ -427,10 +484,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"intermediate nucleus of solitary tract"
+"intermediate nucleus of solitary tract",
+"intermediate nucleus of the solitary tract"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22intermediate%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"papers": 15,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22intermediate%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22intermediate%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Interstitial nucleus of solitary tract",
@@ -439,10 +497,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"interstitial nucleus of solitary tract"
+"interstitial nucleus of solitary tract",
+"interstitial nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22interstitial%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial nucleus of solitary tract",
@@ -451,10 +510,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"medial nucleus of solitary tract"
+"medial nucleus of solitary tract",
+"medial nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22medial%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Paracommissural nucleus of solitary tract",
@@ -463,10 +523,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"paracommissural nucleus of solitary tract"
+"paracommissural nucleus of solitary tract",
+"paracommissural nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22paracommissural%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22paracommissural%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22paracommissural%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal nucleus of solitary tract",
@@ -475,10 +536,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"dorsal nucleus of solitary tract"
+"dorsal nucleus of solitary tract",
+"dorsal nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsolateral nucleus of solitary tract",
@@ -487,10 +549,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"dorsolateral nucleus of solitary tract"
+"dorsolateral nucleus of solitary tract",
+"dorsolateral nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsolateral%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsolateral%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22dorsolateral%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral nucleus of solitary tract",
@@ -499,10 +562,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"ventral nucleus of solitary tract"
+"ventral nucleus of solitary tract",
+"ventral nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22ventral%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventrolateral nucleus of solitary tract",
@@ -511,10 +575,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"ventrolateral nucleus of solitary tract"
+"ventrolateral nucleus of solitary tract",
+"ventrolateral nucleus of the solitary tract"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventrolateral%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventrolateral%20nucleus%20of%20solitary%20tract%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20the%20solitary%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Vestibular nuclear complex",
@@ -547,10 +612,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"magnocellular part of inferior vestibular nucleus"
+"magnocellular part of inferior vestibular nucleus",
+"magnocellular part of the inferior vestibular nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20part%20of%20inferior%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20part%20of%20inferior%20vestibular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20part%20of%20the%20inferior%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial vestibular nucleus",
@@ -571,10 +637,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"marginal nucleus of restiform body"
+"marginal nucleus of restiform body",
+"marginal nucleus of the restiform body"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22marginal%20nucleus%20of%20restiform%20body%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22marginal%20nucleus%20of%20restiform%20body%22%5BTitle/Abstract%5D%20OR%20%22marginal%20nucleus%20of%20the%20restiform%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Cochlear nuclear complex",
@@ -595,10 +662,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"posterior cochlear nucleus"
+"posterior cochlear nucleus",
+"dorsal cochlear nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20cochlear%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 886,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20cochlear%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20cochlear%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Anterior cochlear nucleus",
@@ -607,10 +675,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"anterior cochlear nucleus"
+"anterior cochlear nucleus",
+"ventral cochlear nucleus"
 ],
-"papers": 3,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20cochlear%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 683,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20cochlear%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20cochlear%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Anteroventral cochlear nucleus",
@@ -679,10 +748,12 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"arcuate nucleus of medulla"
+"arcuate nucleus of medulla",
+"arcuate nucleus of the medulla",
+"medullary arcuate nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22arcuate%20nucleus%20of%20medulla%22%5BTitle/Abstract%5D"
+"papers": 21,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22arcuate%20nucleus%20of%20medulla%22%5BTitle/Abstract%5D%20OR%20%22arcuate%20nucleus%20of%20the%20medulla%22%5BTitle/Abstract%5D%20OR%20%22medullary%20arcuate%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Set of raphe nuclei",
@@ -691,10 +762,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"set of raphe nuclei"
+"set of raphe nuclei",
+"raphe nuclei"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20raphe%20nuclei%22%5BTitle/Abstract%5D"
+"papers": 3211,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20raphe%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22raphe%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Area postrema",
@@ -751,10 +823,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"set of perihypoglossal nuclei"
+"set of perihypoglossal nuclei",
+"perihypoglossal nuclei"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20perihypoglossal%20nuclei%22%5BTitle/Abstract%5D"
+"papers": 58,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20perihypoglossal%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22perihypoglossal%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Subhypoglossal nucleus",
@@ -835,10 +908,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"set of reticular nuclei"
+"set of reticular nuclei",
+"reticular nuclei"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20reticular%20nuclei%22%5BTitle/Abstract%5D"
+"papers": 530,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20reticular%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22reticular%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Gigantocellular reticular nucleus",
@@ -859,10 +933,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"pars alpha of gigantocellular nucleus"
+"pars alpha of gigantocellular nucleus",
+"pars alpha of the gigantocellular nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pars%20alpha%20of%20gigantocellular%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pars%20alpha%20of%20gigantocellular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22pars%20alpha%20of%20the%20gigantocellular%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral gigantocellular reticular nucleus",
@@ -895,10 +970,13 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"interfascicular nucleus of hypoglossal nerve"
+"interfascicular nucleus of hypoglossal nerve",
+"interfascicular hypoglossal nucleus",
+"interfascicular hypoglossal nerve nucleus",
+"interfascicular nucleus of the hypoglossal nerve"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interfascicular%20nucleus%20of%20hypoglossal%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interfascicular%20nucleus%20of%20hypoglossal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22interfascicular%20hypoglossal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22interfascicular%20hypoglossal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22interfascicular%20nucleus%20of%20the%20hypoglossal%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Intermediate reticular nucleus",
@@ -931,10 +1009,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"magnocellular part of lateral reticular nucleus"
+"magnocellular part of lateral reticular nucleus",
+"magnocellular part of the lateral reticular nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20part%20of%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20part%20of%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20part%20of%20the%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Parvocellular part of lateral reticular nucleus",
@@ -943,10 +1022,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"parvocellular part of lateral reticular nucleus"
+"parvocellular part of lateral reticular nucleus",
+"parvocellular part of the lateral reticular nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20part%20of%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20part%20of%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20part%20of%20the%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Subtrigeminal part of lateral reticular nucleus",
@@ -955,10 +1035,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"subtrigeminal part of lateral reticular nucleus"
+"subtrigeminal part of lateral reticular nucleus",
+"subtrigeminal part of the lateral reticular nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22subtrigeminal%20part%20of%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22subtrigeminal%20part%20of%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22subtrigeminal%20part%20of%20the%20lateral%20reticular%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Parvocellular reticular nucleus",
@@ -1027,10 +1108,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"obscurus raphe nucleus"
+"obscurus raphe nucleus",
+"raphe obscurus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22obscurus%20raphe%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 377,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22obscurus%20raphe%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22raphe%20obscurus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Pallidal raphe nucleus",
@@ -1039,10 +1121,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"pallidal raphe nucleus"
+"pallidal raphe nucleus",
+"raphe pallidus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pallidal%20raphe%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 512,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pallidal%20raphe%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22raphe%20pallidus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Magnus raphe nucleus",
@@ -1051,10 +1134,11 @@
 "region": "Medulla",
 "source": "fcat",
 "terms": [
-"magnus raphe nucleus"
+"magnus raphe nucleus",
+"raphe magnus"
 ],
-"papers": 2,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnus%20raphe%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 1145,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnus%20raphe%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22raphe%20magnus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Metencephalon",
@@ -1087,10 +1171,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"pontine nuclear group"
+"pontine nuclear group",
+"pontine nuclei"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pontine%20nuclear%20group%22%5BTitle/Abstract%5D"
+"papers": 977,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pontine%20nuclear%20group%22%5BTitle/Abstract%5D%20OR%20%22pontine%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Anterior nucleus of pons",
@@ -1099,10 +1184,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"anterior nucleus of pons"
+"anterior nucleus of pons",
+"anterior pontine nucleus",
+"anterior nucleus of the pons"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22anterior%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22anterior%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral nucleus of pons",
@@ -1111,10 +1198,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"lateral nucleus of pons"
+"lateral nucleus of pons",
+"lateral pontine nucleus",
+"lateral nucleus of the pons"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"papers": 15,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22lateral%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Median nucleus of pons",
@@ -1123,10 +1212,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"median nucleus of pons"
+"median nucleus of pons",
+"median pontine nucleus",
+"median nucleus of the pons"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22median%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22median%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22median%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22median%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Paramedian nucleus of pons",
@@ -1135,10 +1226,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"paramedian nucleus of pons"
+"paramedian nucleus of pons",
+"paramedian pontine nucleus",
+"paramedian nucleus of the pons"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22paramedian%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"papers": 4,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22paramedian%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22paramedian%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22paramedian%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Peduncular nucleus of pons",
@@ -1147,10 +1240,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"peduncular nucleus of pons"
+"peduncular nucleus of pons",
+"peduncular pontine nucleus",
+"peduncular nucleus of the pons"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22peduncular%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"papers": 3,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22peduncular%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22peduncular%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22peduncular%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal nucleus of pons",
@@ -1159,10 +1254,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"dorsal nucleus of pons"
+"dorsal nucleus of pons",
+"dorsal pontine nucleus",
+"dorsal nucleus of the pons"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsolateral nucleus of pons",
@@ -1171,10 +1268,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"dorsolateral nucleus of pons"
+"dorsolateral nucleus of pons",
+"dorsolateral pontine nucleus",
+"dorsolateral nucleus of the pons"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsolateral%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"papers": 47,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsolateral%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22dorsolateral%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsolateral%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsomedial nucleus of pons",
@@ -1183,10 +1282,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"dorsomedial nucleus of pons"
+"dorsomedial nucleus of pons",
+"dorsomedial pontine nucleus",
+"dorsomedial nucleus of the pons"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20nucleus%20of%20pons%22%5BTitle/Abstract%5D"
+"papers": 3,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20nucleus%20of%20pons%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20pontine%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20nucleus%20of%20the%20pons%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Reticulotegmental nucleus",
@@ -1220,10 +1321,13 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"spinal nucleus of trigeminal nerve"
+"spinal nucleus of trigeminal nerve",
+"spinal trigeminal nucleus",
+"spinal trigeminal nerve nucleus",
+"spinal nucleus of the trigeminal nerve"
 ],
-"papers": 6,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"papers": 1256,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Oral subnucleus of spinal nucleus of trigeminal nerve",
@@ -1232,10 +1336,17 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"oral subnucleus of spinal nucleus of trigeminal nerve"
+"oral subnucleus of spinal nucleus of trigeminal nerve",
+"oral subnucleus of spinal trigeminal nucleus",
+"oral subnucleus of spinal trigeminal nerve nucleus",
+"oral subnucleus of the spinal nucleus of the trigeminal nerve",
+"oral subnucleus of the spinal trigeminal nucleus",
+"oral subnucleus of the spinal trigeminal nerve nucleus",
+"subnucleus oralis",
+"trigeminal nucleus oralis"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22oral%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"papers": 187,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22oral%20subnucleus%20of%20spinal%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22oral%20subnucleus%20of%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22oral%20subnucleus%20of%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22oral%20subnucleus%20of%20the%20spinal%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22oral%20subnucleus%20of%20the%20spinal%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22oral%20subnucleus%20of%20the%20spinal%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22subnucleus%20oralis%22%5BTitle/Abstract%5D%20OR%20%22trigeminal%20nucleus%20oralis%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Principal sensory nucleus of trigeminal nerve",
@@ -1246,10 +1357,12 @@
 "terms": [
 "principal sensory nucleus of trigeminal nerve",
 "principal sensory trigeminal nucleus",
-"main sensory trigeminal nucleus"
+"main sensory trigeminal nucleus",
+"principal sensory trigeminal nerve nucleus",
+"principal sensory nucleus of the trigeminal nerve"
 ],
-"papers": 114,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22principal%20sensory%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22principal%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22main%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 143,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22principal%20sensory%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22principal%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22main%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22principal%20sensory%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22principal%20sensory%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsomedial nucleus of principal sensory nucleus of trigeminal nerve",
@@ -1258,10 +1371,15 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"dorsomedial nucleus of principal sensory nucleus of trigeminal nerve"
+"dorsomedial nucleus of principal sensory nucleus of trigeminal nerve",
+"dorsomedial nucleus of principal sensory trigeminal nucleus",
+"dorsomedial nucleus of principal sensory trigeminal nerve nucleus",
+"dorsomedial nucleus of the principal sensory nucleus of the trigeminal nerve",
+"dorsomedial nucleus of the principal sensory trigeminal nucleus",
+"dorsomedial nucleus of the principal sensory trigeminal nerve nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20nucleus%20of%20principal%20sensory%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20nucleus%20of%20principal%20sensory%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20nucleus%20of%20principal%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20nucleus%20of%20principal%20sensory%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20nucleus%20of%20the%20principal%20sensory%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20nucleus%20of%20the%20principal%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20nucleus%20of%20the%20principal%20sensory%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventrolateral nucleus of principal sensory nucleus of trigeminal nerve",
@@ -1270,10 +1388,15 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"ventrolateral nucleus of principal sensory nucleus of trigeminal nerve"
+"ventrolateral nucleus of principal sensory nucleus of trigeminal nerve",
+"ventrolateral nucleus of principal sensory trigeminal nucleus",
+"ventrolateral nucleus of principal sensory trigeminal nerve nucleus",
+"ventrolateral nucleus of the principal sensory nucleus of the trigeminal nerve",
+"ventrolateral nucleus of the principal sensory trigeminal nucleus",
+"ventrolateral nucleus of the principal sensory trigeminal nerve nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventrolateral%20nucleus%20of%20principal%20sensory%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventrolateral%20nucleus%20of%20principal%20sensory%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20principal%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20principal%20sensory%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20the%20principal%20sensory%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20the%20principal%20sensory%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20nucleus%20of%20the%20principal%20sensory%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Mesencephalic nucleus of trigeminal nerve",
@@ -1284,10 +1407,12 @@
 "terms": [
 "mesencephalic nucleus of trigeminal nerve",
 "mesencephalic trigeminal nucleus",
-"mesencephalic nucleus of the trigeminal"
+"mesencephalic nucleus of the trigeminal",
+"mesencephalic trigeminal nerve nucleus",
+"mesencephalic nucleus of the trigeminal nerve"
 ],
 "papers": 458,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22mesencephalic%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20nucleus%20of%20the%20trigeminal%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22mesencephalic%20nucleus%20of%20trigeminal%20nerve%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20trigeminal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20nucleus%20of%20the%20trigeminal%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20trigeminal%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22mesencephalic%20nucleus%20of%20the%20trigeminal%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Trigeminal motor nucleus",
@@ -1308,10 +1433,13 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"nucleus of abducens nerve"
+"nucleus of abducens nerve",
+"abducens nucleus",
+"abducens nerve nucleus",
+"nucleus of the abducens nerve"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20abducens%20nerve%22%5BTitle/Abstract%5D"
+"papers": 473,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20abducens%20nerve%22%5BTitle/Abstract%5D%20OR%20%22abducens%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22abducens%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20abducens%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Motor nucleus of facial nerve",
@@ -1320,10 +1448,15 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"motor nucleus of facial nerve"
+"motor nucleus of facial nerve",
+"motor facial nucleus",
+"motor facial nerve nucleus",
+"motor nucleus of the facial nerve",
+"facial motor nucleus",
+"facial nucleus"
 ],
-"papers": 2,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22motor%20nucleus%20of%20facial%20nerve%22%5BTitle/Abstract%5D"
+"papers": 1209,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22motor%20nucleus%20of%20facial%20nerve%22%5BTitle/Abstract%5D%20OR%20%22motor%20facial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22motor%20facial%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22motor%20nucleus%20of%20the%20facial%20nerve%22%5BTitle/Abstract%5D%20OR%20%22facial%20motor%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22facial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Superior salivatory nucleus",
@@ -1404,10 +1537,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"set of medial periolivary nuclei"
+"set of medial periolivary nuclei",
+"medial periolivary nuclei"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20medial%20periolivary%20nuclei%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20medial%20periolivary%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22medial%20periolivary%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Set of lateral periolivary nuclei",
@@ -1416,10 +1550,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"set of lateral periolivary nuclei"
+"set of lateral periolivary nuclei",
+"lateral periolivary nuclei"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20lateral%20periolivary%20nuclei%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20lateral%20periolivary%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22lateral%20periolivary%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Set of nuclei of trapezoid body",
@@ -1428,10 +1563,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"set of nuclei of trapezoid body"
+"set of nuclei of trapezoid body",
+"nuclei of trapezoid body",
+"nuclei of the trapezoid body"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20nuclei%20of%20trapezoid%20body%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20nuclei%20of%20trapezoid%20body%22%5BTitle/Abstract%5D%20OR%20%22nuclei%20of%20trapezoid%20body%22%5BTitle/Abstract%5D%20OR%20%22nuclei%20of%20the%20trapezoid%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral nucleus of trapezoid body",
@@ -1440,10 +1577,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"ventral nucleus of trapezoid body"
+"ventral nucleus of trapezoid body",
+"ventral trapezoid nucleus",
+"ventral nucleus of the trapezoid body"
 ],
-"papers": 1,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20trapezoid%20body%22%5BTitle/Abstract%5D"
+"papers": 96,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20trapezoid%20body%22%5BTitle/Abstract%5D%20OR%20%22ventral%20trapezoid%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20nucleus%20of%20the%20trapezoid%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral nucleus of trapezoid body",
@@ -1452,10 +1591,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"lateral nucleus of trapezoid body"
+"lateral nucleus of trapezoid body",
+"lateral trapezoid nucleus",
+"lateral nucleus of the trapezoid body"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20nucleus%20of%20trapezoid%20body%22%5BTitle/Abstract%5D"
+"papers": 42,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20nucleus%20of%20trapezoid%20body%22%5BTitle/Abstract%5D%20OR%20%22lateral%20trapezoid%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20nucleus%20of%20the%20trapezoid%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial nucleus of trapezoid body",
@@ -1464,10 +1605,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"medial nucleus of trapezoid body"
+"medial nucleus of trapezoid body",
+"medial trapezoid nucleus",
+"medial nucleus of the trapezoid body"
 ],
-"papers": 23,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20nucleus%20of%20trapezoid%20body%22%5BTitle/Abstract%5D"
+"papers": 542,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20nucleus%20of%20trapezoid%20body%22%5BTitle/Abstract%5D%20OR%20%22medial%20trapezoid%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medial%20nucleus%20of%20the%20trapezoid%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral vestibular nucleus",
@@ -1488,10 +1631,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"parvocellular part of lateral vestibular nucleus"
+"parvocellular part of lateral vestibular nucleus",
+"parvocellular part of the lateral vestibular nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20part%20of%20lateral%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20part%20of%20lateral%20vestibular%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20part%20of%20the%20lateral%20vestibular%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Superior vestibular nucleus",
@@ -1512,10 +1656,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"set of nuclei of lateral lemniscus"
+"set of nuclei of lateral lemniscus",
+"nuclei of lateral lemniscus",
+"nuclei of the lateral lemniscus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20nuclei%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
+"papers": 139,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20nuclei%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D%20OR%20%22nuclei%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D%20OR%20%22nuclei%20of%20the%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal nucleus of lateral lemniscus",
@@ -1524,10 +1670,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"dorsal nucleus of lateral lemniscus"
+"dorsal nucleus of lateral lemniscus",
+"dorsal nucleus of the lateral lemniscus"
 ],
-"papers": 4,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
+"papers": 193,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20nucleus%20of%20the%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Intermediate nucleus of lateral lemniscus",
@@ -1536,10 +1683,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"intermediate nucleus of lateral lemniscus"
+"intermediate nucleus of lateral lemniscus",
+"intermediate nucleus of the lateral lemniscus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22intermediate%20nucleus%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
+"papers": 24,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22intermediate%20nucleus%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D%20OR%20%22intermediate%20nucleus%20of%20the%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral nucleus of lateral lemniscus",
@@ -1548,10 +1696,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"ventral nucleus of lateral lemniscus"
+"ventral nucleus of lateral lemniscus",
+"ventral nucleus of the lateral lemniscus"
 ],
-"papers": 5,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
+"papers": 150,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20lateral%20lemniscus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20nucleus%20of%20the%20lateral%20lemniscus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral tegmental nucleus",
@@ -1584,10 +1733,13 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"subcaerulean nucleus"
+"subcaerulean nucleus",
+"subcoeruleus",
+"subcoerulear nucleus",
+"subceruleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22subcaerulean%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 421,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22subcaerulean%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22subcoeruleus%22%5BTitle/Abstract%5D%20OR%20%22subcoerulear%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22subceruleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Set of interstitial nuclei of medial longitudinal fasciculus",
@@ -1596,10 +1748,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"set of interstitial nuclei of medial longitudinal fasciculus"
+"set of interstitial nuclei of medial longitudinal fasciculus",
+"interstitial nuclei of medial longitudinal fasciculus",
+"interstitial nuclei of the medial longitudinal fasciculus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20interstitial%20nuclei%20of%20medial%20longitudinal%20fasciculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20interstitial%20nuclei%20of%20medial%20longitudinal%20fasciculus%22%5BTitle/Abstract%5D%20OR%20%22interstitial%20nuclei%20of%20medial%20longitudinal%20fasciculus%22%5BTitle/Abstract%5D%20OR%20%22interstitial%20nuclei%20of%20the%20medial%20longitudinal%20fasciculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Set of parabrachial nuclei",
@@ -1608,10 +1762,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"set of parabrachial nuclei"
+"set of parabrachial nuclei",
+"parabrachial nuclei",
+"parabrachial nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20parabrachial%20nuclei%22%5BTitle/Abstract%5D"
+"papers": 2438,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20parabrachial%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22parabrachial%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22parabrachial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Subparabrachial nucleus",
@@ -1644,10 +1800,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"lateral part of lateral parabrachial nucleus"
+"lateral part of lateral parabrachial nucleus",
+"lateral part of the lateral parabrachial nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20part%20of%20the%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial part of lateral parabrachial nucleus",
@@ -1656,10 +1813,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"medial part of lateral parabrachial nucleus"
+"medial part of lateral parabrachial nucleus",
+"medial part of the lateral parabrachial nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medial%20part%20of%20the%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal part of lateral parabrachial nucleus",
@@ -1668,10 +1826,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"dorsal part of lateral parabrachial nucleus"
+"dorsal part of lateral parabrachial nucleus",
+"dorsal part of the lateral parabrachial nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20part%20of%20the%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral part of lateral parabrachial nucleus",
@@ -1680,10 +1839,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"ventral part of lateral parabrachial nucleus"
+"ventral part of lateral parabrachial nucleus",
+"ventral part of the lateral parabrachial nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20part%20of%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20part%20of%20the%20lateral%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial parabrachial nucleus",
@@ -1704,10 +1864,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"medial part of medial parabrachial nucleus"
+"medial part of medial parabrachial nucleus",
+"medial part of the medial parabrachial nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20part%20of%20medial%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20part%20of%20medial%20parabrachial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medial%20part%20of%20the%20medial%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral part of medial parabrachial nucleus",
@@ -1716,10 +1877,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"lateral part of medial parabrachial nucleus"
+"lateral part of medial parabrachial nucleus",
+"lateral part of the medial parabrachial nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20medial%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20medial%20parabrachial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20part%20of%20the%20medial%20parabrachial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal tegmental nucleus",
@@ -1856,10 +2018,11 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"tenia of fourth ventricle"
+"tenia of fourth ventricle",
+"tenia of the fourth ventricle"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tenia%20of%20fourth%20ventricle%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tenia%20of%20fourth%20ventricle%22%5BTitle/Abstract%5D%20OR%20%22tenia%20of%20the%20fourth%20ventricle%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Choroid plexus of cerebral hemisphere",
@@ -1868,10 +2031,12 @@
 "region": "Pons",
 "source": "fcat",
 "terms": [
-"choroid plexus of cerebral hemisphere"
+"choroid plexus of cerebral hemisphere",
+"choroid plexus of the cerebral hemisphere",
+"choroid plexus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22choroid%20plexus%20of%20cerebral%20hemisphere%22%5BTitle/Abstract%5D"
+"papers": 10721,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22choroid%20plexus%20of%20cerebral%20hemisphere%22%5BTitle/Abstract%5D%20OR%20%22choroid%20plexus%20of%20the%20cerebral%20hemisphere%22%5BTitle/Abstract%5D%20OR%20%22choroid%20plexus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Obex",
@@ -1922,10 +2087,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"lateral part of substantia nigra"
+"lateral part of substantia nigra",
+"lateral part of the substantia nigra"
 ],
 "papers": 2,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20substantia%20nigra%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20substantia%20nigra%22%5BTitle/Abstract%5D%20OR%20%22lateral%20part%20of%20the%20substantia%20nigra%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Substantia nigra pars reticulata",
@@ -1949,10 +2115,13 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"retrorubral part of substantia nigra"
+"retrorubral part of substantia nigra",
+"retrorubral part of the substantia nigra",
+"retrorubral field",
+"retrorubral area"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22retrorubral%20part%20of%20substantia%20nigra%22%5BTitle/Abstract%5D"
+"papers": 184,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22retrorubral%20part%20of%20substantia%20nigra%22%5BTitle/Abstract%5D%20OR%20%22retrorubral%20part%20of%20the%20substantia%20nigra%22%5BTitle/Abstract%5D%20OR%20%22retrorubral%20field%22%5BTitle/Abstract%5D%20OR%20%22retrorubral%20area%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Mesencephalon",
@@ -1985,10 +2154,14 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"set of accessory nuclei of oculomotor nerve"
+"set of accessory nuclei of oculomotor nerve",
+"accessory nuclei of oculomotor nerve",
+"accessory nuclei of the oculomotor nerve",
+"edinger-westphal nucleus",
+"edinger westphal nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20accessory%20nuclei%20of%20oculomotor%20nerve%22%5BTitle/Abstract%5D"
+"papers": 433,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20accessory%20nuclei%20of%20oculomotor%20nerve%22%5BTitle/Abstract%5D%20OR%20%22accessory%20nuclei%20of%20oculomotor%20nerve%22%5BTitle/Abstract%5D%20OR%20%22accessory%20nuclei%20of%20the%20oculomotor%20nerve%22%5BTitle/Abstract%5D%20OR%20%22edinger-westphal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22edinger%20westphal%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Visceral nuclei",
@@ -2009,10 +2182,13 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"anterior medial nucleus of oculomotor nerve"
+"anterior medial nucleus of oculomotor nerve",
+"anterior medial oculomotor nucleus",
+"anterior medial oculomotor nerve nucleus",
+"anterior medial nucleus of the oculomotor nerve"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20medial%20nucleus%20of%20oculomotor%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22anterior%20medial%20nucleus%20of%20oculomotor%20nerve%22%5BTitle/Abstract%5D%20OR%20%22anterior%20medial%20oculomotor%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22anterior%20medial%20oculomotor%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22anterior%20medial%20nucleus%20of%20the%20oculomotor%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Posterior nucleus of oculomotor nerve",
@@ -2021,10 +2197,13 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"posterior nucleus of oculomotor nerve"
+"posterior nucleus of oculomotor nerve",
+"posterior oculomotor nucleus",
+"posterior oculomotor nerve nucleus",
+"posterior nucleus of the oculomotor nerve"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20nucleus%20of%20oculomotor%20nerve%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20nucleus%20of%20oculomotor%20nerve%22%5BTitle/Abstract%5D%20OR%20%22posterior%20oculomotor%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20oculomotor%20nerve%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20nucleus%20of%20the%20oculomotor%20nerve%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Interstitial nucleus of medial longitudinal fasciculus",
@@ -2033,10 +2212,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"interstitial nucleus of medial longitudinal fasciculus"
+"interstitial nucleus of medial longitudinal fasciculus",
+"interstitial nucleus of the medial longitudinal fasciculus"
 ],
-"papers": 8,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20nucleus%20of%20medial%20longitudinal%20fasciculus%22%5BTitle/Abstract%5D"
+"papers": 11,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20nucleus%20of%20medial%20longitudinal%20fasciculus%22%5BTitle/Abstract%5D%20OR%20%22interstitial%20nucleus%20of%20the%20medial%20longitudinal%20fasciculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Central precommissural nucleus",
@@ -2057,10 +2237,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"nucleus of posterior commissure"
+"nucleus of posterior commissure",
+"nucleus of the posterior commissure"
 ],
-"papers": 13,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D"
+"papers": 14,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20posterior%20commissure%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral subdivision of nucleus of posterior commissure",
@@ -2069,10 +2250,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"ventral subdivision of nucleus of posterior commissure"
+"ventral subdivision of nucleus of posterior commissure",
+"ventral subdivision of the nucleus of the posterior commissure"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20subdivision%20of%20nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20subdivision%20of%20nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D%20OR%20%22ventral%20subdivision%20of%20the%20nucleus%20of%20the%20posterior%20commissure%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Interstitial subdivision of nucleus of posterior commissure",
@@ -2081,10 +2263,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"interstitial subdivision of nucleus of posterior commissure"
+"interstitial subdivision of nucleus of posterior commissure",
+"interstitial subdivision of the nucleus of the posterior commissure"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20subdivision%20of%20nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20subdivision%20of%20nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D%20OR%20%22interstitial%20subdivision%20of%20the%20nucleus%20of%20the%20posterior%20commissure%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal subdivision of nucleus of posterior commissure",
@@ -2093,10 +2276,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"dorsal subdivision of nucleus of posterior commissure"
+"dorsal subdivision of nucleus of posterior commissure",
+"dorsal subdivision of the nucleus of the posterior commissure"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20subdivision%20of%20nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20subdivision%20of%20nucleus%20of%20posterior%20commissure%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20subdivision%20of%20the%20nucleus%20of%20the%20posterior%20commissure%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Interpeduncular nucleus",
@@ -2117,10 +2301,14 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"set of accessory nuclei of optic tract"
+"set of accessory nuclei of optic tract",
+"accessory nuclei of optic tract",
+"accessory nuclei of the optic tract",
+"accessory optic nuclei",
+"accessory optic system"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20accessory%20nuclei%20of%20optic%20tract%22%5BTitle/Abstract%5D"
+"papers": 347,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20accessory%20nuclei%20of%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22accessory%20nuclei%20of%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22accessory%20nuclei%20of%20the%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22accessory%20optic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22accessory%20optic%20system%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal accessory nucleus of optic tract",
@@ -2129,10 +2317,12 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"dorsal accessory nucleus of optic tract"
+"dorsal accessory nucleus of optic tract",
+"dorsal accessory nucleus of the optic tract",
+"dorsal terminal nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20accessory%20nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D"
+"papers": 74,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20accessory%20nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20accessory%20nucleus%20of%20the%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20terminal%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral accessory nucleus of optic tract",
@@ -2141,10 +2331,12 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"lateral accessory nucleus of optic tract"
+"lateral accessory nucleus of optic tract",
+"lateral accessory nucleus of the optic tract",
+"lateral terminal nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20accessory%20nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D"
+"papers": 39,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20accessory%20nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22lateral%20accessory%20nucleus%20of%20the%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22lateral%20terminal%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial accessory nucleus of optic tract",
@@ -2153,10 +2345,12 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"medial accessory nucleus of optic tract"
+"medial accessory nucleus of optic tract",
+"medial accessory nucleus of the optic tract",
+"medial terminal nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20accessory%20nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D"
+"papers": 113,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20accessory%20nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22medial%20accessory%20nucleus%20of%20the%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22medial%20terminal%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Laterodorsal tegmental nucleus",
@@ -2276,10 +2470,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"dorsomedial part of red nucleus"
+"dorsomedial part of red nucleus",
+"dorsomedial part of the red nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20part%20of%20red%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20part%20of%20red%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20part%20of%20the%20red%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Reticular formation",
@@ -2324,10 +2519,12 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"interfascicular nucleus of ventral tegmental area"
+"interfascicular nucleus of ventral tegmental area",
+"interfascicular nucleus of the ventral tegmental area",
+"interfascicular nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interfascicular%20nucleus%20of%20ventral%20tegmental%20area%22%5BTitle/Abstract%5D"
+"papers": 65,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interfascicular%20nucleus%20of%20ventral%20tegmental%20area%22%5BTitle/Abstract%5D%20OR%20%22interfascicular%20nucleus%20of%20the%20ventral%20tegmental%20area%22%5BTitle/Abstract%5D%20OR%20%22interfascicular%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Parabrachial pigmented nucleus",
@@ -2400,10 +2597,13 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"compact part of pedunculopontine tegmental nucleus"
+"compact part of pedunculopontine tegmental nucleus",
+"compact part of the pedunculopontine tegmental nucleus",
+"pedunculopontine nucleus pars compacta",
+"pedunculopontine tegmental nucleus pars compacta"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22compact%20part%20of%20pedunculopontine%20tegmental%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 11,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22compact%20part%20of%20pedunculopontine%20tegmental%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22compact%20part%20of%20the%20pedunculopontine%20tegmental%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22pedunculopontine%20nucleus%20pars%20compacta%22%5BTitle/Abstract%5D%20OR%20%22pedunculopontine%20tegmental%20nucleus%20pars%20compacta%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dissipated part of pedunculopontine tegmental nucleus",
@@ -2412,10 +2612,12 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"dissipated part of pedunculopontine tegmental nucleus"
+"dissipated part of pedunculopontine tegmental nucleus",
+"dissipated part of the pedunculopontine tegmental nucleus",
+"pars dissipata"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dissipated%20part%20of%20pedunculopontine%20tegmental%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 21,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dissipated%20part%20of%20pedunculopontine%20tegmental%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dissipated%20part%20of%20the%20pedunculopontine%20tegmental%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22pars%20dissipata%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Inferior linear nucleus",
@@ -2424,10 +2626,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"inferior linear nucleus"
+"inferior linear nucleus",
+"caudal linear nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22inferior%20linear%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 31,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22inferior%20linear%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22caudal%20linear%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Intermediate linear nucleus",
@@ -2448,10 +2651,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"superior linear nucleus"
+"superior linear nucleus",
+"rostral linear nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superior%20linear%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 27,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superior%20linear%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22rostral%20linear%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Midbrain tectum",
@@ -2487,10 +2691,12 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"set of nuclei of inferior colliculus"
+"set of nuclei of inferior colliculus",
+"nuclei of inferior colliculus",
+"nuclei of the inferior colliculus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20nuclei%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22set%20of%20nuclei%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22nuclei%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22nuclei%20of%20the%20inferior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Central nucleus of inferior colliculus",
@@ -2499,10 +2705,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"central nucleus of inferior colliculus"
+"central nucleus of inferior colliculus",
+"central nucleus of the inferior colliculus"
 ],
-"papers": 35,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22central%20nucleus%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D"
+"papers": 512,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22central%20nucleus%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22central%20nucleus%20of%20the%20inferior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "External nucleus of inferior colliculus",
@@ -2511,10 +2718,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"external nucleus of inferior colliculus"
+"external nucleus of inferior colliculus",
+"external nucleus of the inferior colliculus"
 ],
 "papers": 4,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22external%20nucleus%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22external%20nucleus%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22external%20nucleus%20of%20the%20inferior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Pericentral nucleus of inferior colliculus",
@@ -2523,10 +2731,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"pericentral nucleus of inferior colliculus"
+"pericentral nucleus of inferior colliculus",
+"pericentral nucleus of the inferior colliculus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pericentral%20nucleus%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pericentral%20nucleus%20of%20inferior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22pericentral%20nucleus%20of%20the%20inferior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Superior colliculus",
@@ -2550,10 +2759,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"zonal layer of superior colliculus"
+"zonal layer of superior colliculus",
+"zonal layer of the superior colliculus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22zonal%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22zonal%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22zonal%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Superficial gray layer of superior colliculus",
@@ -2562,10 +2772,14 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"superficial gray layer of superior colliculus"
+"superficial gray layer of superior colliculus",
+"superficial gray layer of the superior colliculus",
+"superficial grey layer of superior colliculus",
+"superficial grey layer of the superior colliculus",
+"superficial layers of the superior colliculus"
 ],
 "papers": 5,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superficial%20gray%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superficial%20gray%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22superficial%20gray%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22superficial%20grey%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22superficial%20grey%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22superficial%20layers%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Superficial white layer of superior colliculus",
@@ -2574,10 +2788,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"superficial white layer of superior colliculus"
+"superficial white layer of superior colliculus",
+"superficial white layer of the superior colliculus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superficial%20white%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22superficial%20white%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22superficial%20white%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Middle gray layer of superior colliculus",
@@ -2586,10 +2801,15 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"middle gray layer of superior colliculus"
+"middle gray layer of superior colliculus",
+"middle gray layer of the superior colliculus",
+"middle grey layer of superior colliculus",
+"middle grey layer of the superior colliculus",
+"intermediate layers of the superior colliculus",
+"intermediate gray layer"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22middle%20gray%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D"
+"papers": 73,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22middle%20gray%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22middle%20gray%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22middle%20grey%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22middle%20grey%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22intermediate%20layers%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22intermediate%20gray%20layer%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Middle white layer of superior colliculus",
@@ -2598,10 +2818,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"middle white layer of superior colliculus"
+"middle white layer of superior colliculus",
+"middle white layer of the superior colliculus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22middle%20white%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22middle%20white%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22middle%20white%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Deep gray layer of superior colliculus",
@@ -2610,10 +2831,14 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"deep gray layer of superior colliculus"
+"deep gray layer of superior colliculus",
+"deep gray layer of the superior colliculus",
+"deep grey layer of superior colliculus",
+"deep grey layer of the superior colliculus",
+"deep layers of the superior colliculus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22deep%20gray%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D"
+"papers": 279,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22deep%20gray%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22deep%20gray%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22deep%20grey%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22deep%20grey%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22deep%20layers%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Deep white layer of superior colliculus",
@@ -2622,10 +2847,11 @@
 "region": "Midbrain",
 "source": "fcat",
 "terms": [
-"deep white layer of superior colliculus"
+"deep white layer of superior colliculus",
+"deep white layer of the superior colliculus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22deep%20white%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22deep%20white%20layer%20of%20superior%20colliculus%22%5BTitle/Abstract%5D%20OR%20%22deep%20white%20layer%20of%20the%20superior%20colliculus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Parapeduncular nucleus",
@@ -2664,10 +2890,11 @@
 "region": "Cerebellum",
 "source": "fcat",
 "terms": [
-"hilum of dentate nucleus"
+"hilum of dentate nucleus",
+"hilum of the dentate nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22hilum%20of%20dentate%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20cerebell%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22hilum%20of%20dentate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22hilum%20of%20the%20dentate%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20cerebell%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Emboliform nucleus",
@@ -2682,7 +2909,7 @@
 "julich:Cerebellum-Ninterp"
 ],
 "papers": 2,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22emboliform%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20cerebell%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22emboliform%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Globose nucleus",
@@ -2697,7 +2924,7 @@
 "julich:Cerebellum-Ninterp"
 ],
 "papers": 2,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22globose%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20cerebell%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22globose%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Fastigial nucleus",
@@ -2735,7 +2962,7 @@
 "terms": [
 "diencephalon"
 ],
-"papers": 6004,
+"papers": 6005,
 "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22diencephalon%22%5BTitle/Abstract%5D"
 },
 {
@@ -2846,10 +3073,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"nucleus of optic tract"
+"nucleus of optic tract",
+"nucleus of the optic tract"
 ],
-"papers": 5,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D"
+"papers": 328,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20optic%20tract%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20optic%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Olivary pretectal nucleus",
@@ -2958,10 +3186,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"dorsal nuclei of thalamus"
+"dorsal nuclei of thalamus",
+"dorsal thalamic nuclei",
+"dorsal nuclei of the thalamus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D"
+"papers": 131,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20thalamic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20nuclei%20of%20the%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral dorsal thalamic nucleus",
@@ -3009,8 +3239,8 @@
 "terms": [
 "pulvinar nuclei"
 ],
-"papers": 128,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22pulvinar%20nuclei%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"papers": 158,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22pulvinar%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Anterior pulvinar",
@@ -3079,10 +3309,14 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"intralaminar nuclei of thalamus"
+"intralaminar nuclei of thalamus",
+"intralaminar thalamic nuclei",
+"intralaminar nuclei of the thalamus",
+"intralaminar nuclei",
+"intralaminar thalamus"
 ],
-"papers": 5,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22intralaminar%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D"
+"papers": 796,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22intralaminar%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22intralaminar%20thalamic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22intralaminar%20nuclei%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22intralaminar%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22intralaminar%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Central lateral (intralaminar) thalamic nucleus",
@@ -3166,10 +3400,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"medial nuclei of thalamus"
+"medial nuclei of thalamus",
+"medial thalamic nuclei",
+"medial nuclei of the thalamus",
+"medial thalamus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D"
+"papers": 855,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22medial%20thalamic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22medial%20nuclei%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22medial%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Mediodorsal thalamic nucleus",
@@ -3196,10 +3433,15 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"parvicellular part of medial dorsal nucleus"
+"parvicellular part of medial dorsal nucleus",
+"parvicellular part of the medial dorsal nucleus",
+"parvocellular part of medial dorsal nucleus",
+"parvocellular part of the medial dorsal nucleus",
+"parvocellular mediodorsal",
+"mediodorsal nucleus pars parvocellularis"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22parvicellular%20part%20of%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22parvicellular%20part%20of%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvicellular%20part%20of%20the%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20part%20of%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20part%20of%20the%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20mediodorsal%22%5BTitle/Abstract%5D%20OR%20%22mediodorsal%20nucleus%20pars%20parvocellularis%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Magnocellular part of medial dorsal nucleus",
@@ -3208,10 +3450,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"magnocellular part of medial dorsal nucleus"
+"magnocellular part of medial dorsal nucleus",
+"magnocellular part of the medial dorsal nucleus",
+"magnocellular mediodorsal",
+"mediodorsal nucleus pars magnocellularis"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22magnocellular%20part%20of%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"papers": 13,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22magnocellular%20part%20of%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20part%20of%20the%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20mediodorsal%22%5BTitle/Abstract%5D%20OR%20%22mediodorsal%20nucleus%20pars%20magnocellularis%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Paralaminar part of medial dorsal nucleus",
@@ -3220,10 +3465,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"paralaminar part of medial dorsal nucleus"
+"paralaminar part of medial dorsal nucleus",
+"paralaminar part of the medial dorsal nucleus",
+"paralaminar mediodorsal"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22paralaminar%20part%20of%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22paralaminar%20part%20of%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22paralaminar%20part%20of%20the%20medial%20dorsal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22paralaminar%20mediodorsal%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial ventral nucleus",
@@ -3247,10 +3494,14 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"median nuclei of thalamus"
+"median nuclei of thalamus",
+"median thalamic nuclei",
+"median nuclei of the thalamus",
+"midline thalamic nuclei",
+"midline thalamus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22median%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D"
+"papers": 413,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22median%20nuclei%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22median%20thalamic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22median%20nuclei%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22midline%20thalamic%20nuclei%22%5BTitle/Abstract%5D%20OR%20%22midline%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Parataenial nucleus",
@@ -3262,7 +3513,7 @@
 "parataenial nucleus"
 ],
 "papers": 17,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22parataenial%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parataenial%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Paraventricular thalamic nucleus",
@@ -3288,10 +3539,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"ventral paraventricular nucleus of thalamus"
+"ventral paraventricular nucleus of thalamus",
+"ventral paraventricular thalamic nucleus",
+"ventral paraventricular nucleus of the thalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20paraventricular%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20paraventricular%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20paraventricular%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20paraventricular%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal paraventricular nucleus of thalamus",
@@ -3300,10 +3553,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"dorsal paraventricular nucleus of thalamus"
+"dorsal paraventricular nucleus of thalamus",
+"dorsal paraventricular thalamic nucleus",
+"dorsal paraventricular nucleus of the thalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20paraventricular%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20paraventricular%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20paraventricular%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20paraventricular%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medioventral (reuniens) thalamic nucleus",
@@ -3329,10 +3584,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"rhomboidal nucleus"
+"rhomboidal nucleus",
+"rhomboid nucleus",
+"rhomboid thalamic nucleus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22rhomboidal%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"papers": 60,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22rhomboidal%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22rhomboid%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22rhomboid%20thalamic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Posterior nuclear group of thalamus",
@@ -3341,10 +3598,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"posterior nuclear group of thalamus"
+"posterior nuclear group of thalamus",
+"posterior nuclear group of the thalamus",
+"posterior thalamic nuclear group",
+"posterior thalamic nuclei"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20nuclear%20group%20of%20thalamus%22%5BTitle/Abstract%5D"
+"papers": 142,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20nuclear%20group%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20nuclear%20group%20of%20the%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20thalamic%20nuclear%20group%22%5BTitle/Abstract%5D%20OR%20%22posterior%20thalamic%20nuclei%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Limitans nucleus",
@@ -3420,10 +3680,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"ventral nuclear group of thalamus"
+"ventral nuclear group of thalamus",
+"ventral nuclear group of the thalamus"
 ],
 "papers": 1,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nuclear%20group%20of%20thalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nuclear%20group%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20nuclear%20group%20of%20the%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventrobasal complex",
@@ -3444,10 +3705,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"posterior ventrolateral nucleus of thalamus"
+"posterior ventrolateral nucleus of thalamus",
+"posterior ventrolateral thalamic nucleus",
+"posterior ventrolateral nucleus of the thalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20ventrolateral%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20ventrolateral%20nucleus%20of%20thalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20ventrolateral%20thalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20ventrolateral%20nucleus%20of%20the%20thalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral posteromedial nucleus",
@@ -3474,13 +3737,16 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"parvicellular part of ventral posteromedial nucleus"
+"parvicellular part of ventral posteromedial nucleus",
+"parvicellular part of the ventral posteromedial nucleus",
+"parvocellular part of ventral posteromedial nucleus",
+"parvocellular part of the ventral posteromedial nucleus"
 ],
 "atlas_keys": [
 "julich:Thalamus-VPMpc"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22parvicellular%20part%20of%20ventral%20posteromedial%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22parvicellular%20part%20of%20ventral%20posteromedial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvicellular%20part%20of%20the%20ventral%20posteromedial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20part%20of%20ventral%20posteromedial%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20part%20of%20the%20ventral%20posteromedial%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral medial thalamic nucleus",
@@ -3582,13 +3848,15 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"anterior ventrolateral nucleus"
+"anterior ventrolateral nucleus",
+"ventral lateral anterior nucleus",
+"ventrolateral anterior nucleus"
 ],
 "atlas_keys": [
 "julich:Thalamus-VLA"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22anterior%20ventrolateral%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"papers": 9,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22anterior%20ventrolateral%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20lateral%20anterior%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20anterior%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Posterior ventrolateral nucleus",
@@ -3597,13 +3865,15 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"posterior ventrolateral nucleus"
+"posterior ventrolateral nucleus",
+"ventral lateral posterior nucleus",
+"ventrolateral posterior nucleus"
 ],
 "atlas_keys": [
 "julich:Thalamus-VLP"
 ],
-"papers": 4,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22posterior%20ventrolateral%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"papers": 23,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22posterior%20ventrolateral%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20lateral%20posterior%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventrolateral%20posterior%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral anterior thalamic nucleus",
@@ -3633,13 +3903,16 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"magnocellular division of ventral anterior nucleus"
+"magnocellular division of ventral anterior nucleus",
+"magnocellular division of the ventral anterior nucleus",
+"ventral anterior nucleus pars magnocellularis",
+"magnocellular ventral anterior"
 ],
 "atlas_keys": [
 "julich:Thalamus-VAmc"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22magnocellular%20division%20of%20ventral%20anterior%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"papers": 7,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22magnocellular%20division%20of%20ventral%20anterior%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20division%20of%20the%20ventral%20anterior%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20anterior%20nucleus%20pars%20magnocellularis%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20ventral%20anterior%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Principal division of ventral anterior nucleus",
@@ -3648,10 +3921,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"principal division of ventral anterior nucleus"
+"principal division of ventral anterior nucleus",
+"principal division of the ventral anterior nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22principal%20division%20of%20ventral%20anterior%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22principal%20division%20of%20ventral%20anterior%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22principal%20division%20of%20the%20ventral%20anterior%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20thalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral intermediate nucleus",
@@ -3747,10 +4021,11 @@
 "terms": [
 "nuclei of perizonal fields",
 "fields of forel",
-"forel's field"
+"forel's field",
+"nuclei of the perizonal fields"
 ],
 "papers": 161,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nuclei%20of%20perizonal%20fields%22%5BTitle/Abstract%5D%20OR%20%22fields%20of%20forel%22%5BTitle/Abstract%5D%20OR%20%22forel%27s%20field%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nuclei%20of%20perizonal%20fields%22%5BTitle/Abstract%5D%20OR%20%22fields%20of%20forel%22%5BTitle/Abstract%5D%20OR%20%22forel%27s%20field%22%5BTitle/Abstract%5D%20OR%20%22nuclei%20of%20the%20perizonal%20fields%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Nucleus of medial field",
@@ -3759,10 +4034,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"nucleus of medial field"
+"nucleus of medial field",
+"nucleus of the medial field",
+"field h of forel",
+"forel's field h"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20medial%20field%22%5BTitle/Abstract%5D"
+"papers": 37,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20medial%20field%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20medial%20field%22%5BTitle/Abstract%5D%20OR%20%22field%20h%20of%20forel%22%5BTitle/Abstract%5D%20OR%20%22forel%27s%20field%20h%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Nucleus of dorsal field",
@@ -3771,10 +4049,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"nucleus of dorsal field"
+"nucleus of dorsal field",
+"nucleus of the dorsal field",
+"field h1",
+"h1 field of forel"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20dorsal%20field%22%5BTitle/Abstract%5D"
+"papers": 22,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20dorsal%20field%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20dorsal%20field%22%5BTitle/Abstract%5D%20OR%20%22field%20h1%22%5BTitle/Abstract%5D%20OR%20%22h1%20field%20of%20forel%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Nucleus of ventral field",
@@ -3783,10 +4064,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"nucleus of ventral field"
+"nucleus of ventral field",
+"nucleus of the ventral field",
+"field h2",
+"h2 field of forel"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20ventral%20field%22%5BTitle/Abstract%5D"
+"papers": 9,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20ventral%20field%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20ventral%20field%22%5BTitle/Abstract%5D%20OR%20%22field%20h2%22%5BTitle/Abstract%5D%20OR%20%22h2%20field%20of%20forel%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Zona incerta",
@@ -3838,10 +4122,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"koniocellular layer of dorsal nucleus of lateral geniculate body"
+"koniocellular layer of dorsal nucleus of lateral geniculate body",
+"koniocellular layer of the dorsal nucleus of the lateral geniculate body",
+"koniocellular layers",
+"koniocellular layer"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22koniocellular%20layer%20of%20dorsal%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D"
+"papers": 34,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22koniocellular%20layer%20of%20dorsal%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22koniocellular%20layer%20of%20the%20dorsal%20nucleus%20of%20the%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22koniocellular%20layers%22%5BTitle/Abstract%5D%20OR%20%22koniocellular%20layer%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Magnocellular layer of dorsal nucleus of lateral geniculate body",
@@ -3850,10 +4137,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"magnocellular layer of dorsal nucleus of lateral geniculate body"
+"magnocellular layer of dorsal nucleus of lateral geniculate body",
+"magnocellular layer of the dorsal nucleus of the lateral geniculate body",
+"magnocellular layers of the lateral geniculate",
+"magnocellular lgn"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20layer%20of%20dorsal%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D"
+"papers": 24,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20layer%20of%20dorsal%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20layer%20of%20the%20dorsal%20nucleus%20of%20the%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20layers%20of%20the%20lateral%20geniculate%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20lgn%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Parvocellular layer of dorsal nucleus of lateral geniculate body",
@@ -3862,10 +4152,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"parvocellular layer of dorsal nucleus of lateral geniculate body"
+"parvocellular layer of dorsal nucleus of lateral geniculate body",
+"parvocellular layer of the dorsal nucleus of the lateral geniculate body",
+"parvocellular layers of the lateral geniculate",
+"parvocellular lgn"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20layer%20of%20dorsal%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D"
+"papers": 24,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22parvocellular%20layer%20of%20dorsal%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20layer%20of%20the%20dorsal%20nucleus%20of%20the%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20layers%20of%20the%20lateral%20geniculate%22%5BTitle/Abstract%5D%20OR%20%22parvocellular%20lgn%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral nucleus of lateral geniculate body",
@@ -3874,10 +4167,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"ventral nucleus of lateral geniculate body"
+"ventral nucleus of lateral geniculate body",
+"ventral nucleus of the lateral geniculate body",
+"ventral lateral geniculate nucleus",
+"ventral lateral geniculate"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D"
+"papers": 402,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22ventral%20nucleus%20of%20the%20lateral%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22ventral%20lateral%20geniculate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventral%20lateral%20geniculate%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Intergeniculate leaf",
@@ -3915,10 +4211,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"ventral nucleus of medial geniculate body"
+"ventral nucleus of medial geniculate body",
+"ventral nucleus of the medial geniculate body",
+"ventral medial geniculate"
 ],
-"papers": 1,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20medial%20geniculate%20body%22%5BTitle/Abstract%5D"
+"papers": 37,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20nucleus%20of%20medial%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22ventral%20nucleus%20of%20the%20medial%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22ventral%20medial%20geniculate%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal nucleus of medial geniculate body",
@@ -3927,10 +4225,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"dorsal nucleus of medial geniculate body"
+"dorsal nucleus of medial geniculate body",
+"dorsal nucleus of the medial geniculate body",
+"dorsal medial geniculate"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20medial%20geniculate%20body%22%5BTitle/Abstract%5D"
+"papers": 8,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20medial%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20nucleus%20of%20the%20medial%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20medial%20geniculate%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Magnocellular nucleus of medial geniculate body",
@@ -3939,10 +4239,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"magnocellular nucleus of medial geniculate body"
+"magnocellular nucleus of medial geniculate body",
+"magnocellular nucleus of the medial geniculate body"
 ],
 "papers": 1,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20nucleus%20of%20medial%20geniculate%20body%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22magnocellular%20nucleus%20of%20medial%20geniculate%20body%22%5BTitle/Abstract%5D%20OR%20%22magnocellular%20nucleus%20of%20the%20medial%20geniculate%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Hypothalamus",
@@ -3999,10 +4300,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"interstitial nuclei of anterior hypothalamus"
+"interstitial nuclei of anterior hypothalamus",
+"interstitial nuclei of the anterior hypothalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20nuclei%20of%20anterior%20hypothalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22interstitial%20nuclei%20of%20anterior%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22interstitial%20nuclei%20of%20the%20anterior%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral preoptic nucleus",
@@ -4013,8 +4315,8 @@
 "terms": [
 "lateral preoptic nucleus"
 ],
-"papers": 28,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22lateral%20preoptic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 34,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20preoptic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial preoptic nucleus",
@@ -4025,8 +4327,8 @@
 "terms": [
 "medial preoptic nucleus"
 ],
-"papers": 434,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22medial%20preoptic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 787,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20preoptic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Median preoptic nucleus",
@@ -4037,8 +4339,8 @@
 "terms": [
 "median preoptic nucleus"
 ],
-"papers": 314,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22median%20preoptic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 552,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22median%20preoptic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Nucleus paraventricularis hypothalami",
@@ -4063,8 +4365,8 @@
 "terms": [
 "periventricular preoptic nucleus"
 ],
-"papers": 38,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22periventricular%20preoptic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 62,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22periventricular%20preoptic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Suprachiasmatic nucleus",
@@ -4075,8 +4377,8 @@
 "terms": [
 "suprachiasmatic nucleus"
 ],
-"papers": 2885,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22suprachiasmatic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 6562,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22suprachiasmatic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Supra-optic nucleus",
@@ -4098,10 +4400,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"dorsolateral part of supraoptic nucleus"
+"dorsolateral part of supraoptic nucleus",
+"dorsolateral part of the supraoptic nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22dorsolateral%20part%20of%20supraoptic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsolateral%20part%20of%20supraoptic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsolateral%20part%20of%20the%20supraoptic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsomedial part of supraoptic nucleus",
@@ -4110,10 +4413,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"dorsomedial part of supraoptic nucleus"
+"dorsomedial part of supraoptic nucleus",
+"dorsomedial part of the supraoptic nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22dorsomedial%20part%20of%20supraoptic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20part%20of%20supraoptic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20part%20of%20the%20supraoptic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventromedial part of supraoptic nucleus",
@@ -4122,10 +4426,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"ventromedial part of supraoptic nucleus"
+"ventromedial part of supraoptic nucleus",
+"ventromedial part of the supraoptic nucleus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22ventromedial%20part%20of%20supraoptic%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventromedial%20part%20of%20supraoptic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventromedial%20part%20of%20the%20supraoptic%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsal hypothalamic area",
@@ -4158,10 +4463,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"nucleus of ansa lenticularis"
+"nucleus of ansa lenticularis",
+"nucleus of the ansa lenticularis"
 ],
 "papers": 1,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22nucleus%20of%20ansa%20lenticularis%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22nucleus%20of%20ansa%20lenticularis%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20ansa%20lenticularis%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Intermediate hypothalamic region",
@@ -4182,10 +4488,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"dorsal nucleus of hypothalamus"
+"dorsal nucleus of hypothalamus",
+"dorsal hypothalamic nucleus",
+"dorsal nucleus of the hypothalamus"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"papers": 18,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsal%20nucleus%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Dorsomedial nucleus of hypothalamus",
@@ -4194,10 +4502,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"dorsomedial nucleus of hypothalamus"
+"dorsomedial nucleus of hypothalamus",
+"dorsomedial hypothalamic nucleus",
+"dorsomedial nucleus of the hypothalamus"
 ],
-"papers": 6,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"papers": 525,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsomedial%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22dorsomedial%20nucleus%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Arcuate nucleus",
@@ -4230,10 +4540,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"posterior periventricular nucleus of hypothalamus"
+"posterior periventricular nucleus of hypothalamus",
+"posterior periventricular hypothalamic nucleus",
+"posterior periventricular nucleus of the hypothalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20periventricular%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20periventricular%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20periventricular%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20periventricular%20nucleus%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Retrochiasmatic area",
@@ -4266,10 +4578,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"ventromedial nucleus of hypothalamus"
+"ventromedial nucleus of hypothalamus",
+"ventromedial hypothalamic nucleus",
+"ventromedial nucleus of the hypothalamus"
 ],
-"papers": 42,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventromedial%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"papers": 1538,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventromedial%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22ventromedial%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22ventromedial%20nucleus%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral hypothalamic area",
@@ -4305,8 +4619,8 @@
 "terms": [
 "tuberomammillary nucleus"
 ],
-"papers": 265,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22tuberomammillary%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 390,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tuberomammillary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Posterior hypothalamic area",
@@ -4329,8 +4643,8 @@
 "terms": [
 "dorsal premammillary nucleus"
 ],
-"papers": 60,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22dorsal%20premammillary%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 73,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22dorsal%20premammillary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral nucleus of mammillary body",
@@ -4339,10 +4653,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"lateral nucleus of mammillary body"
+"lateral nucleus of mammillary body",
+"lateral mammillary nucleus",
+"lateral nucleus of the mammillary body"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22lateral%20nucleus%20of%20mammillary%20body%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 97,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20nucleus%20of%20mammillary%20body%22%5BTitle/Abstract%5D%20OR%20%22lateral%20mammillary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20nucleus%20of%20the%20mammillary%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial nucleus of mammillary body",
@@ -4351,10 +4667,12 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"medial nucleus of mammillary body"
+"medial nucleus of mammillary body",
+"medial mammillary nucleus",
+"medial nucleus of the mammillary body"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22medial%20nucleus%20of%20mammillary%20body%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 143,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20nucleus%20of%20mammillary%20body%22%5BTitle/Abstract%5D%20OR%20%22medial%20mammillary%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22medial%20nucleus%20of%20the%20mammillary%20body%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Supramammillary nucleus",
@@ -4365,8 +4683,8 @@
 "terms": [
 "supramammillary nucleus"
 ],
-"papers": 172,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22supramammillary%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 282,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22supramammillary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Ventral premammillary nucleus",
@@ -4377,8 +4695,8 @@
 "terms": [
 "ventral premammillary nucleus"
 ],
-"papers": 102,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22ventral%20premammillary%20nucleus%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 118,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22ventral%20premammillary%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Posterior nucleus of hypothalamus",
@@ -4389,10 +4707,11 @@
 "terms": [
 "posterior nucleus of hypothalamus",
 "posterior hypothalamic nucleus",
-"posterior hypothalamus"
+"posterior hypothalamus",
+"posterior nucleus of the hypothalamus"
 ],
 "papers": 1673,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20hypothalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22posterior%20nucleus%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20hypothalamic%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22posterior%20nucleus%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Vascular organ of lamina terminalis",
@@ -4401,10 +4720,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"vascular organ of lamina terminalis"
+"vascular organ of lamina terminalis",
+"vascular organ of the lamina terminalis",
+"organum vasculosum of the lamina terminalis",
+"organum vasculosum laminae terminalis"
 ],
-"papers": 4,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22vascular%20organ%20of%20lamina%20terminalis%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 432,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22vascular%20organ%20of%20lamina%20terminalis%22%5BTitle/Abstract%5D%20OR%20%22vascular%20organ%20of%20the%20lamina%20terminalis%22%5BTitle/Abstract%5D%20OR%20%22organum%20vasculosum%20of%20the%20lamina%20terminalis%22%5BTitle/Abstract%5D%20OR%20%22organum%20vasculosum%20laminae%20terminalis%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Zones of hypothalamus",
@@ -4413,10 +4735,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"zones of hypothalamus"
+"zones of hypothalamus",
+"zones of the hypothalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22zones%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22zones%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22zones%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Periventricular zone of hypothalamus",
@@ -4425,10 +4748,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"periventricular zone of hypothalamus"
+"periventricular zone of hypothalamus",
+"periventricular zone of the hypothalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22periventricular%20zone%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22periventricular%20zone%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22periventricular%20zone%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial zone of hypothalamus",
@@ -4437,10 +4761,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"medial zone of hypothalamus"
+"medial zone of hypothalamus",
+"medial zone of the hypothalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20zone%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20zone%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22medial%20zone%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lateral zone of hypothalamus",
@@ -4449,10 +4774,11 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"lateral zone of hypothalamus"
+"lateral zone of hypothalamus",
+"lateral zone of the hypothalamus"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20zone%20of%20hypothalamus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20zone%20of%20hypothalamus%22%5BTitle/Abstract%5D%20OR%20%22lateral%20zone%20of%20the%20hypothalamus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Neurohypophysis",
@@ -4473,10 +4799,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"infundibulum of neurohypophysis"
+"infundibulum of neurohypophysis",
+"infundibulum of the neurohypophysis",
+"pituitary stalk",
+"infundibular stalk"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22infundibulum%20of%20neurohypophysis%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 2434,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22infundibulum%20of%20neurohypophysis%22%5BTitle/Abstract%5D%20OR%20%22infundibulum%20of%20the%20neurohypophysis%22%5BTitle/Abstract%5D%20OR%20%22pituitary%20stalk%22%5BTitle/Abstract%5D%20OR%20%22infundibular%20stalk%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Neural lobe of neurohypophysis",
@@ -4485,10 +4814,13 @@
 "region": "Diencephalon",
 "source": "fcat",
 "terms": [
-"neural lobe of neurohypophysis"
+"neural lobe of neurohypophysis",
+"neural lobe of the neurohypophysis",
+"posterior pituitary",
+"neural lobe of the pituitary"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22neural%20lobe%20of%20neurohypophysis%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
+"papers": 1094,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22neural%20lobe%20of%20neurohypophysis%22%5BTitle/Abstract%5D%20OR%20%22neural%20lobe%20of%20the%20neurohypophysis%22%5BTitle/Abstract%5D%20OR%20%22posterior%20pituitary%22%5BTitle/Abstract%5D%20OR%20%22neural%20lobe%20of%20the%20pituitary%22%5BTitle/Abstract%5D%29%20AND%20hypothalam%2A%5BTitle/Abstract%5D"
 },
 {
 "name": "Telencephalon",
@@ -4499,7 +4831,7 @@
 "terms": [
 "telencephalon"
 ],
-"papers": 6260,
+"papers": 6261,
 "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22telencephalon%22%5BTitle/Abstract%5D"
 },
 {
@@ -4668,10 +5000,11 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"nucleus of lateral olfactory tract"
+"nucleus of lateral olfactory tract",
+"nucleus of the lateral olfactory tract"
 ],
-"papers": 1,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20lateral%20olfactory%20tract%22%5BTitle/Abstract%5D"
+"papers": 125,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20lateral%20olfactory%20tract%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20lateral%20olfactory%20tract%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Periamygdaloid cortex",
@@ -4789,10 +5122,11 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"horizontal limb of diagonal band"
+"horizontal limb of diagonal band",
+"horizontal limb of the diagonal band"
 ],
-"papers": 11,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22horizontal%20limb%20of%20diagonal%20band%22%5BTitle/Abstract%5D"
+"papers": 244,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22horizontal%20limb%20of%20diagonal%20band%22%5BTitle/Abstract%5D%20OR%20%22horizontal%20limb%20of%20the%20diagonal%20band%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Vertical limb of diagonal band",
@@ -4801,13 +5135,14 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"vertical limb of diagonal band"
+"vertical limb of diagonal band",
+"vertical limb of the diagonal band"
 ],
 "atlas_keys": [
 "julich:BasalForebrain-Ch-123"
 ],
-"papers": 15,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22vertical%20limb%20of%20diagonal%20band%22%5BTitle/Abstract%5D"
+"papers": 252,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22vertical%20limb%20of%20diagonal%20band%22%5BTitle/Abstract%5D%20OR%20%22vertical%20limb%20of%20the%20diagonal%20band%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Nucleus of diagonal band",
@@ -4816,10 +5151,11 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"nucleus of diagonal band"
+"nucleus of diagonal band",
+"nucleus of the diagonal band"
 ],
-"papers": 27,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20diagonal%20band%22%5BTitle/Abstract%5D"
+"papers": 345,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22nucleus%20of%20diagonal%20band%22%5BTitle/Abstract%5D%20OR%20%22nucleus%20of%20the%20diagonal%20band%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Innominate substance",
@@ -4841,10 +5177,12 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"olfactory islets"
+"olfactory islets",
+"islands of calleja",
+"islets of calleja"
 ],
-"papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22olfactory%20islets%22%5BTitle/Abstract%5D"
+"papers": 290,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22olfactory%20islets%22%5BTitle/Abstract%5D%20OR%20%22islands%20of%20calleja%22%5BTitle/Abstract%5D%20OR%20%22islets%20of%20calleja%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Olfactory bulb",
@@ -4981,13 +5319,14 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"lateral part of nucleus accumbens"
+"lateral part of nucleus accumbens",
+"lateral part of the nucleus accumbens"
 ],
 "atlas_keys": [
 "julich:VentralStriatum-AcbL"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20nucleus%20accumbens%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22lateral%20part%20of%20nucleus%20accumbens%22%5BTitle/Abstract%5D%20OR%20%22lateral%20part%20of%20the%20nucleus%20accumbens%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Medial part of nucleus accumbens",
@@ -4996,13 +5335,14 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"medial part of nucleus accumbens"
+"medial part of nucleus accumbens",
+"medial part of the nucleus accumbens"
 ],
 "atlas_keys": [
 "julich:VentralStriatum-AcbM"
 ],
 "papers": 0,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20part%20of%20nucleus%20accumbens%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22medial%20part%20of%20nucleus%20accumbens%22%5BTitle/Abstract%5D%20OR%20%22medial%20part%20of%20the%20nucleus%20accumbens%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Septal area",
@@ -5127,10 +5467,11 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"head of caudate nucleus"
+"head of caudate nucleus",
+"head of the caudate nucleus"
 ],
-"papers": 91,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22head%20of%20caudate%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 583,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22head%20of%20caudate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22head%20of%20the%20caudate%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Body of caudate nucleus",
@@ -5139,10 +5480,11 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"body of caudate nucleus"
+"body of caudate nucleus",
+"body of the caudate nucleus"
 ],
 "papers": 7,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22body%20of%20caudate%20nucleus%22%5BTitle/Abstract%5D"
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22body%20of%20caudate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22body%20of%20the%20caudate%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Tail of caudate nucleus",
@@ -5151,10 +5493,11 @@
 "region": "Basal forebrain / basal ganglia",
 "source": "fcat",
 "terms": [
-"tail of caudate nucleus"
+"tail of caudate nucleus",
+"tail of the caudate nucleus"
 ],
-"papers": 2,
-"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tail%20of%20caudate%20nucleus%22%5BTitle/Abstract%5D"
+"papers": 51,
+"pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22tail%20of%20caudate%20nucleus%22%5BTitle/Abstract%5D%20OR%20%22tail%20of%20the%20caudate%20nucleus%22%5BTitle/Abstract%5D"
 },
 {
 "name": "Lentiform nucleus",
