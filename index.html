@@ -7,10 +7,37 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Terra Incognita</h1>
-    <p class="tagline">Explore the human brain in 3D. Hover or click anywhere to see which area you're probably in.</p>
+  <header class="header-row">
+    <div>
+      <h1>Terra Incognita</h1>
+      <p class="tagline">Explore the human brain in 3D. <span class="only-mouse">Hover or click</span><span class="only-touch">Tap</span> anywhere to see which area you're probably in.</p>
+    </div>
+    <button id="help-open" aria-haspopup="dialog">How to use</button>
   </header>
+  <dialog id="help" aria-labelledby="help-title">
+    <h2 id="help-title">How to use Terra Incognita</h2>
+    <p class="muted">An interactive map of the human brain: 227 cortical areas and 35 deep (subcortical) structures, each drawn from real brain scans.</p>
+    <h3>Find out where you are</h3>
+    <ul>
+      <li><span class="only-mouse">Move the pointer over a slice</span><span class="only-touch">Tap a slice</span> to see which area is there, what it does, and how likely it is to be that area.</li>
+      <li>The percentage is a probability: brains differ, so the same spot can belong to different areas in different people.</li>
+    </ul>
+    <h3>Move around</h3>
+    <ul>
+      <li><span class="only-mouse">Click</span><span class="only-touch">Tap</span> a slice to move the other slices to that point.<span class="only-mouse"> Scroll over a slice to step through the brain.</span></li>
+      <li>In the 3D view, drag to rotate and <span class="only-mouse">scroll</span><span class="only-touch">pinch</span> to zoom.</li>
+      <li>Untick <b>Julich-Brain (cortex)</b> to see the deep structures inside the 3D brain.</li>
+    </ul>
+    <h3>Search</h3>
+    <ul><li>Type a name (for example "habenula", "area 44" or "V1") and pick it from the list to fly to it and highlight it.</li></ul>
+    <h3>The dark matter</h3>
+    <ul>
+      <li>Anatomists name over 400 structures deep in the brain, but only a small share have ever been mapped in 3D. The <b>Dark matter</b> tab lists them all, least studied first.</li>
+      <li><b>Colour by: How well studied</b> recolours the mapped structures by how many research papers mention them: pink means few, blue means many.</li>
+    </ul>
+    <p class="muted small">Descriptions are short summaries for orientation, not medical advice.</p>
+    <div class="actions"><button id="help-close" autofocus>Start exploring</button></div>
+  </dialog>
   <main>
     <aside id="sidebar">
       <section>
@@ -54,7 +81,7 @@
       </div>
       <div id="tab-here" aria-live="polite">
         <div id="info-coords"></div>
-        <div id="info-body"><p class="muted">Move the pointer over a slice, or click in any view.</p></div>
+        <div id="info-body"><p class="muted"><span class="only-mouse">Move the pointer over a slice, or click in any view.</span><span class="only-touch">Tap a slice to see what is there.</span></p></div>
       </div>
       <div id="tab-dark" hidden>
         <div id="dark-summary"></div>
@@ -75,6 +102,7 @@
     Background: MNI152 2009 template. Viewer: <a href="https://github.com/niivue/niivue">NiiVue</a>.
     Descriptions are short summaries for orientation, not medical advice.
   </footer>
+  <script type="module" src="help.js"></script>
   <script type="module" src="app.js"></script>
 </body>
 </html>

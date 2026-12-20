@@ -38,10 +38,14 @@ footer a { color:var(--accent); }
 @media (max-width: 800px) {
   html, body { height:auto; }
   main { flex-direction:column; flex:none; }
-  #viewer-wrap { height:65vh; flex:none; }
-  #sidebar { width:auto; max-height:38vh; border-right:none; border-bottom:1px solid var(--border); }
-  #structure-list { max-height:20vh; }
-  #info { width:auto; border-left:none; border-top:1px solid var(--border); }
+  /* On phones: brain first, then what you tapped, then the controls. */
+  #viewer-wrap { order:1; height:56vh; flex:none; }
+  #info { order:2; width:auto; max-height:none; border-left:none; border-top:1px solid var(--border); }
+  #sidebar { order:3; width:auto; max-height:none; overflow:visible; border-right:none; border-top:1px solid var(--border); }
+  #structure-list { max-height:30vh; }
+  #gl { touch-action:none; }
+  button { padding:8px 11px; }
+  .row input[type=checkbox] { width:18px; height:18px; }
 }
 #structure-list .atlas-head { font-weight:700; cursor:default; padding-top:10px; color:var(--accent); }
 #structure-list .atlas-head:hover { background:none; }
@@ -68,3 +72,15 @@ footer a { color:var(--accent); }
 .dm-bar { height:4px; border-radius:2px; background:#2a2f3a; margin-top:4px; }
 .dm-bar > span { display:block; height:100%; border-radius:2px; }
 #info a { color:var(--accent); }
+
+.header-row { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+#help-open { flex:none; }
+dialog#help { max-width:560px; width:calc(100% - 32px); background:var(--panel); color:var(--text); border:1px solid var(--border); border-radius:10px; padding:18px 20px; }
+dialog#help::backdrop { background:rgba(0,0,0,.6); }
+dialog#help h2 { margin:0 0 8px; font-size:18px; }
+dialog#help h3 { margin:14px 0 4px; font-size:14px; }
+dialog#help ul { margin:0; padding-left:18px; }
+dialog#help li { margin:3px 0; }
+dialog#help .actions { margin-top:16px; text-align:right; }
+.only-touch { display:none; }
+@media (pointer: coarse) { .only-touch { display:inline; } .only-mouse { display:none; } }

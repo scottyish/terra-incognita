@@ -216,13 +216,32 @@ function showInfo(mm) {
 nv.onLocationChange = (data) => showInfo(data.mm);
 
 const canvas = document.getElementById("gl");
-canvas.addEventListener("mousemove", (e) => {
+function mmAt(clientX, clientY) {
   const rect = canvas.getBoundingClientRect();
   const dpr = nv.uiData?.dpr || window.devicePixelRatio || 1;
   try {
-    const mm = nv.screenXY2mm((e.clientX - rect.left) * dpr, (e.clientY - rect.top) * dpr);
-    if (mm && mm[3] >= 0) showInfo([mm[0], mm[1], mm[2]]);
-  } catch (_) { /* 3D tile: click instead */ }
+    const mm = nv.screenXY2mm((clientX - rect.left) * dpr, (clientY - rect.top) * dpr);
+    if (mm && mm[3] >= 0) return [mm[0], mm[1], mm[2]];
+  } catch (_) { /* 3D tile */ }
+  return null;
+}
+canvas.addEventListener("mousemove", (e) => {
+  const mm = mmAt(e.clientX, e.clientY);
+  if (mm) showInfo(mm);
+});
+// Touch screens have no hover: a short one-finger tap on a slice shows that spot and moves the slices there.
+let tapStart = null;
+canvas.addEventListener("touchstart", (e) => {
+  tapStart = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() } : null;
+}, { passive: true });
+canvas.addEventListener("touchend", (e) => {
+  const t = e.changedTouches[0];
+  if (!tapStart || !t || Date.now() - tapStart.t > 400 || Math.hypot(t.clientX - tapStart.x, t.clientY - tapStart.y) > 10) return;
+  const mm = mmAt(t.clientX, t.clientY);
+  if (!mm) return;
+  nv.scene.crosshairPos = nv.mm2frac(mm);
+  nv.drawScene();
+  showInfo(mm);
 });
 
 // ---------- sidebar ----------
@@ -358,3 +377,4 @@ function renderDark() {
 }
 onlyUnmapped.addEventListener("change", renderDark);
 renderDark();
+
