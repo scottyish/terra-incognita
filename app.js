@@ -20,7 +20,7 @@ const el = (tag, cls, text) => {
 };
 
 // ---------- load data ----------
-const [mMeta, mInfo, mBuf, jMeta, jFam, jBuf, dark] = await Promise.all([
+const [mMeta, mInfo, mBuf, jMeta, jFam, jBuf, dark, ageing] = await Promise.all([
   getJSON("data/subcortex_meta.json"),
   getJSON("data/structures.json"),
   getGz("data/subcortex_prob.bin.gz"),
@@ -28,6 +28,7 @@ const [mMeta, mInfo, mBuf, jMeta, jFam, jBuf, dark] = await Promise.all([
   getJSON("data/julich_families.json"),
   getGz("data/julich_prob.bin.gz"),
   getJSON("data/darkmatter.json"),
+  getJSON("data/age/ageing.json"),
 ]);
 // Dark matter: paper counts per catalogue structure, and per atlas label key.
 const darkByKey = new Map();
@@ -45,8 +46,8 @@ const families = jFam.families.map(([re, group, summary]) => ({ re: new RegExp(r
 
 // Each atlas: its labels (with key, displayName, group, summary, colour) and a probability lookup.
 function makeAtlas({ id, short, meta, data, describe, colourKey }) {
-  const [nx, ny, nz] = meta.crop_shape;
-  const plane = nx * ny * nz;
+  // The probability grid can be swapped (MASSP age groups), so crop and data live in `cur`.
+  const cur = { lo: meta.crop_lo, shape: meta.crop_shape, data };
   const A = meta.affine;
   const byIndex = new Map();
   const keys = [...new Set(meta.labels.map(colourKey))];
@@ -65,17 +66,19 @@ function makeAtlas({ id, short, meta, data, describe, colourKey }) {
   }
   function lookup(mm) {
     const v = [0, 1, 2].map((r) => Math.round((mm[r] - A[r][3]) / A[r][r]));
-    const i = v[0] - meta.crop_lo[0], j = v[1] - meta.crop_lo[1], k = v[2] - meta.crop_lo[2];
+    const [nx, ny, nz] = cur.shape, plane = nx * ny * nz;
+    const i = v[0] - cur.lo[0], j = v[1] - cur.lo[1], k = v[2] - cur.lo[2];
     if (i < 0 || j < 0 || k < 0 || i >= nx || j >= ny || k >= nz) return [];
     const o = (i * ny + j) * nz + k;
     const out = [];
     for (const [lp, pp] of [[0, 1], [2, 3]]) {
-      const lab = data[lp * plane + o], pct = data[pp * plane + o];
+      const lab = cur.data[lp * plane + o], pct = cur.data[pp * plane + o];
       if (lab && pct) out.push({ label: byIndex.get(lab), pct });
     }
     return out;
   }
-  return { id, short, meta, labels: meta.labels, lookup };
+  const setData = (lo, shape, d) => Object.assign(cur, { lo, shape, data: d });
+  return { id, short, meta, labels: meta.labels, lookup, setData };
 }
 
 const massp = makeAtlas({
@@ -107,6 +110,7 @@ const nv = new Niivue({
   multiplanarLayout: MULTIPLANAR_TYPE.GRID,
   isOrientCube: true,
   clipPlaneColor: [0, 0, 0, 0],
+  meshThicknessOn2D: 3, // dark matter dots: show only those within 3 mm of a slice
 });
 await nv.attachTo("gl");
 await nv.loadVolumes([
@@ -188,12 +192,14 @@ function showInfo(mm) {
   lastMM = mm; scheduleHash();
   document.getElementById("share-link").hidden = false;
   const hits = hitsAt(mm);
-  const key = hits.map((h) => h.label.key + h.label.hemi + h.pct).join(",");
+  const dot = nearestDot(mm, 3);
+  const key = hits.map((h) => h.label.key + h.label.hemi + h.pct).join(",") + "|" + (dot ? dot.d.name : "") + "|" + ageId;
   if (key === lastKey) return;
   lastKey = key;
   infoBody.innerHTML = "";
+  if (dot) infoBody.append(dotInfo(dot.d));
   if (!hits.length) {
-    infoBody.append(el("p", "muted", "No mapped area at this spot."));
+    if (!dot) infoBody.append(el("p", "muted", "No mapped area at this spot."));
     return;
   }
   const top = hits[0];
@@ -205,6 +211,7 @@ function showInfo(mm) {
   const bar = el("div", "bar"); const fill = el("span"); fill.style.width = top.pct + "%"; bar.append(fill);
   infoBody.append(bar, el("div", "muted small", `${top.atlas.short}: share of the atlas brains in which this spot belonged to this area.`));
   if (top.label.summary) infoBody.append(el("p", "", top.label.summary));
+  if (top.atlas.id === "massp") infoBody.append(ageSizes(top.label));
   const dm = darkByKey.get(top.label.key);
   if (dm && dm.papers != null) {
     const p = el("p", "small");
@@ -239,9 +246,12 @@ function hideTip() { hoverTip.hidden = true; }
 canvas.addEventListener("mousemove", (e) => {
   const mm = mmAt(e.clientX, e.clientY);
   const hits = mm ? hitsAt(mm) : [];
-  if (!hits.length) return hideTip();
-  const h = hits[0];
-  hoverTip.replaceChildren(el("b", "", h.label.displayName), el("span", "", ` ${h.pct}%`));
+  const dot = mm ? nearestDot(mm, 2.5) : null;
+  if (dot) hoverTip.replaceChildren(el("b", "", dot.d.name), el("span", "", " approx. position, no 3D map"));
+  else if (hits.length) {
+    const h = hits[0];
+    hoverTip.replaceChildren(el("b", "", h.label.displayName), el("span", "", ` ${h.pct}%`));
+  } else return hideTip();
   hoverTip.hidden = false;
   const r = wrap.getBoundingClientRect();
   let x = e.clientX - r.left + 14, y = e.clientY - r.top + 14;
@@ -380,7 +390,7 @@ function renderDark() {
     cnt.addEventListener("click", (e) => e.stopPropagation());
     top.append(cnt);
     const meta = el("div", "dm-meta");
-    meta.append(el("span", "badge " + (mappedKey ? "map" : "nomap"), mappedKey ? "3D map" : "No MRI map yet"));
+    meta.append(el("span", "badge " + (mappedKey ? "map" : "nomap"), mappedKey ? "3D map" : d.approx_mm ? "No MRI map yet, dot" : "No MRI map yet"));
     if (d.region) meta.append(el("span", "", d.region));
     const bar = el("div", "dm-bar"); const fill = el("span");
     const t = Math.min(1, Math.log10(d.papers + 1) / LOG_MAX);
@@ -393,6 +403,14 @@ function renderDark() {
         selected = l.key; refreshLayers(); renderList(); moveTo(l);
         document.querySelector('.tabs button[data-tab="here"]').click();
       });
+    } else if (d.approx_mm) {
+      li.classList.add("mapped");
+      li.addEventListener("click", () => {
+        setDots(true);
+        const p = d.approx_mm[0];
+        nv.scene.crosshairPos = nv.mm2frac(p); nv.drawScene(); lastKey = null; showInfo(p);
+        document.querySelector('.tabs button[data-tab="here"]').click();
+      });
     }
     darkList.append(li);
   }
@@ -400,6 +418,112 @@ function renderDark() {
 onlyUnmapped.addEventListener("change", renderDark);
 renderDark();
 
+
+// ---------- dark matter dots ----------
+// Unmapped structures shown as small spheres at approximate positions (tools/place_darkmatter.py).
+const dots = dark.structures.filter((d) => d.approx_mm && !d.atlas_keys?.length);
+const dotPoints = dots.flatMap((d) => d.approx_mm.map((p) => ({ d, p })));
+{
+  const R = [], G = [], B = [], A = [], I = [];
+  for (let i = 0; i <= 255; i++) {
+    const c = studiedColour(10 ** (i / 255 * LOG_MAX) - 1);
+    R.push(c[0]); G.push(c[1]); B.push(c[2]); A.push(255); I.push(i);
+  }
+  nv.addColormap("darkmatter", { R, G, B, A, I });
+}
+var dotsOn = false; // var: read by showInfo, which can run before this point
+function nearestDot(mm, maxDist) {
+  if (!dotsOn) return null;
+  let best = null;
+  for (const q of dotPoints) {
+    const dist = Math.hypot(q.p[0] - mm[0], q.p[1] - mm[1], q.p[2] - mm[2]);
+    if (dist <= maxDist && (!best || dist < best.dist)) best = { ...q, dist };
+  }
+  return best;
+}
+function dotInfo(d) {
+  const box = el("div", "dot-info");
+  box.append(el("h2", "", d.name), el("div", "group-name", `${d.region} · no 3D map yet`));
+  box.append(el("p", "small muted", `Approximate position only: placed near the ${d.approx_near}, not measured. No MRI atlas maps this structure yet.`));
+  const p = el("p", "small");
+  const link = el("a", "", `${d.papers.toLocaleString()} PubMed papers`);
+  link.href = d.pubmed_url; link.target = "_blank"; link.rel = "noopener";
+  p.append("How well studied: ", link, " mention it by name.");
+  box.append(p);
+  return box;
+}
+const dotsBox = document.getElementById("toggle-dots");
+function setDots(on) {
+  dotsOn = on; dotsBox.checked = on;
+  if (on) {
+    nv.loadConnectome({
+      name: "dark matter", nodeColormap: "darkmatter", nodeMinColor: 0, nodeMaxColor: LOG_MAX, nodeScale: 1.1,
+      showLegend: false, edges: [],
+      nodes: dotPoints.map(({ d, p }) => ({ name: d.name, x: p[0], y: p[1], z: p[2],
+        colorValue: Math.min(LOG_MAX, Math.log10(d.papers + 1)), sizeValue: 1 })),
+    });
+  } else { nv.meshes = []; nv.drawScene(); }
+  lastKey = null; if (lastMM) showInfo(lastMM);
+  scheduleHash();
+}
+dotsBox.addEventListener("change", () => setDots(dotsBox.checked));
+document.getElementById("colour-buttons").addEventListener("click", (e) => {
+  if (e.target.closest("button")?.dataset.mode === "dark" && !dotsOn) setDots(true);
+});
+
+// ---------- ageing ----------
+// MASSP 2.0 also comes as separate atlases for three age groups. The slider swaps the
+// subcortex layer and its probabilities to that group's version.
+const AGES = [{ id: "all", name: "All ages", text: "All ages (18-80, 97 people)." },
+  ...ageing.groups.map((g) => ({ ...g, text: `Ages ${g.name} (${g.n} people).` }))];
+var ageId = "all"; // var: read by showInfo, which can run before this point
+const ageCache = new Map();
+const lifespan = { labels: nv.volumes[layer.massp].img.slice(), lo: mMeta.crop_lo, shape: mMeta.crop_shape, data: new Uint8Array(mBuf) };
+async function loadAge(id) {
+  if (id === "all") return lifespan;
+  if (!ageCache.has(id)) {
+    const g = ageing.groups.find((x) => x.id === id);
+    ageCache.set(id, Promise.all([getGz(`data/age/${id}_labels.bin.gz`), getGz(`data/age/${id}_prob.bin.gz`)])
+      .then(([lab, prob]) => ({ labels: new Uint8Array(lab), lo: g.crop_lo, shape: g.crop_shape, data: new Uint8Array(prob) })));
+  }
+  return ageCache.get(id);
+}
+const ageInput = document.getElementById("age");
+const ageLabel = document.getElementById("age-label");
+async function setAge(id) {
+  const k = Math.max(0, AGES.findIndex((a) => a.id === id));
+  ageId = AGES[k].id; ageInput.value = k;
+  ageLabel.textContent = AGES[k].text + (ageId === "all" ? "" : " Loading...");
+  const d = await loadAge(ageId);
+  if (AGES[ageInput.value].id !== ageId) return; // the slider moved on while loading
+  nv.volumes[layer.massp].img.set(d.labels);
+  massp.setData(d.lo, d.shape, d.data);
+  ageLabel.textContent = AGES[k].text;
+  nv.updateGLVolume();
+  lastKey = null;
+  if (lastMM) showInfo(lastMM);
+  scheduleHash();
+}
+ageInput.addEventListener("input", () => setAge(AGES[ageInput.value].id));
+
+function ageSizes(label) {
+  const v = ageing.volume_mm3[String(label.index)];
+  const box = el("div", "age-sizes");
+  if (!v || label.acronym === "vent") return box;
+  const rows = ageing.groups.map((g) => [g, v[g.id]]);
+  const max = Math.max(...rows.map((r) => r[1]));
+  box.append(el("div", "small muted", "Size by age group (expected volume)"));
+  for (const [g, mm3] of rows) {
+    const row = el("div", "age-row" + (g.id === ageId ? " current" : ""));
+    const bar = el("div", "age-bar"); const fill = el("span"); fill.style.width = (mm3 / max * 100) + "%"; bar.append(fill);
+    row.append(el("span", "", g.name), bar, el("span", "", `${mm3 >= 1000 ? (mm3 / 1000).toFixed(1) + " cm³" : Math.round(mm3) + " mm³"}`));
+    box.append(row);
+  }
+  const first = rows[0][1], last = rows[rows.length - 1][1];
+  const ch = Math.round((last - first) / first * 100);
+  box.append(el("div", "small muted", `${ch > 0 ? "+" : ""}${ch}% from ages 18-40 to 61-80. Measured after each scan is warped to a standard brain, so this shows changes in shape and position more than true shrinkage. Different people in each age group.`));
+  return box;
+}
 
 // ---------- shareable links ----------
 // The address keeps the red cross, selected structure, view, colour mode and layers, e.g.
@@ -419,6 +543,8 @@ function writeHash() {
   if (colourMode !== "atlas") p.set("colour", colourMode);
   if (!layerOn.julich) p.set("cortex", "0");
   if (!layerOn.massp) p.set("subcortex", "0");
+  if (ageId !== "all") p.set("age", ageId);
+  if (dotsOn) p.set("dots", "1");
   const h = p.toString().replace(/%2C/g, ",").replace(/%3A/g, ":");
   history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
 }
@@ -433,6 +559,8 @@ function applyHash() {
     const want = p.get(param) !== "0";
     if (box.checked !== want) { box.checked = want; box.dispatchEvent(new Event("change")); }
   }
+  if ((p.get("age") || "all") !== ageId) setAge(p.get("age") || "all");
+  if ((p.get("dots") === "1") !== dotsOn) setDots(p.get("dots") === "1");
   const lab = p.has("sel") ? allLabels.get(p.get("sel")) : null;
   selected = lab ? lab.key : null;
   refreshLayers(); renderList();

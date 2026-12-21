@@ -89,3 +89,13 @@ dialog#help .actions { margin-top:16px; text-align:right; }
 @media (hover: none) { #hover-tip { display:none; } }
 .coords-row { display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:4px; }
 .coords-row #info-coords { margin:0; }
+#age { width:100%; }
+.age-ticks { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-top:-2px; }
+.age-sizes { margin:8px 0; font-size:13px; }
+.age-sizes .age-row { display:grid; grid-template-columns:52px 1fr 64px; gap:6px; align-items:center; margin:2px 0; }
+.age-sizes .age-row.current { color:var(--accent); font-weight:600; }
+.age-sizes .age-bar { height:6px; border-radius:3px; background:#2a2f3a; overflow:hidden; }
+.age-sizes .age-bar > span { display:block; height:100%; background:#9aa1ae; }
+.age-sizes .age-row.current .age-bar > span { background:var(--accent); }
+.dot-info { border:1px dashed #6b2f5a; border-radius:8px; padding:8px 10px; margin-bottom:12px; }
+.dot-info h2 { color:#ff8ad8; }

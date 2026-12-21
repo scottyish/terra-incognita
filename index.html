@@ -29,11 +29,16 @@
       <li>In the 3D view, drag to rotate and <span class="only-mouse">scroll</span><span class="only-touch">pinch</span> to zoom.</li>
       <li>Untick <b>Julich-Brain (cortex)</b> to see the deep structures inside the 3D brain.</li>
     </ul>
+    <h3>Ageing</h3>
+    <ul><li>The <b>Age of the brains</b> slider swaps the deep structures to atlases built from people aged 18-40, 41-60 or 61-80. Select a deep structure to see its size in each age group.</li></ul>
+    <h3>Share</h3>
+    <ul><li>The page address always matches what you're looking at. Use <b>Copy link to this spot</b> to send it to someone.</li></ul>
     <h3>Search</h3>
     <ul><li>Type a name (for example "habenula", "area 44" or "V1") and pick it from the list to fly to it and highlight it.</li></ul>
     <h3>The dark matter</h3>
     <ul>
       <li>Anatomists name over 400 structures deep in the brain, but only a small share have ever been mapped in 3D. The <b>Dark matter</b> tab lists them all, least studied first.</li>
+      <li><b>Dark matter dots</b> show where the unmapped structures roughly sit (approximate positions, not measured). Click one, or click it in the list, to see what it is.</li>
       <li><b>Colour by: How well studied</b> recolours the mapped structures by how many research papers mention them: pink means few, blue means many.</li>
     </ul>
     <p class="muted small">Descriptions are short summaries for orientation, not medical advice.</p>
@@ -68,6 +73,11 @@
           <div class="legend-bar"></div>
           <div class="legend-labels"><span>Few papers</span><span>Many papers</span></div>
         </div>
+        <label class="row"><input type="checkbox" id="toggle-dots"> Dark matter dots: unmapped structures (approximate)</label>
+        <div class="section-title">Age of the brains (subcortex)</div>
+        <input type="range" id="age" min="0" max="3" step="1" value="0" list="age-ticks" aria-describedby="age-label">
+        <div class="age-ticks"><span>All</span><span>18-40</span><span>41-60</span><span>61-80</span></div>
+        <p class="muted small" id="age-label">All ages (18-80, 97 people).</p>
         <label class="row">Atlas opacity <input type="range" id="opacity" min="0" max="100" value="70"></label>
         <button id="clear-selection" class="link">Show all structures</button>
       </section>
@@ -100,7 +110,8 @@
     (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).
     Subcortical atlas: MASSP 2.0 lifespan probabilistic atlas,
     <a href="https://doi.org/10.1162/imag_a_00560">Bazin et al. 2025, Imaging Neuroscience</a>
-    (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), built from the AHEAD 7T database.
+    (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), with its younger, middle-aged and older versions, built from the AHEAD 7T database.
+    Dark matter list: FCAT terms from <a href="https://doi.org/10.1038/s41598-018-33796-y">Keuken et al. 2018</a>.
     Background: MNI152 2009 template. Viewer: <a href="https://github.com/niivue/niivue">NiiVue</a>.
     Descriptions are short summaries for orientation, not medical advice.
   </footer>
