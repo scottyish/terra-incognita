@@ -152,6 +152,7 @@ function applyLut(atlas, volumeIndex = layer[atlas.id]) {
   nv.volumes[volumeIndex].setColormapLabel({ R, G, B, A: Al, I, labels: names, min: 0, max });
 }
 function refreshLayers() {
+  scheduleHash();
   for (const a of atlases) {
     applyLut(a);
     const sel = selected && selected.startsWith(a.id + ":");
@@ -184,6 +185,8 @@ function hitsAt(mm) {
 function showInfo(mm) {
   if (!mm || mm.some((v) => !Number.isFinite(v))) return;
   infoCoords.textContent = `MNI x ${mm[0].toFixed(0)}, y ${mm[1].toFixed(0)}, z ${mm[2].toFixed(0)} mm`;
+  lastMM = mm; scheduleHash();
+  document.getElementById("share-link").hidden = false;
   const hits = hitsAt(mm);
   const key = hits.map((h) => h.label.key + h.label.hemi + h.pct).join(",");
   if (key === lastKey) return;
@@ -397,3 +400,55 @@ function renderDark() {
 onlyUnmapped.addEventListener("change", renderDark);
 renderDark();
 
+
+// ---------- shareable links ----------
+// The address keeps the red cross, selected structure, view, colour mode and layers, e.g.
+// #at=12,-19,6&sel=massp:stn&view=render&colour=dark&cortex=0
+var lastMM = null, hashReady = false, hashTimer = null;
+function scheduleHash() {
+  if (!hashReady) return;
+  clearTimeout(hashTimer);
+  hashTimer = setTimeout(writeHash, 250);
+}
+function writeHash() {
+  const p = new URLSearchParams();
+  if (lastMM) p.set("at", lastMM.map((v) => Math.round(v)).join(","));
+  if (selected) p.set("sel", selected);
+  const view = document.querySelector("#view-buttons button.active")?.dataset.view;
+  if (view && view !== "multi") p.set("view", view);
+  if (colourMode !== "atlas") p.set("colour", colourMode);
+  if (!layerOn.julich) p.set("cortex", "0");
+  if (!layerOn.massp) p.set("subcortex", "0");
+  const h = p.toString().replace(/%2C/g, ",").replace(/%3A/g, ":");
+  history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+}
+function applyHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  hashReady = false;
+  const click = (sel) => document.querySelector(sel)?.click();
+  if (p.has("view")) click(`#view-buttons button[data-view="${CSS.escape(p.get("view"))}"]`);
+  if (p.has("colour")) click(`#colour-buttons button[data-mode="${CSS.escape(p.get("colour"))}"]`);
+  for (const [param, id] of [["cortex", "toggle-cortex"], ["subcortex", "toggle-subcortex"]]) {
+    const box = document.getElementById(id);
+    const want = p.get(param) !== "0";
+    if (box.checked !== want) { box.checked = want; box.dispatchEvent(new Event("change")); }
+  }
+  const lab = p.has("sel") ? allLabels.get(p.get("sel")) : null;
+  selected = lab ? lab.key : null;
+  refreshLayers(); renderList();
+  const at = (p.get("at") || "").split(",").map(Number);
+  if (at.length === 3 && at.every(Number.isFinite)) {
+    nv.scene.crosshairPos = nv.mm2frac(at); nv.drawScene(); lastKey = null; showInfo(at);
+  } else if (lab) moveTo(lab);
+  hashReady = true;
+}
+for (const id of ["view-buttons", "colour-buttons"]) document.getElementById(id).addEventListener("click", scheduleHash);
+const shareBtn = document.getElementById("share-link");
+shareBtn.addEventListener("click", async () => {
+  writeHash();
+  try { await navigator.clipboard.writeText(location.href); shareBtn.textContent = "Link copied"; }
+  catch { prompt("Copy this link:", location.href); }
+  setTimeout(() => (shareBtn.textContent = "Copy link to this spot"), 2000);
+});
+window.addEventListener("hashchange", applyHash);
+applyHash();

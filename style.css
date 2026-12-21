@@ -87,3 +87,5 @@ dialog#help .actions { margin-top:16px; text-align:right; }
 #hover-tip { position:absolute; left:0; top:0; pointer-events:none; background:rgba(15,17,21,.92); border:1px solid var(--border); border-radius:6px; padding:4px 8px; font-size:13px; white-space:nowrap; z-index:5; }
 #hover-tip span { color:var(--muted); }
 @media (hover: none) { #hover-tip { display:none; } }
+.coords-row { display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:4px; }
+.coords-row #info-coords { margin:0; }
