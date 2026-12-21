@@ -110,6 +110,7 @@ const nv = new Niivue({
   multiplanarLayout: MULTIPLANAR_TYPE.GRID,
   isOrientCube: true,
   clipPlaneColor: [0, 0, 0, 0],
+  dragMode: 3, // right-drag (two-finger click-drag on a touchpad) pans the zoomed slices
   meshThicknessOn2D: 3, // dark matter dots: show only those within 3 mm of a slice
 });
 await nv.attachTo("gl");
@@ -275,6 +276,29 @@ canvas.addEventListener("touchend", (e) => {
   nv.drawScene();
   showInfo(mm);
 });
+
+// ---------- zoom (buttons and touchpad pinch) ----------
+// Touchpads have no scroll wheel to zoom with, so: +/- buttons on the viewer, and a pinch on a
+// touchpad (which browsers report as a wheel event with ctrlKey) zooms instead of zooming the page.
+function zoomBy(f) {
+  const s = nv.scene;
+  s.volScaleMultiplier = Math.min(4, Math.max(0.5, s.volScaleMultiplier * f));
+  s.pan2Dxyzmm[3] = Math.min(10, Math.max(1, s.pan2Dxyzmm[3] * f));
+  nv.drawScene();
+}
+function zoomReset() {
+  nv.scene.volScaleMultiplier = 1;
+  nv.scene.pan2Dxyzmm = [0, 0, 0, 1];
+  nv.drawScene();
+}
+canvas.addEventListener("wheel", (e) => {
+  if (!e.ctrlKey) return; // two-finger scroll keeps NiiVue's behaviour (move through slices)
+  e.preventDefault(); e.stopImmediatePropagation();
+  zoomBy(Math.exp(-e.deltaY * 0.01));
+}, { capture: true, passive: false });
+document.getElementById("zoom-in").addEventListener("click", () => zoomBy(1.25));
+document.getElementById("zoom-out").addEventListener("click", () => zoomBy(0.8));
+document.getElementById("zoom-reset").addEventListener("click", zoomReset);
 
 // ---------- sidebar ----------
 const list = document.getElementById("structure-list");

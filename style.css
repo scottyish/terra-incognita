@@ -99,3 +99,5 @@ dialog#help .actions { margin-top:16px; text-align:right; }
 .age-sizes .age-row.current .age-bar > span { background:var(--accent); }
 .dot-info { border:1px dashed #6b2f5a; border-radius:8px; padding:8px 10px; margin-bottom:12px; }
 .dot-info h2 { color:#ff8ad8; }
+#zoom-controls { position:absolute; right:10px; top:10px; display:flex; flex-direction:column; gap:6px; z-index:6; }
+#zoom-controls button { width:34px; height:34px; padding:0; font-size:18px; line-height:1; background:rgba(24,27,34,.9); }

@@ -26,7 +26,7 @@
     <h3>Move around</h3>
     <ul>
       <li>Clicking or tapping also moves the other slices to that point.<span class="only-mouse"> Scroll over a slice to step through the brain.</span></li>
-      <li>In the 3D view, drag to rotate and <span class="only-mouse">scroll</span><span class="only-touch">pinch</span> to zoom.</li>
+      <li>In the 3D view, drag to rotate. Zoom with the <b>+</b> and <b>−</b> buttons on the viewer, or pinch<span class="only-mouse"> on a touchpad</span>. <b>⟲</b> resets the zoom.<span class="only-mouse"> When zoomed in, right-click and drag (on a touchpad: click with two fingers and drag) to move around.</span></li>
       <li>Untick <b>Julich-Brain (cortex)</b> to see the deep structures inside the 3D brain.</li>
     </ul>
     <h3>Ageing</h3>
@@ -85,6 +85,11 @@
     <div id="viewer-wrap">
       <canvas id="gl"></canvas>
       <div id="hover-tip" hidden></div>
+      <div id="zoom-controls" role="group" aria-label="Zoom">
+        <button id="zoom-in" aria-label="Zoom in" title="Zoom in (or pinch on a touchpad)">+</button>
+        <button id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+        <button id="zoom-reset" aria-label="Reset zoom" title="Reset zoom">⟲</button>
+      </div>
     </div>
     <div id="info">
       <div class="tabs" role="tablist">
